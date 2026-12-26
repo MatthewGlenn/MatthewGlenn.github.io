@@ -1,0 +1,1777 @@
+{
+ "schemaVersion": 1,
+ "game": "mw4-dmz",
+ "generatedAt": "2026-12-26T04:32:24Z",
+ "dataVersion": "2026-12-23",
+ "events": [
+  {
+   "id": "mwd-event-0001",
+   "game": "mw4-dmz",
+   "name": "Operation Critical Extraction",
+   "kind": "story-mission",
+   "number": 1,
+   "starts": "TBA",
+   "ends": "TBA",
+   "steps": [
+    "Locate the HVT",
+    "Eliminate any resistance",
+    "Extract the HVT"
+   ],
+   "rewards": [
+    {
+     "name": "Defibrillator"
+    },
+    {
+     "name": "Mirae Electrical Room Key"
+    },
+    {
+     "name": "25,000 DMZ Cash"
+    }
+   ],
+   "repeats": true,
+   "notes": "Place: Mirae General Hospital (mwd-location-0006). Story Mission 1 of 6 on the mission list. Threat Medium. The page marks the card Official, stating it in Activision's DMZ Story Missions trailer of 2026-10-08. COD Central's walkthrough of the same mission lists the same three objectives and rewards and adds that the HVT is General Kang. The select screen lists 25,000 DMZ Cash, while COD Central's after-action report showed a 5,000 Story Mission Payout and says it cannot tell from one run where the 25,000 lands. No dated window is published for any Story Mission, so starts and ends are TBA.",
+   "source": [
+    {
+     "url": "https://dmzradar.com/mission-critical-extraction.html",
+     "name": "DMZ Radar",
+     "retrieved": "2026-10-21",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://codcentral.net/blog/mw4-dmz-operation-critical-extraction/",
+     "name": "COD Central",
+     "retrieved": "2026-10-21",
+     "confidence": "verified"
+    }
+   ],
+   "walkthrough": [
+    {
+     "source": "COD Central",
+     "url": "https://codcentral.net/blog/mw4-dmz-operation-critical-extraction/",
+     "retrieved": "2026-10-22",
+     "confidence": "verified",
+     "preamble": "You deploy on Expressway No. 1, about 320 meters from the hospital, and the HVT you need to extract is General Kang.",
+     "steps": [
+      "1. Approach the Hospital",
+      "2. Find General Kang",
+      "3. Move Gen. Kang to Safety",
+      "4. Wait for the Elevators to Open",
+      "5. Secure Gen. Kang in the Exfil Chopper"
+     ]
+    },
+    {
+     "source": "All Things How",
+     "url": "https://allthings.how/call-of-duty-modern-warfare-4-dmz-operation-critical-extraction-walkthrough",
+     "retrieved": "2026-10-22",
+     "confidence": "verified",
+     "preamble": "\"From the FOB, use SELECT A MISSION and select OPERATION CRITICAL EXTRACTION. The mission map places it at MIRAE GENERAL HOSPITAL.\"",
+     "steps": [
+      "1. Approach the Hospital — Border Zone roads and grounds",
+      "2. Find General Kang — Upper-floor patient wards",
+      "3. Move Gen. Kang to Safety — Ward hallway, first elevator, lobby",
+      "4. Wait for the Elevators to Open — Lobby elevator bank",
+      "5. Move Gen. Kang to the Roof — Second elevator, roof corridor",
+      "6. Secure Gen. Kang in the Exfil Chopper"
+     ]
+    },
+    {
+     "source": "DMZ Codex",
+     "url": "https://dmzcodex.com/guides/dmz-critical-extraction-walkthrough/",
+     "retrieved": "2026-10-22",
+     "confidence": "verified",
+     "preamble": "Choose the mission at Deploy. Its briefing recommends a 2-Plate Armor Vest and Medkit.",
+     "steps": [
+      "1. Approach Mirae General Hospital and follow the marked search area.",
+      "2. Find General Kang and begin moving his bed.",
+      "3. Escort him through the corridors toward the lobby elevators.",
+      "4. Defend the lobby until the elevators are ready.",
+      "Take Kang to the rooftop and move the bed up the helicopter ramp. Loading him completes the rescue."
+     ]
+    },
+    {
+     "source": "MW4Map",
+     "url": "https://mw4map.com/missions/operation-critical-extraction/",
+     "retrieved": "2026-10-22",
+     "confidence": "verified",
+     "preamble": "TBA",
+     "steps": [
+      "1. Follow the hospital marker and search the marked room. General Kang is in a hospital bed.",
+      "2. Push the bed through the corridors to the lobby elevators. One player pushes; the rest of the squad clears the route ahead.",
+      "3. Hold the elevator lobby while the doors open. This is the longest fight of the mission, so take cover before you call the elevator.",
+      "4. Take the bed up to the roof and onto the exfil chopper ramp. Loading Kang completes the mission; stay aboard to extract what you carry."
+     ]
+    }
+   ],
+   "walkthroughNotes": [
+    "COD Central names the target behind the printed \"Locate the HVT\" objective: \"That HVT turns out to be General Kang.\"",
+    "COD Central reports the enemies are \"regular soldiers, not elites. Running out of ammo is the real risk, so bring extra and grab weapons from the bodies.\"",
+    "COD Central reports a completed run took \"about eight minutes on the radiation countdown\", cleared with a squad on October 20, 2026.",
+    "All Things How adds a sixth HUD line the three printed objectives do not show: \"Move Gen. Kang to the Roof\" (second elevator, roof corridor).",
+    "All Things How reports the mission card hides two rewards behind cut-off labels: the Mirae Electrical Room Key (\"MIRAE ELEC…\") and \"DEFIBRILLA…\", plus a 25000 cash icon.",
+    "All Things How: deploying without the recommended gear triggers a RECOMMENDED ITEMS warning naming SMALL BACKPACK and MEDKIT; \"The bed push is a long, sustained firefight.\"",
+    "MW4Map: \"A CODMunity player tip says the elevator locks once the bed and its escort go up, so anyone left behind needs another way out.\"",
+    "MW4Map: \"The Doctor, a field boss, is reported around the hospital at times. Clear the floor before you start pushing the bed.\"",
+    "DMZ Codex: \"Listed cash and after-action payout differ\" — the card lists 25,000 Cash while \"A completed early-access run instead showed a 5,000 Story Mission Payout in its after-action report.\"",
+    "Unlocks on completion: TBA",
+    "Pages checked: Route published by four sources. Checked and NOT publishing a route: dmzradar.com/mission-critical-extraction.html (prints only the three mission objectives — Locate the HVT / Eliminate any resistance / Extract the HVT — plus location, threat and rewards, so it is excluded per the restated-objectives rule); dmzradar.com/missions.html (index blurb only); dmzhead.com/missions (mode overview, no Story Mission routes); dmzhub.gg (database landing page, no mission route); expel.gg/pages/dmz (beginner's guide, no Story Mission routes); modernwarfare.wiki (guide index, no Story Mission route); codcentral.net/blog/mw4-dmz-orders/ (names it as the Human Intel 2/2 chapter-ending order only)."
+   ]
+  },
+  {
+   "id": "mwd-event-0002",
+   "game": "mw4-dmz",
+   "name": "Operation Silent Ledger",
+   "kind": "story-mission",
+   "number": 2,
+   "starts": "TBA",
+   "ends": "TBA",
+   "steps": [
+    "Enter the casino",
+    "Breach the vault",
+    "Secure the plates"
+   ],
+   "rewards": [
+    {
+     "name": "Gold Bar"
+    },
+    {
+     "name": "Counting Room Vault Key"
+    },
+    {
+     "name": "Polaris Dagor"
+    },
+    {
+     "name": "25,000 DMZ Cash"
+    }
+   ],
+   "repeats": true,
+   "notes": "Place: Cheongun Village (mwd-location-0005). Story Mission 2 of 6 on the mission list, and the mission that closes the Counterfeit chapter of DMZ Orders. Threat Medium, though COD Central reports the casino itself reading High on the HUD. The page marks the card Reported, from CODMunity. COD Central lists the same four rewards on the select screen, truncated there as 'Counting R...' and '...Room Vault', and adds that finishing the mission also completes order 03 on page 3 of Ch. Counterfeit. No dated window is published for any Story Mission, so starts and ends are TBA.",
+   "source": [
+    {
+     "url": "https://dmzradar.com/mission-silent-ledger.html",
+     "name": "DMZ Radar",
+     "retrieved": "2026-10-21",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://codcentral.net/blog/mw4-dmz-operation-silent-ledger/",
+     "name": "COD Central",
+     "retrieved": "2026-10-21",
+     "confidence": "verified"
+    }
+   ],
+   "walkthrough": [
+    {
+     "source": "COD Central",
+     "url": "https://codcentral.net/blog/mw4-dmz-operation-silent-ledger/",
+     "retrieved": "2026-10-22",
+     "confidence": "verified",
+     "preamble": "Open Select Deployment, choose Story Missions and pick Operation Silent Ledger from the list. It is the chapter-ending Story Mission of Ch. Counterfeit, a chapter with 2 pages and 6 DMZ Orders.",
+     "steps": [
+      "1. Approach the Casino",
+      "2. Start the Generator",
+      "3. Go to Penthouse Security",
+      "4. Open the Vault Fence Using a Parking Level Camera",
+      "5. Breach the Vault in the Basement",
+      "6. Loot the Printing Plates from the Vault",
+      "7. Extract the Printing Plates in the Exfil Chopper"
+     ]
+    },
+    {
+     "source": "All Things How",
+     "url": "https://allthings.how/mw4-dmz-operation-silent-ledger-story-mission-walkthrough-vault-and-plates/",
+     "retrieved": "2026-10-22",
+     "confidence": "verified",
+     "preamble": "You infil into Cheongun Village, which shows as low threat on the HUD. A banner warns that COMMANDER DEATHSTALKER roams the area. He has no part in this mission, so keep moving. Look for the HOTEL AND CASINO sign.",
+     "steps": [
+      "1. Approach the Casino — Cheongun Village",
+      "2. Locate the Lobby Elevators — Casino lobby",
+      "3. Start the Generator — Basement parking",
+      "4. Go to Penthouse Security — Penthouse",
+      "5. Open the Vault Fence Using a Parking Level Camera — Security station desk",
+      "6. Breach the Vault in the Basement — Parking level vault",
+      "7. Loot the Printing Plates from the Vault — Inner vault cage",
+      "8. Extract the Printing Plates in the Exfil Chopper — Cheongun Outskirts"
+     ]
+    },
+    {
+     "source": "DMZ Codex",
+     "url": "https://dmzcodex.com/guides/dmz-silent-ledger-walkthrough/",
+     "retrieved": "2026-10-22",
+     "confidence": "verified",
+     "preamble": "Select the Story Mission at the Deploy station. Story Mission deployment places you near its objectives, with a briefing and rewards. It is different from entering Free Roam and hoping that visiting the same building completes the mission.",
+     "steps": [
+      "Step 1: enter Heavenly Luck Casino",
+      "Step 2: start the parking-level generator",
+      "Step 3: open the fence from penthouse security",
+      "Step 4: drill the basement vault",
+      "Step 5: recover the plates and extract"
+     ]
+    },
+    {
+     "source": "MW4Map",
+     "url": "https://mw4map.com/missions/operation-silent-ledger/",
+     "retrieved": "2026-10-22",
+     "confidence": "verified",
+     "preamble": "TBA",
+     "steps": [
+      "1. Start the generator on the parking level. It has a timing prompt, so watch the meter rather than holding the button.",
+      "2. Go up to penthouse security and use the Parking Levels security station. Point a camera at the vault fence to open it.",
+      "3. Take the B1/B2 parking elevator back down, place the drill on the vault and defend it until it finishes.",
+      "4. Take the printing plates and carry them to the exfil chopper."
+     ]
+    }
+   ],
+   "walkthroughNotes": [
+    "COD Central: the vault camera step is done from the Parking Levels security station in the penthouse; the B1/B2 Parking elevator in the casino lobby is the way down to the vault.",
+    "COD Central: \"12 optional cash bags in the vault ... at $1,500 each in our run. Put them on the truck near the vault and drive them to the exfil.\"",
+    "COD Central: the drill step is \"the only part of the mission where you have to hold a spot\", with a \"Drilling Safe\" bar and a \"Casino Vault Has Been Breached\" banner on completion.",
+    "All Things How: the vault fence is opened on \"CAMERA 01\" and the objective item is the \"PLATE BAG\" taken from the inner vault cage; the caged gate reads \"DOOR UNLOCKS VIA SECURITY SYSTEM\".",
+    "All Things How: training loot inside the vault includes NUCLEAR PROGRAM FILES, described as \"Can be extracted and sold in the FOB for cash.\"",
+    "All Things How: two optional vault Side Ops appear — \"Cash Bags Secured\" counting to 12 (each CASH BAG reads RARE, VALUABLE, value 1,500) and \"Repair the Vehicle\" counting to 4 on a disabled radar truck. Looting the vault triggers \"VAULT LOOTED, BACKUP CALLED!\".",
+    "DMZ Codex: \"Casino area threat: High\" even though the mission card reads Medium; \"Twelve optional cash bags must be carried out separately.\"",
+    "DMZ Codex troubleshooting table: generator uses \"the timing interaction in the parking-level generator room\"; the vault is reached by \"the lobby's B1/B2 Parking elevator; security is upstairs, the vault is downstairs\".",
+    "MW4Map: \"The casino has no mains power, so it is dark inside. Night vision helps.\"",
+    "Unlocks on completion: TBA",
+    "Pages checked: Route published by four sources; COD Central and MW4Map carry the same seven step titles word for word. Checked and NOT publishing a route: dmzradar.com/mission-silent-ledger.html (only the three printed objectives — Enter the casino / Breach the vault / Secure the plates — plus location, threat, rewards and a Reported confidence tag); dmzradar.com/missions.html (one-line index blurb only); dmzhead.com/missions, dmzhub.gg, modernwarfare.wiki, expel.gg/pages/dmz, modernwarfare4.wiki (no Story Mission route); codcentral.net/blog/mw4-dmz-orders/ (names it as the Counterfeit 2/2 chapter-ending order only)."
+   ]
+  },
+  {
+   "id": "mwd-event-0003",
+   "game": "mw4-dmz",
+   "name": "Operation Shopping Hacks",
+   "kind": "story-mission",
+   "number": 3,
+   "starts": "TBA",
+   "ends": "TBA",
+   "steps": [
+    "Hack the network",
+    "Reprogram the protocol",
+    "Secure any evidence"
+   ],
+   "rewards": [
+    {
+     "name": "Night Vision"
+    },
+    {
+     "name": "Coin Mining Den Key"
+    },
+    {
+     "name": "25,000 DMZ Cash"
+    }
+   ],
+   "repeats": true,
+   "notes": "Place: NuriGO Mall (mwd-location-0009). Story Mission 3 of 6 on the mission list, and the mission that closes the Underground chapter of DMZ Orders. Threat Medium. The page marks the card Official, stating it in Activision's DMZ Story Missions trailer of 2026-10-08, and COD Central's walkthrough agrees on location, objectives and rewards and adds that the mission hands back a random mall security code per match. No dated window is published for any Story Mission, so starts and ends are TBA.",
+   "source": [
+    {
+     "url": "https://dmzradar.com/mission-shopping-hacks.html",
+     "name": "DMZ Radar",
+     "retrieved": "2026-10-21",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://codcentral.net/blog/mw4-dmz-operation-shopping-hacks/",
+     "name": "COD Central",
+     "retrieved": "2026-10-21",
+     "confidence": "verified"
+    }
+   ],
+   "walkthrough": [
+    {
+     "source": "COD Central",
+     "url": "https://codcentral.net/blog/mw4-dmz-operation-shopping-hacks/",
+     "retrieved": "2026-10-22",
+     "confidence": "verified",
+     "preamble": "Operation Shopping Hacks takes place at NuriGO Mall on the Hajin map. It is the chapter-ending Story Mission of Ch. Underground, and you start it from the Story Missions deployment in the Select Deployment menu.",
+     "steps": [
+      "1. Approach the Encampment",
+      "2. Hack Laptop at Encampment",
+      "3. Use the Code to Unlock Mall Security",
+      "4. Explore the Security Annex",
+      "5. Power the Lab Door with Robot Cores",
+      "6. Hack Into 5 Lab Computers",
+      "7. Wait for the Lab Servers to Reboot, Then Loot the Lab's Vault",
+      "8. Escape to the Rooftop Exfil"
+     ]
+    },
+    {
+     "source": "All Things How",
+     "url": "https://allthings.how/operation-shopping-hacks-walkthrough-in-call-of-duty-modern-warfare-4-dmz",
+     "retrieved": "2026-10-22",
+     "confidence": "verified",
+     "preamble": "It takes place entirely in and beneath NuriGO Mall on the Hajin map, and you select it from the Story Missions tab on the Hajin deployment map.",
+     "steps": [
+      "1. Hack Laptop at Encampment — Mall shops",
+      "2. Use Code [your code] to Unlock Mall Security — Underground parking",
+      "3. Explore the Security Annex — Security Annex",
+      "4. Power the Lab Door with Robot Cores 0/4 — K9 CORE TERMINAL",
+      "5. Wait for the Lab Door to Open — Lab door",
+      "6. Hack Into 5 Lab Computers 0/5 — Robotics lab",
+      "7. Network breach (Computers Running 5/5) — Robotics lab",
+      "8. Wait for the Lab Servers to Reboot — Robotics lab",
+      "9. Loot the Lab's Vault — Lab vault",
+      "10. Escape to the Rooftop Exfil — Mall roof"
+     ]
+    },
+    {
+     "source": "DMZ Codex",
+     "url": "https://dmzcodex.com/guides/dmz-shopping-hacks-walkthrough/",
+     "retrieved": "2026-10-22",
+     "confidence": "verified",
+     "preamble": "TBA",
+     "steps": [
+      "Hack the laptop at the encampment and wait for the analysis. Read the resulting code in your own objective tracker, then enter it at mall security.",
+      "Explore the Security Annex, start its generator and decrypt the note at the workbench laptop. Follow the updated objective toward the laboratory.",
+      "The door needs four working K9 Battery Cores. Take each core from a disabled robot dog before it explodes. A Destroyed K9 Battery Core will not substitute.",
+      "After opening the lab, hack all five computers. Watch for ERROR DETECTED and restart failed machines so the network breach can progress.",
+      "Wait for the servers to reboot, loot the vault in the lab tent and follow the rooftop exit markers."
+     ]
+    },
+    {
+     "source": "MW4Map",
+     "url": "https://mw4map.com/missions/operation-shopping-hacks/",
+     "retrieved": "2026-10-22",
+     "confidence": "verified",
+     "preamble": "TBA",
+     "steps": [
+      "1. Hack the laptop by the window of Lieutenant Jang-ui's encampment. The code for mall security then shows in your own objective tracker.",
+      "2. Enter the code at mall security. In the Security Annex, start the generator and read the note on the workbench laptop.",
+      "3. Collect four working K9 battery cores from disabled robot dogs before they explode. Only the Rare working cores fit; the common destroyed ones do not. Insert them at the lab terminal.",
+      "4. Hack all five lab computers. When one shows an error during the network breach, restart it and keep defending the room.",
+      "5. After the servers reboot, loot the vault in the lab tent and follow the markers to the rooftop exfil."
+     ]
+    }
+   ],
+   "walkthroughNotes": [
+    "COD Central: the mall security code is per match and shows in the objective text — \"Ours read Use Code 3129 to Unlock Mall Security.\"",
+    "COD Central on the lab door: \"Only a core you grab from a K9 robot dog before it explodes will power the door, and that one detail is where most squads get stuck.\"",
+    "COD Central on the computers: \"when one shows ERROR DETECTED, restart the hack. The breach timer only moves with the computers running.\"",
+    "COD Central route detail: \"The route to mall security runs through dark storefronts ... luggage containers along the route are full of Chemicals and Synthetics. Near the office there is a note saying the Mall Security Office is locked for bot core v2 testing.\"",
+    "COD Central reports a cleared run at \"about 17 minutes of radiation countdown, Rating A\".",
+    "All Things How names the mission's loot item beyond the printed objectives: the \"Bio-agent Sample\", and the exit as a \"rooftop Fulton\". A \"PICK UP NVGS marker\" sits on the encampment tent during this mission.",
+    "All Things How: \"The Security Annex stays unlit until its generator runs, and the lab corridors and parking garage have no lights at all.\"",
+    "All Things How keypad guide: the code changes every match — \"In one match, Shopping Hacks displayed 'Use Code 1438 to Unlock Mall Security'; in another, it showed 'Use Code 4937 to Unlock Mall Security'\". The keypad that takes it \"is in the underground parking area.\"",
+    "MW4Map: \"Robot dogs explode after they are disabled, so grab the core quickly or stay back.\"",
+    "DMZ Codex: \"Destroyed cores cannot power the lab\"; listed rewards are NVGs, the Coin Mining Den Key and 25,000 Cash, with early-access after-action reports also showing a 5,000 Story Mission Payout.",
+    "Unlocks on completion: TBA",
+    "Pages checked: Route published by four sources; COD Central and MW4Map carry the same eight step titles word for word. Checked and NOT publishing a route: dmzradar.com/mission-shopping-hacks.html (only the three printed objectives — Hack the network / Reprogram the protocol / Secure any evidence — plus location, threat and rewards); dmzradar.com/missions.html (one-line index blurb only); dmzhead.com/missions, dmzhub.gg, modernwarfare.wiki, expel.gg/pages/dmz (no Story Mission route); codcentral.net/blog/mw4-dmz-orders/ (names it as the Underground 2/2 chapter-ending order only). REPAIR 2026-10-22: the 'All Things How keypad guide' quote in extras lacked its URL in sources; the page https://allthings.how/where-to-find-each-story-mission-keypad-code-in-mw4-dmz/ was re-fetched by the verifier on 2026-10-22 and carries the quoted codes verbatim, so the URL was added and the claim stands."
+   ]
+  },
+  {
+   "id": "mwd-event-0004",
+   "game": "mw4-dmz",
+   "name": "Operation Iron Citadel",
+   "kind": "story-mission",
+   "number": 4,
+   "starts": "TBA",
+   "ends": "TBA",
+   "steps": [
+    "Infiltrate the base",
+    "Recon the armory ordnance",
+    "Disrupt the operation"
+   ],
+   "rewards": [
+    {
+     "name": "Bunker Access card"
+    },
+    {
+     "name": "LTV"
+    },
+    {
+     "name": "25,000 DMZ Cash"
+    },
+    {
+     "name": "12,500 XP"
+    }
+   ],
+   "repeats": true,
+   "notes": "Place: Chang-san Air Base (mwd-location-0002). Story Mission 4 of 6 on the mission list. Threat Critical, and COD Central reports the base and bunker rating Extreme once inside. The page marks the card Reported, from COD Central. The briefing names the chain the card calls five steps: find an access card, upgrade it in Admin Complex No. 2, open the bunker armory with a six-digit code split over three notes, take the ordnance manifest, blow up three strike aircraft and capture a SAM site. Neither source states it as five objectives: the game's mission card lists the three objectives in steps below, and COD Central's walkthrough breaks the same chain into ten gameplay steps. Completing it unlocks the LTV paid infil, worth 25,000 DMZ Cash per use otherwise. No dated window is published for any Story Mission, so starts and ends are TBA.",
+   "source": [
+    {
+     "url": "https://dmzradar.com/mission-iron-citadel.html",
+     "name": "DMZ Radar",
+     "retrieved": "2026-10-21",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://codcentral.net/blog/mw4-dmz-operation-iron-citadel/",
+     "name": "COD Central",
+     "retrieved": "2026-10-21",
+     "confidence": "verified"
+    }
+   ],
+   "walkthrough": [
+    {
+     "source": "COD Central",
+     "url": "https://codcentral.net/blog/mw4-dmz-operation-iron-citadel/",
+     "retrieved": "2026-10-22",
+     "confidence": "verified",
+     "preamble": "Open Select Deployment, choose Story Missions and pick Operation Iron Citadel. It sits one row up on the mission tree, above the three missions that close a DMZ Orders chapter, and stays locked until you have finished those three. Once it opens, you deploy in the North Korean Wilderness, a few hundred meters from the base.",
+     "steps": [
+      "1. Approach the Air Base",
+      "2. Search for an Access Card",
+      "3. Pick Up the Access Card",
+      "4. Upgrade the Access Card",
+      "5. Find the Armory Doors",
+      "6. Find the Armory Keycode",
+      "7. Explore the Armory",
+      "8. Plant Explosives on the Strike Aircraft",
+      "9. Capture the SAM Site",
+      "10. Exfil the Armory Manifest"
+     ]
+    },
+    {
+     "source": "All Things How",
+     "url": "https://allthings.how/operation-iron-citadel-story-mission-walkthrough-in-mw4-dmz/",
+     "retrieved": "2026-10-22",
+     "confidence": "verified",
+     "preamble": "You infil in the North Korean Wilderness and make for the base. The banner NORTH KOREA / CHANG-SAN AIR BASE / THREAT: CRITICAL marks your arrival.",
+     "steps": [
+      "1. Approach the Air Base — North Korean Wilderness",
+      "2. Infiltrate the Air Base — Chang-san Air Base",
+      "3. Search for an Access Card (out of 4) — Base buildings",
+      "4. Pick Up the Access Card — Building the scan marks",
+      "5. Upgrade the Access Card — Admin Complex No. 2",
+      "6. Find the Armory Doors — Chang-san Air Base Bunker",
+      "7. Find the Armory Keycode (out of 3) — Bunker rooms",
+      "8. Explore the Armory — Armory",
+      "9. Collect the Armory Manifest — Armory rooms",
+      "10. Standby for Instruction — Armory",
+      "11. Plant Explosives in the Armory — Munitions crates",
+      "12. Plant Explosives on the Strike Aircraft (0/3) — Hangar and outside",
+      "13. Capture the SAM Site — Air base",
+      "14. Exfil the Armory Manifest — Exfil chopper"
+     ]
+    },
+    {
+     "source": "DMZ Codex",
+     "url": "https://dmzcodex.com/guides/dmz-iron-citadel-walkthrough/",
+     "retrieved": "2026-10-22",
+     "confidence": "verified",
+     "preamble": "Select Operation Iron Citadel under Story Missions at Deploy. The route takes you through Chang-san Air Base and its bunker.",
+     "steps": [
+      "1. Approach the marked search locations for the Airbase Access Card.",
+      "2. Use the scan updates to narrow your search.",
+      "3. Carry the card to the marked server and start the upgrade.",
+      "4. Keep the area clear until it finishes, then collect the upgraded card before leaving.",
+      "Find the armory doors inside the bunker. Visit all three keycode stations, then enter the code displayed by your mission tracker at the keypad.",
+      "Inside, collect the armory manifest, plant the marked explosives and move clear.",
+      "Follow the strike-aircraft markers and plant a charge on each of the three aircraft.",
+      "When the tracker directs you to the SAM site, capture that marked site.",
+      "Follow the extraction objective and leave with the manifest."
+     ]
+    },
+    {
+     "source": "MW4Map",
+     "url": "https://mw4map.com/missions/operation-iron-citadel/",
+     "retrieved": "2026-10-22",
+     "confidence": "verified",
+     "preamble": "TBA",
+     "steps": [
+      "1. Search the marked spots in the air base for an access card. The scan updates narrow the search area.",
+      "2. Take the card to the marked server and start the upgrade. Hold the area until it finishes, and pick the upgraded card up before you leave.",
+      "3. Enter the bunker and find the armory doors. Visit the three marked keycode stations, then enter the code from your tracker at the armory keypad.",
+      "4. Take the manifest from inside the armory, plant the charge and move clear of the blast.",
+      "5. Plant a charge on each of the three strike aircraft, capture the marked SAM site, then extract with the manifest."
+     ]
+    }
+   ],
+   "walkthroughNotes": [
+    "COD Central on the card hunt: \"Four search zones show up on the tac map across the base. Loot the containers inside them. Every container you open scans for the card, so keep searching zone by zone until the game tells you the keycard has been found.\"",
+    "COD Central names the key and its rarity: \"The card is an Epic key called the Air Base Access Card. Ours lay on an office desk. Make sure you have backpack space, because a full backpack blocks the pickup.\"",
+    "COD Central: \"Take the card to Admin Complex No. 2. The keycard door there needs the Air Base Access Card. Inside, use the terminal to upgrade it and take the single-use Armory Card it gives you.\"",
+    "COD Central: \"The upgrade sets off the base alarm, and every soldier on the base goes on high alert.\" The armory is entered \"through the Entrance Garage\".",
+    "COD Central on the six-digit armory code: \"Three notes in the bunker each hold two of the digits. In our first run they were in the medical wing, the administration area and the Control Room. The code is random every match: our first run was 294324.\"",
+    "COD Central: the Manifest \"shows that the explosives are meant for a set of specially equipped jets parked in the hangar and out on the tarmac\"; three jets are marked and \"They are spread out, so move as a squad and clear each one before you plant.\"",
+    "COD Central: the SAM site \"also pays 150 XP\" and is \"the hardest part: open ground, a swarm of enemies and other squads.\"",
+    "COD Central: Commander Colossus can appear in the bunker garage; \"He fires in bursts: a few seconds of shooting, a few seconds of nothing. Only attack him when he stops.\"",
+    "All Things How: the HUD splits the printed objectives into 14 lines and \"Each one clears before the next appears.\"",
+    "All Things How keypad guide: the code changes between matches — \"the Iron Citadel armory keypad has required 572851 once and 125815 another time. The Iron Citadel slips do not line up between matches either.\"",
+    "All Things How: \"the keypad shows an ENTER ACCESS CODE prompt\"; \"One [transfer slip] is on a desk in the medical wing, and another is on a desk in the Control Room.\"",
+    "MW4Map: \"Enter the bunker and find the armory doors. Visit the three marked keycode stations, then enter the code from your tracker at the armory keypad.\"",
+    "MW4Map tip: \"The Chang-san bunker is rated Extreme threat by Activision, the highest tier in DMZ.\"",
+    "Unlocks on completion: DMZ Radar: \"Completing it unlocks the LTV paid infil.\" MW4Map: \"it unlocks The LTV infil\". DMZ Codex: \"The mission unlocks LTV deployment for Dynamic Operations and Free Roam. Its listed 25,000 DMZ Cash per infil is the later vehicle deployment charge, not the price of completing this mission.\" COD Central: \"Iron Citadel rewards a Bunker Access card, an LTV and $25,000. The LTV is the best one. It lets you spawn in with the heavily armored LTV, an infil that otherwise costs 25,000 DMZ Cash every time you buy it.\"",
+    "Pages checked: Route published by four sources with the same skeleton (access card scan, upgrade in Admin Complex No. 2, bunker armory doors, three keycode parts, manifest, armory explosives, three strike aircraft, SAM site, exfil); DMZ Radar confirms the same chain in a single summary sentence on its mission page but does not publish it as steps, so it is credited as a corroborating source, not as a step list. Checked and NOT publishing a step route: dmzradar.com/missions.html (index blurb only); dmzhead.com/missions, dmzhub.gg, modernwarfare.wiki, expel.gg/pages/dmz (no Story Mission route); the official blog callofduty.com DMZ deep dives (not fetched as a route source; the mission-route pages above all cite community play, and modernwarfare.wiki carries no DMZ Story Mission walkthrough). REPAIR 2026-10-22: the 'All Things How keypad guide' quote in extras lacked its URL in sources; the page https://allthings.how/where-to-find-each-story-mission-keypad-code-in-mw4-dmz/ was re-fetched by the verifier on 2026-10-22 and carries the quoted codes verbatim, so the URL was added and the claim stands."
+   ]
+  },
+  {
+   "id": "mwd-event-0005",
+   "game": "mw4-dmz",
+   "name": "Operation Grid Assault",
+   "kind": "story-mission",
+   "number": 5,
+   "starts": "TBA",
+   "ends": "TBA",
+   "steps": [
+    "Access the network",
+    "Download the network intel",
+    "Upload the kill switch"
+   ],
+   "rewards": [
+    {
+     "name": "Armory key"
+    },
+    {
+     "name": "Helicopter"
+    },
+    {
+     "name": "25,000 DMZ Cash"
+    }
+   ],
+   "repeats": true,
+   "notes": "Place: The Grid (mwd-location-0010). Story Mission 5 of 6 on the mission list. Threat Critical, with DBN Headquarters rated Extreme inside. The page marks the card Reported, from COD Central, whose walkthrough agrees on location, objectives and rewards and adds a fifth gameplay step, broadcasting the kill code from the radio tower. Both sources state that completing it unlocks the Helicopter paid infil. No dated window is published for any Story Mission, so starts and ends are TBA.",
+   "source": [
+    {
+     "url": "https://dmzradar.com/mission-grid-assault.html",
+     "name": "DMZ Radar",
+     "retrieved": "2026-10-21",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://codcentral.net/blog/mw4-dmz-operation-grid-assault/",
+     "name": "COD Central",
+     "retrieved": "2026-10-21",
+     "confidence": "verified"
+    }
+   ],
+   "walkthrough": [
+    {
+     "source": "COD Central",
+     "url": "https://codcentral.net/blog/mw4-dmz-operation-grid-assault/",
+     "retrieved": "2026-10-22",
+     "confidence": "verified",
+     "preamble": "Open Select Deployment, choose Story Missions and pick Operation Grid Assault. It sits one row up on the mission tree and stays locked until you finish the three earlier story missions, Operation Critical Extraction, Operation Silent Ledger and Operation Shopping Hacks. You spawn in the middle of the map and make your own way to The Grid.",
+     "steps": [
+      "1. Find the Drone Control",
+      "2. Get the Second Code Segment",
+      "3. Compile the Code",
+      "4. Upload the Code",
+      "5. Broadcast the Kill Code"
+     ]
+    },
+    {
+     "source": "All Things How",
+     "url": "https://allthings.how/call-of-duty-modern-warfare-4-dmz-operation-grid-assault-walkthrough/",
+     "retrieved": "2026-10-22",
+     "confidence": "verified",
+     "preamble": "It takes place in The Grid, the downtown block around DBN Headquarters and Hanex Bank, and both buildings are marked THREAT: EXTREME. Most of the work happens inside DBN Headquarters and on its roof, with one trip across the street to Hanex Bank.",
+     "steps": [
+      "1. Find the Drone Control — DBN Headquarters, upper floor — Reaching the marked rooms",
+      "2. Get the First Code Segment — Hanex Bank, upper floors — Collecting the hash key half",
+      "3. Get the Second Code Segment — DBN Headquarters, broken upper levels — Killing Lieutenant Roze",
+      "4. Compile the Code — DBN Headquarters, floor 10 — Hacking the laptop",
+      "5. Upload the Code — DBN Headquarters roof — Defending the antenna",
+      "6. Broadcast the Kill Code — Top of the rooftop lattice tower — Sending the broadcast"
+     ]
+    },
+    {
+     "source": "DMZ Codex",
+     "url": "https://dmzcodex.com/guides/dmz-grid-assault-walkthrough/",
+     "retrieved": "2026-10-22",
+     "confidence": "verified",
+     "preamble": "Choose Operation Grid Assault at Deploy.",
+     "steps": [
+      "Choose Operation Grid Assault at Deploy. Follow the mission into The Grid and locate the drone control at DBN Headquarters.",
+      "Follow Recover the First Code Segment. The recorded route visits Hanex Bank for this part.",
+      "Follow Recover the Second Code Segment, returning to DBN Headquarters in the recorded route.",
+      "After both segments, follow Compile the Code. Complete that stage, then continue to the upload marker at DBN Headquarters.",
+      "Uploading is followed by Broadcast the Kill Code. Finish the marked interaction and wait for the Mission Complete banner before leaving."
+     ]
+    },
+    {
+     "source": "MW4Map",
+     "url": "https://mw4map.com/missions/operation-grid-assault/",
+     "retrieved": "2026-10-22",
+     "confidence": "verified",
+     "preamble": "TBA",
+     "steps": [
+      "1. Follow the marker to the drone control at DBN Headquarters.",
+      "2. Recover the two code segments in order. The recorded route goes to Hanex Bank for the first and back to DBN Headquarters for the second; follow your current markers.",
+      "3. Compile the code, then upload it at the marked point in DBN Headquarters.",
+      "4. Broadcast the kill code and wait for the Mission Complete banner before you leave the area."
+     ]
+    }
+   ],
+   "walkthroughNotes": [
+    "COD Central adds the fifth step the printed three objectives hide: \"Broadcast the Kill Code\" — \"Once the upload is done, the signal is still not strong enough to send from there, so the game sends you to the radio tower that overlooks the city. Climb the radio tower to the very top. It takes some parkour, so send your best climber while the rest of the squad covers the base.\"",
+    "CONFLICT on the code segments: COD Central routes the SECOND segment to Hotel Lucera — \"The second segment is in Hotel Lucera, a building over in The Grid. A nearby SAM site controls the airspace here, so do not count on flying in.\" All Things How, DMZ Codex and MW4Map all route the FIRST segment to Hanex Bank and the SECOND back at DBN Headquarters (All Things How: second segment = killing Lieutenant Roze on the broken upper levels). Both accounts are carried separately above; they are not merged.",
+    "COD Central: the drone control is reached by taking \"the elevator up\" to \"a server room\" in DBN Headquarters, an Extreme threat area inside.",
+    "COD Central: \"Now upload the code at the antenna and protect it until the upload finishes. Enemies push in from several sides while it runs\" — HUD banners read \"Upload Started — Protect the Antenna Until It Finishes\" and \"Upload Completed — Send Broadcast\".",
+    "COD Central: \"If you have a parachute, bring it. We took the fast route instead and jumped from the top of the building to the ground, then used a Self-Revive Kit or had a teammate revive us.\"",
+    "All Things How keypad guide: \"Operation Grid Assault does not give you a code to read and type. You take the code from targets in two segments, compile it and then upload it.\" The first target \"drops the mission item 'HALF OF AN ENCRYPTED HASH KEY'\"; \"Compile the code at the laptop on floor 10\"; \"Carry the compiled code to the rooftop antenna and upload it.\"",
+    "MW4Map: every named block in The Grid is Critical threat and \"the Netshin Tech Complex is Extreme. Plan your exfil before you start.\"",
+    "DMZ Codex: \"Mission completion and extracting your carried loot remain separate concerns.\"",
+    "Unlocks on completion: DMZ Radar: \"Completing it unlocks the Helicopter paid infil.\" DMZ Codex: \"Grid Assault unlocks Heli infil; later helicopter deployments cost 50,000 DMZ Cash.\" COD Central: \"Grid Assault rewards an armory key, a Helicopter and $25,000. The Helicopter is the reward that matters. It lets you spawn in with a helicopter, an infil that otherwise costs 50,000 DMZ Cash, and you keep it once you are on the map. It is very fast and speeds up the start of a match, but it has little health. One missile and it is over.\"",
+    "Pages checked: Route published by four sources; the skeleton (drone control at DBN Headquarters, two code segments, compile, upload, radio tower broadcast) matches across all of them, but the buildings for the two code segments conflict: COD Central sends the second segment to Hotel Lucera while All Things How, DMZ Codex and MW4Map send the second back to DBN Headquarters and the first to Hanex Bank. DMZ Radar confirms the chain in one summary sentence on its mission page (including the radio-tower broadcast) but publishes no steps. Checked and NOT publishing a step route: dmzradar.com/missions.html (index blurb only); dmzhead.com/missions, dmzhub.gg, modernwarfare.wiki, expel.gg/pages/dmz (no Story Mission route). REPAIR 2026-10-22: the 'All Things How keypad guide' quote in extras lacked its URL in sources; the page https://allthings.how/where-to-find-each-story-mission-keypad-code-in-mw4-dmz/ was re-fetched by the verifier on 2026-10-22 and carries the quoted codes verbatim, so the URL was added and the claim stands."
+   ]
+  },
+  {
+   "id": "mwd-event-0006",
+   "game": "mw4-dmz",
+   "name": "Operation Fallen Ember",
+   "kind": "story-mission",
+   "number": 6,
+   "starts": "TBA",
+   "ends": "TBA",
+   "steps": [
+    "Breach the reactor",
+    "Secure the rods",
+    "Extract the decontaminated rods"
+   ],
+   "rewards": [
+    {
+     "name": "Reactor door key"
+    },
+    {
+     "name": "Cargo Plane"
+    },
+    {
+     "name": "25,000 DMZ Cash"
+    }
+   ],
+   "repeats": true,
+   "notes": "Place: Haneul Nuclear Reactor (mwd-location-0008). Story Mission 6 of 6 on the mission list and the last mission of the DMZ story, above Iron Citadel and Grid Assault. Threat Extreme. The page marks the card Reported, from All Things How, which answered 403 to the house probe and is not cited as a source; COD Central's walkthrough agrees on location, threat, objectives and rewards and adds that the rods are matched to a console code in the reactor pool. No dated window is published for any Story Mission, so starts and ends are TBA.",
+   "source": [
+    {
+     "url": "https://dmzradar.com/mission-fallen-ember.html",
+     "name": "DMZ Radar",
+     "retrieved": "2026-10-21",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://codcentral.net/blog/mw4-dmz-operation-fallen-ember/",
+     "name": "COD Central",
+     "retrieved": "2026-10-21",
+     "confidence": "verified"
+    }
+   ],
+   "walkthrough": [
+    {
+     "source": "COD Central",
+     "url": "https://codcentral.net/blog/mw4-dmz-operation-fallen-ember/",
+     "retrieved": "2026-10-22",
+     "confidence": "verified",
+     "preamble": "The whole mission takes place in heavy radiation, so a hazmat suit is what makes it doable. You find them hanging on walls around the reactor and on dead bodies you search. Try to get one for every player in the squad before you start on the objectives.",
+     "steps": [
+      "1. Reach the Reactor",
+      "2. Unlock Reactor 01",
+      "3. Pull the Three Fuel Rods",
+      "4. Decontaminate the Fuel Rods",
+      "5. Secure the Warhead",
+      "6. Take Down the Two Bosses",
+      "7. Rendezvous with the Chopper",
+      "8. Escort the Chopper"
+     ]
+    },
+    {
+     "source": "All Things How",
+     "url": "https://allthings.how/call-of-duty-modern-warfare-4-dmz-operation-fallen-ember-story-mission-walkthrough/",
+     "retrieved": "2026-10-22",
+     "confidence": "verified",
+     "preamble": "Its setting is the Haneul Nuclear Reactor, a hazardous site on Hajin's coast carrying THREAT: HIGH. The objectives span several areas: manually retrieve three fuel rods from the submerged reactor pool, decontaminate them in another reactor, eliminate a commander to obtain a key, and take a patrol boat offshore.",
+     "steps": [
+      "1. Reach the Reactor — Haneul Nuclear Reactor",
+      "2. Unlock Reactor 01 — Damaged dome roof",
+      "3. Initialize the First Fuel Rod — Reactor 01 mezzanine console",
+      "4. Withdraw the First Fuel Rod — Flooded reactor pool",
+      "5. Initialize the Second Fuel Rod — Safety console, reactor pad",
+      "6. Withdraw the Second Fuel Rod — Flooded reactor pool",
+      "7. Initialize the Third Fuel Rod — Safety console, reactor pad",
+      "8. Withdraw the Third Fuel Rod — Flooded reactor pool",
+      "9. Decontaminate the First Fuel Rod — Reactor 02",
+      "10. Decontaminate the Second Fuel Rod — Reactor 02",
+      "11. Decontaminate the Third Fuel Rod — Reactor 02",
+      "12. Secure the Warhead — Reactor yard",
+      "13. Raise the Garage Door — Boat house",
+      "14. Rendezvous with Chopper — On the water",
+      "15. Escort the Chopper Until Safe — On the water"
+     ]
+    }
+   ],
+   "walkthroughNotes": [
+    "COD Central on the rod puzzle: \"The console in the Reactor 01 control room shows a letter and a number on a grid, for example B6. That code matches one of the fuel rods in the water of the reactor pool below. Go down to the pool, find the rod with that code and interact with it twice: once to open its container and once more to finish. Then head back up and confirm at the console. The console then gives you the next code. Repeat the same steps for the second and third rod, three in total.\"",
+    "COD Central: Unlock Reactor 01 by pressing \"the red button\" on the control panel to \"lift the safety lockdown\"; the decontamination chamber is in Reactor 02 and \"Each one comes out as a clean depleted uranium rod. Enemies spawn in while you work.\"",
+    "COD Central: two bosses at the warhead — first \"a tanky enemy who fills the area with smoke\", then \"Colossus, the Commander with the minigun ... Stay in cover while he fires and only shoot back during the pause.\" \"When Colossus goes down he drops the boathouse key. Pick it up, unlock the garage door at the boathouse and raise it.\"",
+    "COD Central: \"Take the boat out of the boathouse and head for the chopper. Enemies fire RPGs at you from the shore and helicopters follow the boat. Put one teammate on the boat's machine gun to shoot the helicopters down while another drives.\"",
+    "All Things How on the rod withdrawal prompt: \"The consoles start each release, but they don't hand you the rod. You have to dive into the flooded reactor pool and take each one out yourself.\" The mezzanine console reads \"CONTROL ARM SEQUENCE INITIALIZED – PLEASE WAIT.\"",
+    "All Things How: \"For the second rod, the game shows 'PLEASE CONFIRM NEXT MANUAL RELEASE AT SAFETY CONSOLE.' ... This opens several rod hatches at once. Check the open hatches one at a time. A wrong one shows 'INCORRECT ROD'. You can open closed hatches with 'OPEN FUEL ROD CONTAINER'.\"",
+    "All Things How: decontamination uses \"PROCESS RADIOACTIVE MATERIAL\" and a DECONTAMINATION bar counting \"2/3\" to \"3/3\"; each finished rod becomes \"Depleted Uranium – Clean\".",
+    "All Things How on Colossus: \"One approach that works is to retreat, use the yellow ladder to reach the roof beside the yard, and have your squad engage him from above with scoped rifles. His death yields the HANEUL BOAT HOUSE key.\"",
+    "All Things How: \"Use the key on its door until 'DOOR UNLOCKED' appears. Use 'OPEN DOOR' on the panel beside the shutter to raise the garage door.\" Then follow the marker \"through the South Korean Border Zone and Shoreline toward Songdo Wharf, whose threat rating is THREAT: LOW.\"",
+    "All Things How on the ending: a \"REFUELING AND REPAIRING…\" station at the Songdo Wharf pier, then \"a 'DDOS DETECTED!' alarm flashes and 'VEHICLE DISABLED' appears on the boat. A nuclear blast then rises in the distance, and MISSION COMPLETE / STORY MISSION appears over the mushroom cloud. No cutscene plays and no credits roll.\"",
+    "All Things How: \"The briefing card rates Fallen Ember [THREAT ASSESSMENT: EXTREME]\"; recommended equipment reads \"3-Plate Armor Vest, Medkit, Gas Mask, Radiation Blockers\".",
+    "COD Central: \"Finishing the mission is also worth 12,500 XP, and the loot around the reactor is good too.\"",
+    "Unlocks on completion: COD Central: \"Fallen Ember rewards a Reactor key, a Cargo Plane and $25,000. The Cargo Plane is the standout: it lets you parachute in on an exact spot of your choosing, an infil that otherwise costs 100,000 DMZ Cash.\" MW4Map: \"it unlocks The Cargo Plane.\" DMZ Radar: \"Completing it unlocks the Cargo Plane paid infil.\"",
+    "Pages checked: Two sources publish a step route for the final mission: COD Central (8 named steps) and All Things How (a 15-line HUD objective chain). Both describe the same route — unlock Reactor 01, withdraw three fuel rods from the pool against a console code, decontaminate them in Reactor 02, secure the warhead, kill the bosses (Colossus drops the boathouse key), boat out and escort the chopper. MW4Map publishes the three printed objectives only and says so explicitly: \"A step-by-step route has not been reported yet beyond the objectives above.\" DMZ Codex has mission and guide directories but no Fallen Ember walkthrough guide, and its mission page lists only the three printed objectives. dmzradar.com/mission-fallen-ember.html prints the three printed objectives and cites All Things How as its source. dmzradar.com/missions.html (index blurb, single summary sentence), dmzhead.com/missions, dmzhub.gg, modernwarfare.wiki and expel.gg/pages/dmz publish no route."
+   ]
+  },
+  {
+   "id": "mwd-event-0007",
+   "game": "mw4-dmz",
+   "name": "Tutorial",
+   "kind": "order",
+   "starts": "TBA",
+   "ends": "TBA",
+   "steps": [
+    "Gear Up: Equip a weapon, a backpack, an armor vest and a Medkit from your stash",
+    "Crackshot: Knock down 3 targets on the firing range",
+    "First Op: Deploy to DMZ in Dynamic Ops"
+   ],
+   "rewards": [
+    {
+     "name": "Medkit"
+    },
+    {
+     "name": "2-Plate Armor Vest"
+    },
+    {
+     "name": "20,000 DMZ Cash"
+    }
+   ],
+   "repeats": "TBA",
+   "notes": "The Orders tutorial page, rendered as one chapter group labelled Tutorial with a single part, Page 1, holding three orders. The page pays Medkit, 2-Plate Armor Vest, 20,000 DMZ Cash. Finishing the second page of Orders unlocks the Boss Board at the FOB. No dated window is published for any Order page, so starts and ends are TBA.",
+   "source": [
+    {
+     "url": "https://dmzradar.com/missions.html",
+     "name": "DMZ Radar",
+     "retrieved": "2026-10-21",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://codcentral.net/blog/mw4-dmz-orders/",
+     "name": "COD Central",
+     "retrieved": "2026-10-21",
+     "confidence": "verified"
+    }
+   ]
+  },
+  {
+   "id": "mwd-event-0008",
+   "game": "mw4-dmz",
+   "name": "Counterfeit",
+   "kind": "order",
+   "starts": "TBA",
+   "ends": "TBA",
+   "steps": [
+    "Hostile Force: Find and enter a Police Station; Search 3 containers inside it; Eliminate 5 soldiers inside it",
+    "Robbery: Open a safe; Extract with 5,000 in cash value",
+    "Execute Intel: Hack a UAV Tower in Deadtown; Kill 5 North Korean soldiers it pings; Loot the Counterfeit Cash they drop",
+    "Suit Breach: Kill 15 enemies in hazmat suits",
+    "Eyes Everywhere: Print a Recon Drone; Mark 10 enemies in the Heavenly Luck Casino with it",
+    "Operation Silent Ledger: Complete the Story Mission"
+   ],
+   "rewards": [
+    {
+     "name": "Recon Drone recipe"
+    },
+    {
+     "name": "20,000 DMZ Cash"
+    },
+    {
+     "name": "Explosives Equipment Kit"
+    },
+    {
+     "name": "Operator Rescue Beacon"
+    },
+    {
+     "name": "Weapon Insurance Contract"
+    }
+   ],
+   "repeats": "TBA",
+   "notes": "A chapter group rendered in two parts, Part I and Part II, three orders each; COD Central places them on pages 2 and 3 of a run and says the chapter's pages move with the order the player picks chapters in. Part I pays Recon Drone recipe, 20,000 DMZ Cash, Explosives Equipment Kit; Part II pays 20,000 DMZ Cash, Operator Rescue Beacon, Weapon Insurance Contract. Each page pays when all three of its orders are done, so the chapter pays 20,000 DMZ Cash twice. Part II closes with Operation Silent Ledger. No dated window is published for any Order page, so starts and ends are TBA.",
+   "source": [
+    {
+     "url": "https://dmzradar.com/missions.html",
+     "name": "DMZ Radar",
+     "retrieved": "2026-10-21",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://codcentral.net/blog/mw4-dmz-orders/",
+     "name": "COD Central",
+     "retrieved": "2026-10-21",
+     "confidence": "verified"
+    }
+   ]
+  },
+  {
+   "id": "mwd-event-0009",
+   "game": "mw4-dmz",
+   "name": "Underground",
+   "kind": "order",
+   "starts": "TBA",
+   "ends": "TBA",
+   "steps": [
+    "Eye in the Sky: Take control of a SAM site; Shoot down a cargo chopper with it; Loot a crate from the downed chopper",
+    "Watch for Bumps: Steal an enemy vehicle; Refuel and repair a vehicle at a gas station; Run over 7 enemies in a vehicle",
+    "Triangulation: Put a transmitter on top of 2 radio towers; Put one on La Grande Vie in Songdo Wharf",
+    "Dead Battery: Print a DDOS Field Upgrade; Disable 3 enemy vehicles or drones with it",
+    "Death From Above: Trick a drone with a Decoy Grenade; Destroy 3 drones; Loot a Drone Motherboard from a destroyed drone",
+    "Operation Shopping Hacks: Complete the Story Mission"
+   ],
+   "rewards": [
+    {
+     "name": "DDOS recipe"
+    },
+    {
+     "name": "Decoy Grenade recipe"
+    },
+    {
+     "name": "Night Vision Goggles recipe"
+    },
+    {
+     "name": "20,000 DMZ Cash"
+    },
+    {
+     "name": "Basic Restock Kit"
+    },
+    {
+     "name": "Operator Rescue Beacon"
+    },
+    {
+     "name": "Weapon Insurance Contract"
+    }
+   ],
+   "repeats": "TBA",
+   "notes": "A chapter group rendered in two parts, Part I and Part II, three orders each, and the only chapter whose kicker reads Chapter 2 instead of DMZ Orders. Part I pays DDOS recipe, Decoy Grenade recipe, Night Vision Goggles recipe, 20,000 DMZ Cash; Part II pays 20,000 DMZ Cash, Basic Restock Kit, Operator Rescue Beacon, Weapon Insurance Contract. The group header also carries a Reward: Coin Mining Den Key badge, a chapter reward no task earns. Part II closes with Operation Shopping Hacks. No dated window is published for any Order page, so starts and ends are TBA.",
+   "source": [
+    {
+     "url": "https://dmzradar.com/missions.html",
+     "name": "DMZ Radar",
+     "retrieved": "2026-10-21",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://codcentral.net/blog/mw4-dmz-orders/",
+     "name": "COD Central",
+     "retrieved": "2026-10-21",
+     "confidence": "verified"
+    }
+   ]
+  },
+  {
+   "id": "mwd-event-0010",
+   "game": "mw4-dmz",
+   "name": "Human Intel",
+   "kind": "order",
+   "starts": "TBA",
+   "ends": "TBA",
+   "steps": [
+    "Hunter: Find and climb a Lieutenant Hunt tower; Use the terminal at the top to find the closest Lieutenant",
+    "Triage Protocol: Go to a clinic; Loot a bandage; Loot 30 Chemicals",
+    "No One Left: Clear a compound; Loot the medical extraction intel it drops",
+    "Blindness: Print 4 Flash Grenades; Kill 8 enemies while they are flashed",
+    "Payment Due: Pick up a Dynamic Op phone; Earn 11,500 DMZ Cash from Dynamic Ops",
+    "Operation Critical Extraction: Complete the Story Mission"
+   ],
+   "rewards": [
+    {
+     "name": "Flash recipe"
+    },
+    {
+     "name": "20,000 DMZ Cash"
+    },
+    {
+     "name": "Basic Triage Kit"
+    },
+    {
+     "name": "3 UAVs"
+    },
+    {
+     "name": "Operator Rescue Beacon"
+    },
+    {
+     "name": "Weapon Insurance Contract"
+    }
+   ],
+   "repeats": "TBA",
+   "notes": "A chapter group rendered in two parts, Part I and Part II, three orders each. Part I pays Flash recipe, 20,000 DMZ Cash, Basic Triage Kit; Part II pays 3 UAVs, 20,000 DMZ Cash, Operator Rescue Beacon, Weapon Insurance Contract. Part II closes with Operation Critical Extraction. No dated window is published for any Order page, so starts and ends are TBA.",
+   "source": [
+    {
+     "url": "https://dmzradar.com/missions.html",
+     "name": "DMZ Radar",
+     "retrieved": "2026-10-21",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://codcentral.net/blog/mw4-dmz-orders/",
+     "name": "COD Central",
+     "retrieved": "2026-10-21",
+     "confidence": "verified"
+    }
+   ]
+  },
+  {
+   "id": "mwd-event-0011",
+   "game": "mw4-dmz",
+   "name": "Page 4",
+   "kind": "order",
+   "starts": "TBA",
+   "ends": "TBA",
+   "steps": [
+    "Operation Rewards: Pick up a Dynamic Op phone in Cheongun Village; Complete a Dynamic Op; Loot a Dynamic Op crate",
+    "Preparation: Print a Medium Backpack and a 2-Plate Armor Vest",
+    "Work Quietly: Put a suppressor on a weapon in the Gunsmith; Print a Throwing Knife; Kill 8 enemies in a row without taking damage"
+   ],
+   "rewards": [
+    {
+     "name": "Medium Backpack"
+    },
+    {
+     "name": "Ammo Box"
+    },
+    {
+     "name": "20,000 DMZ Cash"
+    }
+   ],
+   "repeats": "TBA",
+   "notes": "A chapterless Orders page, rendered as one group with a single part labelled Orders and three orders. The page pays Medium Backpack, Ammo Box, 20,000 DMZ Cash. No dated window is published for any Order page, so starts and ends are TBA.",
+   "source": [
+    {
+     "url": "https://dmzradar.com/missions.html",
+     "name": "DMZ Radar",
+     "retrieved": "2026-10-21",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://codcentral.net/blog/mw4-dmz-orders/",
+     "name": "COD Central",
+     "retrieved": "2026-10-21",
+     "confidence": "verified"
+    }
+   ]
+  },
+  {
+   "id": "mwd-event-0012",
+   "game": "mw4-dmz",
+   "name": "Page 7",
+   "kind": "order",
+   "starts": "TBA",
+   "ends": "TBA",
+   "steps": [
+    "Recognition: Kill 15 enemies with an unsuppressed weapon in a High threat location",
+    "Radiation Station: Find a fire station; Loot 3 Gas Masks or Radiation Pill bottles; Search 5 containers while in radiation",
+    "Healer: Track the Medkit recipe at the 3D Printer; Print a Medkit"
+   ],
+   "rewards": [
+    {
+     "name": "UAV"
+    },
+    {
+     "name": "Armor Box"
+    },
+    {
+     "name": "20,000 DMZ Cash"
+    }
+   ],
+   "repeats": "TBA",
+   "notes": "A chapterless Orders page, rendered as one group with a single part labelled Orders and three orders. The page pays UAV, Armor Box, 20,000 DMZ Cash. No dated window is published for any Order page, so starts and ends are TBA.",
+   "source": [
+    {
+     "url": "https://dmzradar.com/missions.html",
+     "name": "DMZ Radar",
+     "retrieved": "2026-10-21",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://codcentral.net/blog/mw4-dmz-orders/",
+     "name": "COD Central",
+     "retrieved": "2026-10-21",
+     "confidence": "verified"
+    }
+   ]
+  },
+  {
+   "id": "mwd-event-0013",
+   "game": "mw4-dmz",
+   "name": "Page 10",
+   "kind": "order",
+   "starts": "TBA",
+   "ends": "TBA",
+   "steps": [
+    "Crashed Crate: Retrieve 3 Lost Supply Drops; Complete a Loot Radio Tower Side Op",
+    "Surprise Me: Complete 5 Dynamic Ops; Complete a Story Mission Using the Random Mission Deploy",
+    "Healer: Print or Extract 3 Reactive Metals (Often Found in Garages and Construction Areas); Extract 30 Metals; Print an Armor Box"
+   ],
+   "repeats": "TBA",
+   "rewards": [
+    {
+     "name": "20,000 DMZ Cash"
+    },
+    {
+     "name": "Large Backpack"
+    },
+    {
+     "name": "Basic Triage Kit"
+    }
+   ],
+   "notes": "A chapterless Orders page that COD Central lists in its every-page table and that DMZ Radar does not render, so this row rests on one source. Its three orders are Crashed Crate, Surprise Me and Healer; the page pays 20,000 DMZ Cash plus a Large Backpack and a Basic Triage Kit. COD Central lists Healer on page 7 as well, with different tasks, and prints no order between page 7 and page 10. No dated window is published for any Order page, so starts and ends are TBA.",
+   "source": [
+    {
+     "url": "https://codcentral.net/blog/mw4-dmz-orders/",
+     "name": "COD Central",
+     "retrieved": "2026-10-21",
+     "confidence": "single-source"
+    }
+   ]
+  },
+  {
+   "id": "mwd-event-0014",
+   "game": "mw4-dmz",
+   "name": "Story Missions",
+   "kind": "entry-mode",
+   "starts": "TBA",
+   "ends": "TBA",
+   "steps": [],
+   "rewards": [],
+   "repeats": true,
+   "notes": "One of the three ways to deploy. Replayable missions that carry the story into specific locations on live servers; picked from a list or rolled at random, with a briefing that shows intel, objectives and rewards. Completion pays high-value gear and DMZ Cash plus extra rewards at milestones, and there is a weekly reward for three random Story Mission completions (DMZ Radar only for the weekly reward). The mission select screen lists 25,000 DMZ Cash while COD Central's after-action reports showed a 5,000 Story Mission Payout, and COD Central could not tell from one run where the difference lands, so both numbers stand without a pick. No dated window is published for the mode, so starts and ends are TBA. Season 1 Reloaded (official blog of 2026-12-01 and the December 2, 2026 DMZ patch notes, read 2026-12-23): the updated deployment screen chooses a mission and an infil type. Neutral: operator combat is forbidden, all Operators in the A.O. are friendly, and it supports Story Missions, Dynamic Ops and Free Roam; the option applies to deployments in Hajin only. Contested (PvP): operator combat is allowed and it supports Dynamic Ops and Free Roam, with four bonuses of +20% Player and Weapon XP, Danger Pay (bonus cash per match), increased rare container loot (Lieutenant Crates, DRC Weapons Lockers, Irradiated Containers and Safes) and increased Lieutenant weapon and key drop rates, active on both Hajin and X01. DMZ Orders, Side Ops and Dynamic Ops remain available in both options. All deployments to X01 are Contested, and PvP reactivates within X01 if you enter it from a Neutral Hajin. In Neutral Deployments squad fill will not prioritise matching your selected squad size; Contested Deployments still try to match solos with solos, duos with duos and trios with trios. The official patch notes list Story Missions under Neutral.",
+   "source": [
+    {
+     "url": "https://dmzradar.com/missions.html",
+     "name": "DMZ Radar",
+     "retrieved": "2026-10-21",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://dmzhead.com/missions",
+     "name": "DMZHEAD",
+     "retrieved": "2026-10-21",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://www.callofduty.com/blog/2026/12/call-of-duty-modern-warfare-4-warzone-season-1-reloaded-announcement",
+     "name": "Call of Duty Blog (Activision, 1 Dec 2026: Modern Warfare 4 and Warzone Season 1 Reloaded)",
+     "retrieved": "2026-12-23",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes",
+     "name": "Call of Duty (Activision, Modern Warfare 4 Season 1 Patch Notes: Dec 2/3, 7 and 14 sections)",
+     "retrieved": "2026-12-23",
+     "confidence": "verified"
+    }
+   ]
+  },
+  {
+   "id": "mwd-event-0015",
+   "game": "mw4-dmz",
+   "name": "Dynamic Operations",
+   "kind": "entry-mode",
+   "starts": "TBA",
+   "ends": "TBA",
+   "steps": [],
+   "rewards": [],
+   "repeats": true,
+   "notes": "One of the three ways to deploy. Multi-step objectives generated fresh for each match, started before infil or from a Dynamic Op phone in the field; the menu card pays 10,000 to 20,000 DMZ Cash straight into the Bank plus DMZ XP, and each completion calls a Supply Drop of rising rarity, Common then Uncommon then Rare. COD Central's twelve reports showed 6,800 to 10,500 per op against the card's 10,000 to 20,000, and 17,000 to 20,400 for two ops in a deployment; both numbers are kept. No dated window is published for the mode, so starts and ends are TBA. Season 1 Reloaded (official blog of 2026-12-01 and the December 2, 2026 DMZ patch notes, read 2026-12-23): the updated deployment screen chooses a mission and an infil type. Neutral: operator combat is forbidden, all Operators in the A.O. are friendly, and it supports Story Missions, Dynamic Ops and Free Roam; the option applies to deployments in Hajin only. Contested (PvP): operator combat is allowed and it supports Dynamic Ops and Free Roam, with four bonuses of +20% Player and Weapon XP, Danger Pay (bonus cash per match), increased rare container loot (Lieutenant Crates, DRC Weapons Lockers, Irradiated Containers and Safes) and increased Lieutenant weapon and key drop rates, active on both Hajin and X01. DMZ Orders, Side Ops and Dynamic Ops remain available in both options. All deployments to X01 are Contested, and PvP reactivates within X01 if you enter it from a Neutral Hajin. In Neutral Deployments squad fill will not prioritise matching your selected squad size; Contested Deployments still try to match solos with solos, duos with duos and trios with trios. Dynamic Operations support both Neutral and Contested deployments.",
+   "source": [
+    {
+     "url": "https://dmzradar.com/missions.html",
+     "name": "DMZ Radar",
+     "retrieved": "2026-10-21",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://dmzhead.com/missions",
+     "name": "DMZHEAD",
+     "retrieved": "2026-10-21",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://www.callofduty.com/blog/2026/12/call-of-duty-modern-warfare-4-warzone-season-1-reloaded-announcement",
+     "name": "Call of Duty Blog (Activision, 1 Dec 2026: Modern Warfare 4 and Warzone Season 1 Reloaded)",
+     "retrieved": "2026-12-23",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes",
+     "name": "Call of Duty (Activision, Modern Warfare 4 Season 1 Patch Notes: Dec 2/3, 7 and 14 sections)",
+     "retrieved": "2026-12-23",
+     "confidence": "verified"
+    }
+   ]
+  },
+  {
+   "id": "mwd-event-0016",
+   "game": "mw4-dmz",
+   "name": "Free Roam",
+   "kind": "entry-mode",
+   "starts": "TBA",
+   "ends": "TBA",
+   "steps": [],
+   "rewards": [],
+   "repeats": true,
+   "notes": "One of the three ways to deploy. No mission attached: loot, hunt Lieutenants and Wanted operators, run Side Ops, capture SAM sites and activate UAV towers, or simply extract; DMZHEAD and DMZ Radar both call it the best mode for farming 3D Printer ingredients, and paid infil options apply here and in Dynamic Operations. No dated window is published for the mode, so starts and ends are TBA. Season 1 Reloaded (official blog of 2026-12-01 and the December 2, 2026 DMZ patch notes, read 2026-12-23): the updated deployment screen chooses a mission and an infil type. Neutral: operator combat is forbidden, all Operators in the A.O. are friendly, and it supports Story Missions, Dynamic Ops and Free Roam; the option applies to deployments in Hajin only. Contested (PvP): operator combat is allowed and it supports Dynamic Ops and Free Roam, with four bonuses of +20% Player and Weapon XP, Danger Pay (bonus cash per match), increased rare container loot (Lieutenant Crates, DRC Weapons Lockers, Irradiated Containers and Safes) and increased Lieutenant weapon and key drop rates, active on both Hajin and X01. DMZ Orders, Side Ops and Dynamic Ops remain available in both options. All deployments to X01 are Contested, and PvP reactivates within X01 if you enter it from a Neutral Hajin. In Neutral Deployments squad fill will not prioritise matching your selected squad size; Contested Deployments still try to match solos with solos, duos with duos and trios with trios. Free Roam supports both Neutral and Contested deployments.",
+   "source": [
+    {
+     "url": "https://dmzradar.com/missions.html",
+     "name": "DMZ Radar",
+     "retrieved": "2026-10-21",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://dmzhead.com/missions",
+     "name": "DMZHEAD",
+     "retrieved": "2026-10-21",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://www.callofduty.com/blog/2026/12/call-of-duty-modern-warfare-4-warzone-season-1-reloaded-announcement",
+     "name": "Call of Duty Blog (Activision, 1 Dec 2026: Modern Warfare 4 and Warzone Season 1 Reloaded)",
+     "retrieved": "2026-12-23",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes",
+     "name": "Call of Duty (Activision, Modern Warfare 4 Season 1 Patch Notes: Dec 2/3, 7 and 14 sections)",
+     "retrieved": "2026-12-23",
+     "confidence": "verified"
+    }
+   ]
+  },
+  {
+   "id": "mwd-event-0017",
+   "game": "mw4-dmz",
+   "name": "Repair trucks",
+   "kind": "side-op",
+   "starts": "TBA",
+   "ends": "TBA",
+   "steps": [],
+   "rewards": [],
+   "repeats": "TBA",
+   "notes": "DMZ Radar lists 'repair trucks' among the Side Ops and DMZHEAD says repairing trucks turns them useful; this is a type, not a named instance, because no source names an instance. Side Ops pay DMZ XP, resources and intel, and the After Action Report counts every one completed, but no source prints a per-op reward. No dated window is published for a Side Op, so starts and ends are TBA.",
+   "source": [
+    {
+     "url": "https://dmzradar.com/missions.html",
+     "name": "DMZ Radar",
+     "retrieved": "2026-10-21",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://dmzhead.com/missions",
+     "name": "DMZHEAD",
+     "retrieved": "2026-10-21",
+     "confidence": "verified"
+    }
+   ]
+  },
+  {
+   "id": "mwd-event-0018",
+   "game": "mw4-dmz",
+   "name": "Recover lost supply drops",
+   "kind": "side-op",
+   "starts": "TBA",
+   "ends": "TBA",
+   "steps": [],
+   "rewards": [],
+   "repeats": "TBA",
+   "notes": "DMZ Radar lists 'recover lost supply drops' and DMZHEAD lists locating lost Supply Drops; COD Central's page 10 tips call it the Secure Lost Supply Drop side op. A type, not a named instance: no source names an instance, and DMZHEAD notes some drops hang in trees. Side Ops pay DMZ XP, resources and intel, and the After Action Report counts every one completed, but no source prints a per-op reward. No dated window is published for a Side Op, so starts and ends are TBA.",
+   "source": [
+    {
+     "url": "https://dmzradar.com/missions.html",
+     "name": "DMZ Radar",
+     "retrieved": "2026-10-21",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://dmzhead.com/missions",
+     "name": "DMZHEAD",
+     "retrieved": "2026-10-21",
+     "confidence": "verified"
+    }
+   ]
+  },
+  {
+   "id": "mwd-event-0019",
+   "game": "mw4-dmz",
+   "name": "Climb towers",
+   "kind": "side-op",
+   "starts": "TBA",
+   "ends": "TBA",
+   "steps": [],
+   "rewards": [],
+   "repeats": "TBA",
+   "notes": "DMZ Radar lists 'climb towers' and DMZHEAD specifies the Lieutenant Hunt tower, whose terminal reveals the closest Lieutenant; COD Central adds that the towers double as the radio towers Triangulation asks for. A type, not a named instance: no source names an instance. Side Ops pay DMZ XP, resources and intel, and the After Action Report counts every one completed, but no source prints a per-op reward. No dated window is published for a Side Op, so starts and ends are TBA.",
+   "source": [
+    {
+     "url": "https://dmzradar.com/missions.html",
+     "name": "DMZ Radar",
+     "retrieved": "2026-10-21",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://dmzhead.com/missions",
+     "name": "DMZHEAD",
+     "retrieved": "2026-10-21",
+     "confidence": "verified"
+    }
+   ]
+  },
+  {
+   "id": "mwd-event-0020",
+   "game": "mw4-dmz",
+   "name": "Viral Reckoning",
+   "kind": "dynamic-op",
+   "starts": "TBA",
+   "ends": "TBA",
+   "steps": [
+    "Find and kill the HVT who carries the enemy radio",
+    "Take the radio to learn where the scientist is held",
+    "Open the keypad door with the code from the step name",
+    "Carry the scientist to the landing zone and hold it until the chopper lands",
+    "Take the bomb from its cache or safe, or leave on the chopper for partial credit",
+    "Plant it on the biological WMD"
+   ],
+   "rewards": [],
+   "repeats": true,
+   "notes": "It paid 7,500 DMZ Cash in one reported run. All 6 steps are reported. The page notes: The most steps of any op, with long drives between them: bring a vehicle. The op is generated per match: the steps stay the same while the places and the keypad code change, so no location here is fixed. No dated window is published for a Dynamic Op, so starts and ends are TBA.",
+   "source": [
+    {
+     "url": "https://dmzradar.com/missions.html",
+     "name": "DMZ Radar",
+     "retrieved": "2026-10-21",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://codcentral.net/blog/mw4-dmz-dynamic-ops/",
+     "name": "COD Central",
+     "retrieved": "2026-10-21",
+     "confidence": "verified"
+    }
+   ]
+  },
+  {
+   "id": "mwd-event-0021",
+   "game": "mw4-dmz",
+   "name": "Ghost Shipment",
+   "kind": "dynamic-op",
+   "starts": "TBA",
+   "ends": "TBA",
+   "steps": [
+    "Find and kill the marked HVT",
+    "Pick up the classified orders he guarded",
+    "Defend and capture the target SAM site",
+    "Wait for it to shoot the helicopter down"
+   ],
+   "rewards": [],
+   "repeats": true,
+   "notes": "All 4 steps are reported. The page notes: The Doctor can turn up on the way, with a Kill the Doctor side op. The op is generated per match: the steps stay the same while the places and the keypad code change, so no location here is fixed. No dated window is published for a Dynamic Op, so starts and ends are TBA.",
+   "source": [
+    {
+     "url": "https://dmzradar.com/missions.html",
+     "name": "DMZ Radar",
+     "retrieved": "2026-10-21",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://codcentral.net/blog/mw4-dmz-dynamic-ops/",
+     "name": "COD Central",
+     "retrieved": "2026-10-21",
+     "confidence": "verified"
+    }
+   ]
+  },
+  {
+   "id": "mwd-event-0022",
+   "game": "mw4-dmz",
+   "name": "Chemical Denial",
+   "kind": "dynamic-op",
+   "starts": "TBA",
+   "ends": "TBA",
+   "steps": [
+    "Loot the marked item from a car trunk",
+    "Collect the three chemical components",
+    "Craft the compound at a workbench",
+    "Deposit it in the metal case and let the site blow"
+   ],
+   "rewards": [],
+   "repeats": true,
+   "notes": "All 4 steps are reported. The page notes: A scavenger hunt with the smallest XP payout of the full ops. The op is generated per match: the steps stay the same while the places and the keypad code change, so no location here is fixed. No dated window is published for a Dynamic Op, so starts and ends are TBA.",
+   "source": [
+    {
+     "url": "https://dmzradar.com/missions.html",
+     "name": "DMZ Radar",
+     "retrieved": "2026-10-21",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://codcentral.net/blog/mw4-dmz-dynamic-ops/",
+     "name": "COD Central",
+     "retrieved": "2026-10-21",
+     "confidence": "verified"
+    }
+   ]
+  },
+  {
+   "id": "mwd-event-0023",
+   "game": "mw4-dmz",
+   "name": "Toxic Intercept",
+   "kind": "dynamic-op",
+   "starts": "TBA",
+   "ends": "TBA",
+   "steps": [
+    "Loot the encrypted drive from a hidden cache",
+    "Decrypt it at the enemy computer and hold off the attack",
+    "Request a fuel resupply at a UAV tower",
+    "Hijack the marked fuel truck and drive it to the marked spot"
+   ],
+   "rewards": [],
+   "repeats": true,
+   "notes": "All 4 steps are reported. The page notes: The tanker is lifted away by a helicopter once you deliver it. The op is generated per match: the steps stay the same while the places and the keypad code change, so no location here is fixed. No dated window is published for a Dynamic Op, so starts and ends are TBA.",
+   "source": [
+    {
+     "url": "https://dmzradar.com/missions.html",
+     "name": "DMZ Radar",
+     "retrieved": "2026-10-21",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://codcentral.net/blog/mw4-dmz-dynamic-ops/",
+     "name": "COD Central",
+     "retrieved": "2026-10-21",
+     "confidence": "verified"
+    }
+   ]
+  },
+  {
+   "id": "mwd-event-0024",
+   "game": "mw4-dmz",
+   "name": "Dead Man's Cache",
+   "kind": "dynamic-op",
+   "starts": "TBA",
+   "ends": "TBA",
+   "steps": [
+    "Find the hidden cache (or another first step: it can change)",
+    "Open the HVT's room with the code from the step name",
+    "Download the cache location at the laptop inside",
+    "Get the bomb from the dead drop",
+    "Find the ammo and armor cache and blow it up",
+    "Kill the HVT in the area"
+   ],
+   "rewards": [],
+   "repeats": true,
+   "notes": "It paid 9,900 DMZ Cash in one reported run. All 6 steps are reported. The page notes: The first cache held an Epic Volatile Explosives, a printer ingredient worth keeping. The op is generated per match: the steps stay the same while the places and the keypad code change, so no location here is fixed. No dated window is published for a Dynamic Op, so starts and ends are TBA.",
+   "source": [
+    {
+     "url": "https://dmzradar.com/missions.html",
+     "name": "DMZ Radar",
+     "retrieved": "2026-10-21",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://codcentral.net/blog/mw4-dmz-dynamic-ops/",
+     "name": "COD Central",
+     "retrieved": "2026-10-21",
+     "confidence": "verified"
+    }
+   ]
+  },
+  {
+   "id": "mwd-event-0025",
+   "game": "mw4-dmz",
+   "name": "Signal Breaker",
+   "kind": "dynamic-op",
+   "starts": "TBA",
+   "ends": "TBA",
+   "steps": [
+    "Head to the target area",
+    "Collect the three bomb parts",
+    "Craft the bomb at a workbench",
+    "Plant it on each of the three radar trucks"
+   ],
+   "rewards": [],
+   "repeats": true,
+   "notes": "It paid 10,000 DMZ Cash in one reported run. All 4 steps are reported. The page notes: The best payout reported so far: 6,000 XP on top of the cash. The op is generated per match: the steps stay the same while the places and the keypad code change, so no location here is fixed. No dated window is published for a Dynamic Op, so starts and ends are TBA.",
+   "source": [
+    {
+     "url": "https://dmzradar.com/missions.html",
+     "name": "DMZ Radar",
+     "retrieved": "2026-10-21",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://codcentral.net/blog/mw4-dmz-dynamic-ops/",
+     "name": "COD Central",
+     "retrieved": "2026-10-21",
+     "confidence": "verified"
+    }
+   ]
+  },
+  {
+   "id": "mwd-event-0026",
+   "game": "mw4-dmz",
+   "name": "Broken Resupply",
+   "kind": "dynamic-op",
+   "starts": "TBA",
+   "ends": "TBA",
+   "steps": [
+    "Hack the comms server and defend it while the timer runs",
+    "Loot the marked item, a bomb",
+    "Find the keypad code in a safe",
+    "Open the keypad door and plant the bomb on the WMD behind it"
+   ],
+   "rewards": [],
+   "repeats": true,
+   "notes": "It paid 5,000 DMZ Cash in one reported run. All 4 steps are reported. The page notes: Two care packages came down after it. The op is generated per match: the steps stay the same while the places and the keypad code change, so no location here is fixed. No dated window is published for a Dynamic Op, so starts and ends are TBA.",
+   "source": [
+    {
+     "url": "https://dmzradar.com/missions.html",
+     "name": "DMZ Radar",
+     "retrieved": "2026-10-21",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://codcentral.net/blog/mw4-dmz-dynamic-ops/",
+     "name": "COD Central",
+     "retrieved": "2026-10-21",
+     "confidence": "verified"
+    }
+   ]
+  },
+  {
+   "id": "mwd-event-0027",
+   "game": "mw4-dmz",
+   "name": "Special Delivery",
+   "kind": "dynamic-op",
+   "starts": "TBA",
+   "ends": "TBA",
+   "steps": [
+    "Collect the three bomb parts",
+    "Craft the bomb at a workbench",
+    "Capture the UAV tower",
+    "Reach the mobile missile launcher, plant the bomb and defend it",
+    "Take cover before the timer runs out"
+   ],
+   "rewards": [],
+   "repeats": true,
+   "notes": "It paid 7,500 DMZ Cash in one reported run. All 5 steps are reported. The page notes: Drive away after planting and watch the launcher go up. The op is generated per match: the steps stay the same while the places and the keypad code change, so no location here is fixed. No dated window is published for a Dynamic Op, so starts and ends are TBA.",
+   "source": [
+    {
+     "url": "https://dmzradar.com/missions.html",
+     "name": "DMZ Radar",
+     "retrieved": "2026-10-21",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://codcentral.net/blog/mw4-dmz-dynamic-ops/",
+     "name": "COD Central",
+     "retrieved": "2026-10-21",
+     "confidence": "verified"
+    }
+   ]
+  },
+  {
+   "id": "mwd-event-0028",
+   "game": "mw4-dmz",
+   "name": "Domino Protocol",
+   "kind": "dynamic-op",
+   "starts": "TBA",
+   "ends": "TBA",
+   "steps": [
+    "Find and kill the marked HVT",
+    "Pick up the intel he drops",
+    "Follow it to the next target, again and again"
+   ],
+   "rewards": [],
+   "repeats": true,
+   "notes": "Only the first 3 steps have been reported, so the rest are unpublished rather than guessed. The page notes: Each target points to the next one, and the chain can end at a Lieutenant in the hardest part of the map. The op is generated per match: the steps stay the same while the places and the keypad code change, so no location here is fixed. No dated window is published for a Dynamic Op, so starts and ends are TBA.",
+   "source": [
+    {
+     "url": "https://dmzradar.com/missions.html",
+     "name": "DMZ Radar",
+     "retrieved": "2026-10-21",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://codcentral.net/blog/mw4-dmz-dynamic-ops/",
+     "name": "COD Central",
+     "retrieved": "2026-10-21",
+     "confidence": "verified"
+    }
+   ]
+  },
+  {
+   "id": "mwd-event-0029",
+   "game": "mw4-dmz",
+   "name": "Sky Heist",
+   "kind": "dynamic-op",
+   "starts": "TBA",
+   "ends": "TBA",
+   "steps": [
+    "Locate the intel",
+    "Take it from the hidden cache",
+    "Approach the target SAM site"
+   ],
+   "rewards": [],
+   "repeats": true,
+   "notes": "Only the first 3 steps have been reported, so the rest are unpublished rather than guessed. The op is generated per match: the steps stay the same while the places and the keypad code change, so no location here is fixed. No dated window is published for a Dynamic Op, so starts and ends are TBA.",
+   "source": [
+    {
+     "url": "https://dmzradar.com/missions.html",
+     "name": "DMZ Radar",
+     "retrieved": "2026-10-21",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://codcentral.net/blog/mw4-dmz-dynamic-ops/",
+     "name": "COD Central",
+     "retrieved": "2026-10-21",
+     "confidence": "verified"
+    }
+   ]
+  },
+  {
+   "id": "mwd-event-0030",
+   "game": "mw4-dmz",
+   "name": "Hunt Operator",
+   "kind": "dynamic-op",
+   "starts": "TBA",
+   "ends": "TBA",
+   "steps": [],
+   "rewards": [],
+   "repeats": true,
+   "notes": "Only the name has been seen; no step list is published, so steps is empty rather than guessed. The page notes: Sends you after a full squad of rival players: a PvP op, bring your best kit. The op is generated per match: the steps stay the same while the places and the keypad code change, so no location here is fixed. No dated window is published for a Dynamic Op, so starts and ends are TBA.",
+   "source": [
+    {
+     "url": "https://dmzradar.com/missions.html",
+     "name": "DMZ Radar",
+     "retrieved": "2026-10-21",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://codcentral.net/blog/mw4-dmz-dynamic-ops/",
+     "name": "COD Central",
+     "retrieved": "2026-10-21",
+     "confidence": "verified"
+    }
+   ]
+  },
+  {
+   "id": "mwd-event-0031",
+   "game": "mw4-dmz",
+   "name": "Ignition Point",
+   "kind": "dynamic-op",
+   "starts": "TBA",
+   "ends": "TBA",
+   "steps": [
+    "Head to the target area"
+   ],
+   "rewards": [],
+   "repeats": true,
+   "notes": "Only the first step has been reported, so the rest are unpublished rather than guessed. The op is generated per match: the steps stay the same while the places and the keypad code change, so no location here is fixed. No dated window is published for a Dynamic Op, so starts and ends are TBA.",
+   "source": [
+    {
+     "url": "https://dmzradar.com/missions.html",
+     "name": "DMZ Radar",
+     "retrieved": "2026-10-21",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://codcentral.net/blog/mw4-dmz-dynamic-ops/",
+     "name": "COD Central",
+     "retrieved": "2026-10-21",
+     "confidence": "verified"
+    }
+   ]
+  },
+  {
+   "id": "mwd-event-0032",
+   "game": "mw4-dmz",
+   "name": "Threat Briefing: Deathstalker",
+   "kind": "threat-briefing",
+   "starts": "2026-12-03",
+   "ends": "2026-12-15",
+   "steps": [
+    "Drop into Hajin and take on the flying Deathstalker Commander.",
+    "Use Launchers and heavy weapons to down the armored chopper.",
+    "Search the debris for an Agentic Targeting Core.",
+    "Exfil with the Agentic Targeting Core over multiple sessions."
+   ],
+   "rewards": [
+    {
+     "name": "Fulton Drop Marker (x2) — Exfil 1"
+    },
+    {
+     "name": "Med Kit (x2) — Exfil 3"
+    },
+    {
+     "name": "3-Plate Ballistic Gel Vest (x2) — Exfil 5"
+    },
+    {
+     "name": "Medium Secure Backpack (x2) — Exfil 7"
+    },
+    {
+     "name": "Advanced SERE Kit — Exfil 10"
+    }
+   ],
+   "repeats": true,
+   "notes": "In-season event, 2026-12-03 to 2026-12-15 (official Season 1 Reloaded blog: 'December 3 – 15'; the official patch notes announce it as 'Threat Briefing: Deathstalker (Coming Thursday)'; DMZ Codex dates it 3–15 December 2026 and records it ended December 15). Place: Hajin (the flying Deathstalker Commander; the pack's commander row is mwd-boss-0002). How: use Launchers and heavy weapons to down the armored chopper, search the debris for an Agentic Targeting Core and exfil with the item over multiple sessions. Reward ladder by qualifying extraction: exfil 1 Fulton Drop Marker (x2); exfil 3 Med Kit (x2); exfil 5 3-Plate Ballistic Gel Vest (x2); exfil 7 Medium Secure Backpack (x2); exfil 10 Advanced SERE Kit. DMZ Codex: 'Extracting an Agentic Targeting Core counted once per qualifying run' and the Prototype RF Module is a separate crafting item from the Deathstalker loot pool, not the event item.",
+   "source": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/12/call-of-duty-modern-warfare-4-warzone-season-1-reloaded-announcement",
+     "name": "Call of Duty Blog (Activision, 1 Dec 2026: Modern Warfare 4 and Warzone Season 1 Reloaded)",
+     "retrieved": "2026-12-23",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes",
+     "name": "Call of Duty (Activision, Modern Warfare 4 Season 1 Patch Notes: Dec 2/3, 7 and 14 sections)",
+     "retrieved": "2026-12-23",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://dmzcodex.com/guides/dmz-deathstalker-threat-briefing-guide/",
+     "name": "DMZ Codex (Deathstalker Threat Briefing guide and rewards, updated 20 Dec 2026)",
+     "retrieved": "2026-12-23",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://dmztracker.gg/items/agentic-targeting-core/",
+     "name": "DMZTracker (Agentic Targeting Core)",
+     "retrieved": "2026-12-23",
+     "confidence": "single-source"
+    }
+   ]
+  },
+  {
+   "id": "mwd-event-0033",
+   "game": "mw4-dmz",
+   "name": "Resupply Run: X01",
+   "kind": "resupply-run",
+   "starts": "2026-12-15",
+   "ends": "2027-01-05",
+   "steps": [
+    "Gather the listed supplies found in X01.",
+    "Trade them at the Events menu for High-Value Items.",
+    "Complete the orders to earn the listed supplies.",
+    "Complete all supply requests to earn the Advanced SERE Kit."
+   ],
+   "rewards": [
+    {
+     "name": "Gilded Guardian of Allegiance (x2)"
+    },
+    {
+     "name": "Survivor Boxes (x2)"
+    },
+    {
+     "name": "Deep Vault 406 Keycards"
+    },
+    {
+     "name": "Large Weapon Backpacks (x2)"
+    },
+    {
+     "name": "Door Breacher Charge (x2)"
+    },
+    {
+     "name": "3.5-Plate Armor Vest (x2)"
+    },
+    {
+     "name": "Advanced SERE Kit — all orders completed"
+    }
+   ],
+   "repeats": true,
+   "notes": "In-season event, 2026-12-15 to 2027-01-05 (official Season 1 Reloaded blog: 'December 15 – January 5'; DMZ Codex dates it December 15, 2026 to January 5, 2027; ScreenTwo's events panel lists 'Resupply Run: X01 — Ends January 5'). Place: X01. Gather supplies found in X01 and trade them for High-Value Items; complete the orders to earn rewards including Gilded Guardian of Allegiance (x2), Survivor Boxes (x2), Deep Vault 406 Keycards, Large Weapon Backpacks (x2), Door Breacher Charge (x2) and 3.5-Plate Armor Vest (x2); complete all orders to earn an Advanced SERE Kit, 'a specialized DMZ Survival Kit containing valuable field equipment and consumables' (official blog). DMZ Codex's trade table (updated 2026-12-21; its community-report half is marked 'check your request'): 2 x 3.5-Plate Armor Vest; Deep Vault 406 Keycard; 2 x Large Weapon Backpack; 2 x Door Breacher Charge; 2 x Survivor Box; 2 x Gilded Guardian of Allegiance — one exchange per line, in game 'shown' for the first two and community reports for the other four; both trades that use Reactive Metals ask for 18 in total if the displayed costs match. X01 is always Contested (PvP), including when entered from a Neutral Hajin.",
+   "source": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/12/call-of-duty-modern-warfare-4-warzone-season-1-reloaded-announcement",
+     "name": "Call of Duty Blog (Activision, 1 Dec 2026: Modern Warfare 4 and Warzone Season 1 Reloaded)",
+     "retrieved": "2026-12-23",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://dmzcodex.com/guides/x01-resupply-run-guide/",
+     "name": "DMZ Codex (X01 Resupply Run trades and material costs, updated 21 Dec 2026)",
+     "retrieved": "2026-12-23",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://dmz.screentwo.games/",
+     "name": "ScreenTwo (MW4 DMZ events panel: 'Resupply Run: X01 - Ends January 5')",
+     "retrieved": "2026-12-23",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://dmzcodex.com/guides/x01-map-guide/",
+     "name": "DMZ Codex (X01 map guide: direct FOB deployment or the Hajin elevator; X01 keeps PvP)",
+     "retrieved": "2026-12-23",
+     "confidence": "verified"
+    }
+   ]
+  },
+  {
+   "id": "mwd-event-0034",
+   "game": "mw4-dmz",
+   "name": "DMZ Christmas Truce",
+   "kind": "event",
+   "starts": "2026-12-07",
+   "ends": "TBA",
+   "steps": [
+    "Deploy into Contested (PvP) Hajin and pick up a Lieutenant Dog Tag.",
+    "Find an enemy squad holding its own Lieutenant Dog Tag.",
+    "Exfil together on the same helicopter and stay aboard until it leaves."
+   ],
+   "rewards": [
+    {
+     "name": "Printed Weapon Camo"
+    }
+   ],
+   "repeats": true,
+   "notes": "War on Christmas Scheduled Operation from 2026-12-07 (official Season 1 Reloaded blog, War on Christmas: Scheduled Operations, December 7; the official December 7, 2026 patch notes add 'Christmas Truce - DMZ (New)'). Condition: two squads exfil on the same helicopter with at least one Operator in each squad holding a Lieutenant Dog Tag (official blog); the December 7 patch notes word it as exfil with an enemy squad on the same chopper in DMZ PvP while both carry a Lieutenant Dog Tag case, both squads receive the Printed Weapon Camo. The blog states only 'a special gift' as the reward; the patch notes name the Printed Weapon Camo, so the reward field carries the named one and the blog's wording is kept here. Duration: 'in effect for the remainder of Season 1 Reloaded' (December 7 patch notes); no end date is published, so ends is TBA. DMZ Codex adds that Request Truce on the Ping Wheel can coordinate the truce, and that the Deploy screen's Contested (PvP) option is the lobby it runs in.",
+   "source": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/12/call-of-duty-modern-warfare-4-warzone-season-1-reloaded-announcement",
+     "name": "Call of Duty Blog (Activision, 1 Dec 2026: Modern Warfare 4 and Warzone Season 1 Reloaded)",
+     "retrieved": "2026-12-23",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes",
+     "name": "Call of Duty (Activision, Modern Warfare 4 Season 1 Patch Notes: Dec 2/3, 7 and 14 sections)",
+     "retrieved": "2026-12-23",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://codmw4.wiki/game-modes/mw4-patch-notes-dec-07/",
+     "name": "MW4 Wiki (December 7, 2026 patch-notes summary, checked 16 Dec 2026)",
+     "retrieved": "2026-12-23",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://dmzcodex.com/guides/dmz-christmas-truce-guide/",
+     "name": "DMZ Codex (DMZ Christmas Truce and Seasonal Contraband guide, updated 20 Dec 2026)",
+     "retrieved": "2026-12-23",
+     "confidence": "verified"
+    }
+   ]
+  },
+  {
+   "id": "mwd-event-0035",
+   "game": "mw4-dmz",
+   "name": "Seasonal Contraband",
+   "kind": "event",
+   "starts": "2026-12-11",
+   "ends": "TBA",
+   "steps": [
+    "Find Seasonal Contraband valuables appearing in DMZ.",
+    "Exfil with them in your backpack.",
+    "Craft high-value gear with them at the FOB 3D Printer's Special tab."
+   ],
+   "rewards": [],
+   "repeats": true,
+   "notes": "War on Christmas Scheduled Operation from 2026-12-11 (official Season 1 Reloaded blog, War on Christmas: Scheduled Operations, December 11: 'Seasonal Contraband valuables will start appearing in DMZ. Exfil with the items and use them at the 3D Printer to craft high-value gear.'). Place: DMZ / FOB 3D Printer. No end date is published, so ends is TBA and no rewards list is stated (the crafts are an exchange, not event rewards). DMZ Codex's guide (updated 2026-12-20) lists six Special-tab crafts at the FOB 3D Printer and the Seasonal Contraband each costs: Self-Revive Kit 2, Revive Pistol 3, Large Backpack 5, 3-Plate Armor Vest 5, Advanced UAV 5, Parachute 8 — 'The early printer screen showed 2 for the Self-Revive Kit. The other prices come from the same week's list, so confirm each cost in the Special tab.' The same guide reports a December 12 find in an equipment case at Revolution Dam and notes drops vary.",
+   "source": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/12/call-of-duty-modern-warfare-4-warzone-season-1-reloaded-announcement",
+     "name": "Call of Duty Blog (Activision, 1 Dec 2026: Modern Warfare 4 and Warzone Season 1 Reloaded)",
+     "retrieved": "2026-12-23",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://dmzcodex.com/guides/dmz-christmas-truce-guide/",
+     "name": "DMZ Codex (DMZ Christmas Truce and Seasonal Contraband guide, updated 20 Dec 2026)",
+     "retrieved": "2026-12-23",
+     "confidence": "verified"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,608 @@
+{
+ "sources": [
+  {
+   "id": "pokemoncom-pumpkaboo-event",
+   "site": "Pok\u00e9mon.com",
+   "role": "primary",
+   "licence": "proprietary, The Pok\u00e9mon Company International",
+   "yields": [
+    "events",
+    "dates",
+    "rewards"
+   ],
+   "url": "https://www.pokemon.com/us/news/gather-pumpkin-candy-for-pumpkaboo-in-pokemon-pokopia",
+   "expect": "ok",
+   "status": "ok",
+   "http": 200,
+   "contentType": "text/html; charset=utf-8",
+   "bytes": 297913,
+   "ms": 1323,
+   "sha256_16": "875895ece1e6e9bb"
+  },
+  {
+   "id": "pokemoncom-release",
+   "site": "Pok\u00e9mon.com",
+   "role": "primary",
+   "licence": "proprietary, The Pok\u00e9mon Company International",
+   "yields": [
+    "release facts",
+    "event announcements"
+   ],
+   "url": "https://www.pokemon.com/us/news/pokemon-pokopia-is-available-now-on-nintendo-switch-2",
+   "expect": "ok",
+   "status": "ok",
+   "http": 200,
+   "contentType": "text/html; charset=utf-8",
+   "bytes": 281565,
+   "ms": 746,
+   "sha256_16": "7927f64b3e605d11"
+  },
+  {
+   "id": "bulbapedia-game",
+   "site": "Bulbapedia",
+   "role": "cross-check",
+   "licence": "CC BY-NC-SA 2.5, share-alike, non-commercial",
+   "yields": [
+    "cross-check only"
+   ],
+   "url": "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Pokopia",
+   "expect": "blocked",
+   "status": "reachable-note-blocked",
+   "http": 200,
+   "contentType": "text/html; charset=UTF-8",
+   "bytes": 221200,
+   "ms": 146,
+   "sha256_16": "e2b2f8cd94a58fa5",
+   "access": "browser-required"
+  },
+  {
+   "id": "gamefaqs-recipes",
+   "site": "GameFAQs",
+   "role": "community-verified",
+   "licence": "proprietary, no automated access",
+   "yields": [
+    "recipes",
+    "unlocks"
+   ],
+   "url": "https://gamefaqs.gamespot.com/switch2/943192-pokemon-pokopia/faqs",
+   "expect": "blocked",
+   "status": "blocked-asan",
+   "http": 403,
+   "contentType": "text/html; charset=UTF-8",
+   "bytes": 0,
+   "error": "HTTP 403",
+   "ms": 81,
+   "sha256_16": null,
+   "access": "browser-required"
+  },
+  {
+   "id": "xzonn-repo",
+   "site": "GitHub",
+   "role": "reference-only",
+   "licence": "GPL-3.0, copyleft",
+   "yields": [
+    "cross-check only, never copied"
+   ],
+   "url": "https://github.com/Xzonn/PokemonPokopiaDatabase",
+   "expect": "ok",
+   "status": "ok",
+   "http": 200,
+   "contentType": "text/html; charset=utf-8",
+   "bytes": 237346,
+   "ms": 476,
+   "sha256_16": "f38aa5d34785526a"
+  },
+  {
+   "id": "nintendolife-cooking-guide",
+   "site": "Nintendo Life",
+   "role": "community-verified",
+   "licence": "proprietary, all rights reserved",
+   "yields": [
+    "recipes:cooking",
+    "flavours",
+    "effects"
+   ],
+   "url": "https://www.nintendolife.com/guides/pokemon-pokopia-cooking-guide-all-food-recipes-flavours-and-effects",
+   "expect": "ok",
+   "status": "ok",
+   "http": 200,
+   "contentType": "text/html; charset=UTF-8",
+   "bytes": 165604,
+   "ms": 256,
+   "sha256_16": "9cf2ed458eb3f038"
+  },
+  {
+   "id": "nintendolife-patch-notes",
+   "site": "Nintendo Life",
+   "role": "community-verified",
+   "licence": "proprietary, all rights reserved",
+   "yields": [
+    "game version",
+    "patch history"
+   ],
+   "url": "https://nintendolife.com/news/2026/09/pokemon-pokopia-updated-to-version-2-0-1-here-are-the-full-patch-notes",
+   "expect": "ok",
+   "status": "ok",
+   "http": 200,
+   "contentType": "text/html; charset=UTF-8",
+   "bytes": 136767,
+   "ms": 507,
+   "sha256_16": "7a781e2cea1e0165"
+  },
+  {
+   "id": "pokopals-ledger",
+   "site": "Poko-Pals Recipes",
+   "role": "ledger",
+   "licence": "page states the ledger is intended for citation, crawling and verification",
+   "yields": [
+    "recipes",
+    "cross-check"
+   ],
+   "url": "https://pokopiarecipes.com/en/data/recipes",
+   "expect": "ok",
+   "status": "unreachable",
+   "http": 404,
+   "contentType": "text/html; charset=utf-8",
+   "bytes": 0,
+   "error": "HTTP 404",
+   "ms": 101,
+   "sha256_16": null
+  },
+  {
+   "id": "pokopia-dev-items",
+   "site": "Pokopia Tracker",
+   "role": "ledger",
+   "licence": "no licence stated; citation-oriented ledger",
+   "yields": [
+    "item sources",
+    "materials"
+   ],
+   "url": "https://pokopia.dev/items",
+   "expect": "ok",
+   "status": "ok",
+   "http": 200,
+   "contentType": "text/html; charset=utf-8",
+   "bytes": 400000,
+   "ms": 1842,
+   "sha256_16": "61878e3ba6b2acad"
+  },
+  {
+   "id": "pokopia-dev-ledger",
+   "site": "Pokopia Tracker",
+   "role": "ledger",
+   "licence": "no licence stated; publishes a crawlable ledger intended for citation",
+   "yields": [
+    "recipes:craft",
+    "habitats",
+    "cross-check"
+   ],
+   "url": "https://pokopia.dev/crafting",
+   "expect": "ok",
+   "status": "ok",
+   "http": 200,
+   "contentType": "text/html; charset=utf-8",
+   "bytes": 400000,
+   "ms": 2030,
+   "sha256_16": "b855f76190599c2e"
+  },
+  {
+   "id": "pokopiawiki-cooking",
+   "site": "Pokopia Wiki",
+   "role": "community-verified",
+   "licence": "no licence stated",
+   "yields": [
+    "recipes:cooking",
+    "tools",
+    "heat sources"
+   ],
+   "url": "https://pokopiawiki.com/de/guides/cooking-guide",
+   "expect": "ok",
+   "status": "ok",
+   "http": 200,
+   "contentType": "text/html; charset=utf-8",
+   "bytes": 365856,
+   "ms": 2108,
+   "sha256_16": "bdf52b06e66ed834"
+  },
+  {
+   "id": "pokopiadex-recipes",
+   "site": "PokopiaDex",
+   "role": "ledger",
+   "licence": "no licence stated; states no Nintendo affiliation",
+   "yields": [
+    "recipes",
+    "buildings",
+    "habitat kits"
+   ],
+   "url": "https://pokopiadex.com/recipes",
+   "expect": "ok",
+   "status": "ok",
+   "http": 200,
+   "contentType": "text/html; charset=utf-8",
+   "bytes": 400000,
+   "ms": 605,
+   "sha256_16": "d3d52f38942dc1da"
+  },
+  {
+   "id": "serebii-build-kits",
+   "site": "Serebii",
+   "role": "community-verified",
+   "licence": "no licence stated",
+   "yields": [
+    "recipes:habitat",
+    "build rosters"
+   ],
+   "url": "https://www.serebii.net/pokemonpokopia/building.shtml",
+   "expect": "ok",
+   "status": "ok",
+   "http": 200,
+   "contentType": "text/html; charset=ISO-8859-1",
+   "bytes": 65363,
+   "ms": 205,
+   "sha256_16": "5296064874118492"
+  },
+  {
+   "id": "serebii-buildings-index",
+   "site": "Serebii",
+   "role": "community-verified",
+   "licence": "no licence stated",
+   "yields": [
+    "recipes:habitat",
+    "locations"
+   ],
+   "url": "https://www.serebii.net/pokemonpokopia/building.shtml",
+   "expect": "ok",
+   "status": "ok",
+   "http": 200,
+   "contentType": "text/html; charset=ISO-8859-1",
+   "bytes": 65363,
+   "ms": 879,
+   "sha256_16": "5296064874118492"
+  },
+  {
+   "id": "serebii-cooking-index",
+   "site": "Serebii",
+   "role": "community-verified",
+   "licence": "no licence stated",
+   "yields": [
+    "recipes:cooking",
+    "effects",
+    "ingredients"
+   ],
+   "url": "https://www.serebii.net/pokemonpokopia/cooking.shtml",
+   "expect": "ok",
+   "status": "ok",
+   "http": 200,
+   "contentType": "text/html; charset=ISO-8859-1",
+   "bytes": 70815,
+   "ms": 331,
+   "sha256_16": "2bb0d08ba34795c6"
+  },
+  {
+   "id": "serebii-crafting-index",
+   "site": "Serebii",
+   "role": "community-verified",
+   "licence": "no licence stated; contents copyright Serebii.net",
+   "yields": [
+    "recipes:craft",
+    "recipes:tool",
+    "recipes:decoration",
+    "materials"
+   ],
+   "url": "https://www.serebii.net/pokemonpokopia/crafting.shtml",
+   "expect": "ok",
+   "status": "ok",
+   "http": 200,
+   "contentType": "text/html; charset=ISO-8859-1",
+   "bytes": 400000,
+   "ms": 798,
+   "sha256_16": "06410ef24bf47343"
+  },
+  {
+   "id": "serebii-dream-islands",
+   "site": "Serebii",
+   "role": "community-verified",
+   "licence": "no licence stated",
+   "yields": [
+    "locations",
+    "item sources"
+   ],
+   "url": "https://www.serebii.net/pokemonpokopia/dreamislands.shtml",
+   "expect": "ok",
+   "status": "ok",
+   "http": 200,
+   "contentType": "text/html; charset=ISO-8859-1",
+   "bytes": 47436,
+   "ms": 1056,
+   "sha256_16": "18a400e6b9b41ac1"
+  },
+  {
+   "id": "serebii-events-index",
+   "site": "Serebii",
+   "role": "community-verified",
+   "licence": "no licence stated",
+   "yields": [
+    "events",
+    "rewards",
+    "exchange rates"
+   ],
+   "url": "https://www.serebii.net/pokemonpokopia/events.shtml",
+   "expect": "ok",
+   "status": "ok",
+   "http": 200,
+   "contentType": "text/html; charset=ISO-8859-1",
+   "bytes": 44984,
+   "ms": 601,
+   "sha256_16": "66d506872911b65b"
+  },
+  {
+   "id": "serebii-items-index",
+   "site": "Serebii",
+   "role": "community-verified",
+   "licence": "no licence stated",
+   "yields": [
+    "materials",
+    "locations",
+    "sprites"
+   ],
+   "url": "https://www.serebii.net/pokemonpokopia/items.shtml",
+   "expect": "ok",
+   "status": "ok",
+   "http": 200,
+   "contentType": "text/html; charset=ISO-8859-1",
+   "bytes": 400000,
+   "ms": 1429,
+   "sha256_16": "ff41b5f242cb3c3d"
+  },
+  {
+   "id": "serebii-locations-index",
+   "site": "Serebii",
+   "role": "community-verified",
+   "licence": "no licence stated",
+   "yields": [
+    "locations",
+    "areas",
+    "per-area material lists"
+   ],
+   "url": "https://www.serebii.net/pokemonpokopia/locations.shtml",
+   "expect": "ok",
+   "status": "ok",
+   "http": 200,
+   "contentType": "text/html; charset=ISO-8859-1",
+   "bytes": 43592,
+   "ms": 256,
+   "sha256_16": "92e602933d8d101a"
+  },
+  {
+   "id": "siliconera-ingots-glass",
+   "site": "Siliconera",
+   "role": "community-verified",
+   "licence": "proprietary",
+   "yields": [
+    "item sources",
+    "smelting"
+   ],
+   "url": "https://www.siliconera.com/how-to-make-ingots-and-glass-in-pokemon-pokopia",
+   "expect": "ok",
+   "status": "ok",
+   "http": 200,
+   "contentType": "text/html; charset=UTF-8",
+   "bytes": 400000,
+   "ms": 4893,
+   "sha256_16": "bd5a789afa41b1fb"
+  },
+  {
+   "id": "game8-cooking-guide",
+   "site": "game8",
+   "role": "community-verified",
+   "licence": "proprietary; reuse refused without permission",
+   "yields": [
+    "recipes:cooking",
+    "effects",
+    "unlocks"
+   ],
+   "url": "https://game8.co/games/Pokemon-Pokopia/archives/586135",
+   "expect": "ok",
+   "status": "ok",
+   "http": 200,
+   "contentType": "text/html; charset=utf-8",
+   "bytes": 299527,
+   "ms": 1020,
+   "sha256_16": "986f84905735e733"
+  },
+  {
+   "id": "game8-crafting-guide",
+   "site": "game8",
+   "role": "community-verified",
+   "licence": "proprietary; reuse refused without permission",
+   "yields": [
+    "recipes",
+    "materials",
+    "unlock notes"
+   ],
+   "url": "https://game8.co/games/Pokemon-Pokopia/archives/582475",
+   "expect": "ok",
+   "status": "ok",
+   "http": 200,
+   "contentType": "text/html; charset=utf-8",
+   "bytes": 400000,
+   "ms": 1020,
+   "sha256_16": "7ab53c9dcc9ae47a"
+  },
+  {
+   "id": "game8-dream-islands",
+   "site": "game8",
+   "role": "community-verified",
+   "licence": "proprietary",
+   "yields": [
+    "locations",
+    "item sources"
+   ],
+   "url": "https://game8.co/games/Pokemon-Pokopia/archives/584784",
+   "expect": "ok",
+   "status": "ok",
+   "http": 200,
+   "contentType": "text/html; charset=utf-8",
+   "bytes": 261712,
+   "ms": 1013,
+   "sha256_16": "e7b3f59bee26c03b"
+  },
+  {
+   "id": "game8-events",
+   "site": "game8",
+   "role": "community-verified",
+   "licence": "proprietary",
+   "yields": [
+    "events",
+    "dates",
+    "rewards"
+   ],
+   "url": "https://game8.co/games/Pokemon-Pokopia/archives/585577",
+   "expect": "ok",
+   "status": "ok",
+   "http": 200,
+   "contentType": "text/html; charset=utf-8",
+   "bytes": 261365,
+   "ms": 482,
+   "sha256_16": "ef0287576ecd81d3"
+  },
+  {
+   "id": "game8-food-flavours",
+   "site": "game8",
+   "role": "community-verified",
+   "licence": "proprietary",
+   "yields": [
+    "recipes:cooking",
+    "flavours",
+    "specialties"
+   ],
+   "url": "https://game8.co/games/Pokemon-Pokopia/archives/586136",
+   "expect": "ok",
+   "status": "ok",
+   "http": 200,
+   "contentType": "text/html; charset=utf-8",
+   "bytes": 310646,
+   "ms": 541,
+   "sha256_16": "24ddc5888ef160d1"
+  },
+  {
+   "id": "game8-how-to-get-fluff",
+   "site": "game8",
+   "role": "community-verified",
+   "licence": "proprietary",
+   "yields": [
+    "item sources"
+   ],
+   "url": "https://game8.co/games/Pokemon-Pokopia/archives/585175",
+   "expect": "ok",
+   "status": "ok",
+   "http": 200,
+   "contentType": "text/html; charset=utf-8",
+   "bytes": 269260,
+   "ms": 298,
+   "sha256_16": "db96795b5616f331"
+  },
+  {
+   "id": "game8-materials-list",
+   "site": "game8",
+   "role": "community-verified",
+   "licence": "proprietary; reuse refused",
+   "yields": [
+    "materials",
+    "item sources"
+   ],
+   "url": "https://game8.co/games/Pokemon-Pokopia/archives/583145",
+   "expect": "ok",
+   "status": "ok",
+   "http": 200,
+   "contentType": "text/html; charset=utf-8",
+   "bytes": 266314,
+   "ms": 223,
+   "sha256_16": "433bce1188a84e7b"
+  },
+  {
+   "id": "game8-recipe-unlocks",
+   "site": "game8",
+   "role": "community-verified",
+   "licence": "proprietary",
+   "yields": [
+    "recipes:habitat",
+    "build kits",
+    "per-kit how-to"
+   ],
+   "url": "https://game8.co/games/Pokemon-Pokopia/archives/591373",
+   "expect": "ok",
+   "status": "ok",
+   "http": 200,
+   "contentType": "text/html; charset=utf-8",
+   "bytes": 242879,
+   "ms": 269,
+   "sha256_16": "be1b4d2d18b7de3e"
+  },
+  {
+   "id": "pokopia-gamertw-catalogue",
+   "site": "Pokopia Wiki & Guide (pokopia.gamertw.com)",
+   "role": "community-verified",
+   "licence": "no stated reuse licence; derived facts only, with a link, and no table or image copied",
+   "yields": [
+    "items:catalogue",
+    "items:obtain",
+    "habitats",
+    "pokemon",
+    "recipes",
+    "guides",
+    "list indexes"
+   ],
+   "url": "https://pokopia.gamertw.com/item",
+   "expect": "ok",
+   "status": "ok",
+   "http": 200,
+   "contentType": "text/html; charset=utf-8",
+   "bytes": 400000,
+   "ms": 314,
+   "sha256_16": "01fbee2adec09236"
+  },
+  {
+   "id": "serebii-habitatdex",
+   "site": "Serebii",
+   "role": "community-verified",
+   "licence": "no licence stated; contents copyright Serebii.net",
+   "yields": [
+    "habitats",
+    "habitat photos"
+   ],
+   "url": "https://www.serebii.net/pokemonpokopia/habitatdex/stylishflowerbed.shtml",
+   "expect": "ok",
+   "status": "ok",
+   "http": 200,
+   "contentType": "text/html; charset=ISO-8859-1",
+   "bytes": 72214,
+   "ms": 272,
+   "sha256_16": "a214693af69f3afd"
+  },
+  {
+   "id": "pokeapi-sprites-pokemon",
+   "site": "GitHub (PokeAPI/sprites mirror)",
+   "role": "ledger",
+   "licence": "Pok\u00e9mon sprites are Nintendo/Creatures/GAME FREAK property; the mirror is used for identification only",
+   "yields": [
+    "pokemon sprites"
+   ],
+   "url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/1.png",
+   "expect": "ok",
+   "status": "ok",
+   "http": 200,
+   "contentType": "image/png",
+   "bytes": 543,
+   "ms": 122,
+   "sha256_16": "7307265558511ea0"
+  }
+ ],
+ "summary": {
+  "registered": 32,
+  "usable": 31,
+  "unreachable": 1,
+  "note": "blocked-asan = the registry says this site refuses automation and it did"
+ },
+ "probedAt": "2026-12-23T18:42:15-0500"
+}

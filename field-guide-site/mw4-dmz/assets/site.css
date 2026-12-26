@@ -1,0 +1,237 @@
+
+/* ============================================================================
+   Field Guide data site — the site layer.
+
+   `assets/design.css` is the token set plus the two shell components (.card,
+   .glass). Everything below is this site's own, and it is written phone first:
+   the widest block at the end is the only place the phone arrangement changes.
+
+   Two rules keep a page from ever being wider than the screen it is read on,
+   which is exactly how the first version read on a phone — the nav row and a
+   five-column table widened the document past the viewport, so every paragraph
+   and every table column was cut off at the right edge with no way to reach it:
+     1. a table never widens the page. It scrolls inside .tablewrap, and the
+        record tables become one card per row below 760px, where each cell
+        carries its own column name in data-label;
+     2. every flex or grid child that can hold a long token (an id, a mapId)
+        carries min-width:0, so it wraps or ellipsises instead of stretching
+        its parent.
+   ========================================================================= */
+:root{--wrap:940px;--head-h:52px}
+
+/* ---- the page frame ----------------------------------------------------- */
+html,body{height:auto}      /* design.css pins height:100% for a fixed mockup
+                               frame. A 100%-tall body traps scrolling inside
+                               the body element, which on a phone stops the URL
+                               bar from collapsing and the page from scrolling
+                               with the platform's own physics. */
+html{scroll-padding-top:calc(var(--head-h) + 14px);-webkit-text-size-adjust:100%}
+body{overflow:visible;overflow-x:clip}
+p,li,td,th,h1,h2,h3{overflow-wrap:break-word}
+.skip{position:fixed;left:10px;top:-120px;z-index:1200;padding:10px 14px;
+  background:var(--ink-1);border:1px solid var(--line);color:var(--fg);font:600 12px var(--mono)}
+.skip:focus{top:10px}
+/* the header is the only navigation, so a keyboard user has to be able to see where they are on it */
+a:focus-visible,summary:focus-visible,button:focus-visible,
+input:focus-visible,select:focus-visible{outline:2px solid var(--tune-line);outline-offset:2px}
+
+/* ---- chrome: brand, page rail, game picker ------------------------------ */
+.sitehead{position:sticky;top:0;z-index:900;background:var(--glass-bg);
+  -webkit-backdrop-filter:blur(var(--glass-blur)) saturate(150%);
+  backdrop-filter:blur(var(--glass-blur)) saturate(150%);
+  border-bottom:1px solid var(--glass-line);box-shadow:0 1px 0 var(--glass-sheen) inset}
+.headin{display:flex;align-items:center;gap:4px;height:var(--head-h);
+  max-width:calc(var(--wrap) + 28px);margin:0 auto;padding:0 10px}
+
+.brand{display:flex;align-items:center;gap:8px;flex:0 0 auto;min-height:42px;padding:0 4px 0 0;
+  color:var(--fg);text-decoration:none}
+.brand .mark{display:grid;place-items:center;width:28px;height:28px;flex:0 0 auto;
+  border:1px solid var(--tune-line);color:var(--tune);font:700 10.5px/1 var(--mono);letter-spacing:.5px}
+.brand .name{display:none;white-space:nowrap;font:600 13px var(--font);letter-spacing:0}
+
+/* The page rail: one horizontally scrolling row of tabs. Every page of this
+   game is a thumb-flick away, the active tab is scrolled to the middle by the
+   shell's own script, and the mask fades the ends so the row reads as
+   scrollable instead of as a row that happens to stop at the edge. */
+nav.sitebar{display:flex;align-items:center;gap:2px;flex:1 1 auto;min-width:0;
+  overflow-x:auto;overflow-y:hidden;scrollbar-width:none;-webkit-overflow-scrolling:touch;
+  scroll-snap-type:x proximity;padding:4px 0;
+  mask-image:linear-gradient(90deg,transparent 0,#000 10px,#000 calc(100% - 12px),transparent 100%);
+  -webkit-mask-image:linear-gradient(90deg,transparent 0,#000 10px,#000 calc(100% - 12px),transparent 100%)}
+nav.sitebar::-webkit-scrollbar{display:none}
+nav.sitebar a{display:flex;align-items:center;flex:0 0 auto;scroll-snap-align:center;white-space:nowrap;
+  min-height:42px;padding:0 11px;border-radius:var(--r-glass);text-decoration:none;color:var(--fg-dim);
+  font:600 11px/1.2 var(--mono);letter-spacing:.4px;text-transform:uppercase}
+nav.sitebar a:hover{color:var(--tune);background:var(--tune-soft)}
+nav.sitebar a.on{color:var(--tune);background:var(--tune-soft);box-shadow:inset 0 0 0 1px var(--tune-line)}
+
+.gamepick{position:relative;flex:0 0 auto}
+.gamepick>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:6px;
+  min-height:42px;padding:0 10px;border:1px solid var(--glass-line);border-radius:var(--r-glass);
+  color:var(--fg-dim);font:600 9.5px var(--mono);letter-spacing:.5px;text-transform:uppercase}
+.gamepick>summary::-webkit-details-marker{display:none}
+.gamepick>summary b{max-width:30vw;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;
+  color:var(--fg);font:600 12px var(--font);letter-spacing:0;text-transform:none}
+.gamepick>summary .caret{width:0;height:0;border:4px solid transparent;border-top-color:currentColor;margin-top:3px}
+.gamepick>summary:hover{color:var(--tune)}
+.gamepick[open]>summary{color:var(--tune);border-color:var(--tune-line);background:var(--tune-soft)}
+.gamemenu{position:absolute;right:0;top:calc(100% + 6px);z-index:950;min-width:min(264px,82vw);
+  display:flex;flex-direction:column;padding:5px;background:var(--ink-1);
+  border:1px solid var(--line);box-shadow:var(--shadow)}
+.gamemenu a,.gamemenu .off{display:flex;align-items:center;justify-content:space-between;gap:12px;
+  padding:11px 12px;color:var(--fg);text-decoration:none;font-size:14px}
+.gamemenu a:hover,.gamemenu a.on{background:var(--tune-soft);color:var(--tune)}
+.gamemenu .off{color:var(--fg-dim)}
+.gamemenu .meta{font:9.5px var(--mono);text-transform:uppercase;letter-spacing:.4px;color:var(--fg-dim)}
+
+/* ---- content ------------------------------------------------------------ */
+main.site{width:100%;max-width:var(--wrap);margin:0 auto;padding:18px 14px 72px;
+  display:flex;flex-direction:column;gap:14px;min-width:0}
+main.site>*{min-width:0;max-width:100%}
+h1{font-size:clamp(21px,5.6vw,30px);line-height:1.15}
+h2{font-size:19px}
+h3{font-size:15px}
+.card{padding:14px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+
+/* ---- tools (search) ----------------------------------------------------- */
+.tools{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+input[type=search],select{min-width:0;background:var(--ink-3);border:1px solid var(--line);
+  color:var(--fg);padding:10px 12px;font-family:var(--font);font-size:16px;border-radius:var(--r-md)}
+input[type=search]{flex:1 1 170px}
+input[type=search]:focus,select:focus{outline:2px solid var(--tune-line);outline-offset:1px}
+/* On a phone the search box rides under the sticky header: filtering a 253-row
+   page should never need a scroll back to the top. 16px type is the size iOS
+   does not zoom into on focus. */
+@media (max-width:760px){
+  .tools{position:sticky;top:var(--head-h);z-index:600;background:var(--ink-0);
+    padding:8px 0 6px;margin:-8px 0 -2px}
+}
+
+/* ---- tables ------------------------------------------------------------- */
+table{width:100%;border-collapse:collapse}
+th,td{text-align:left;padding:8px 9px;border-bottom:1px solid var(--line-soft);
+  font-size:13px;vertical-align:top}
+th{font:600 10px var(--mono);text-transform:uppercase;letter-spacing:.5px;color:var(--fg-dim);white-space:nowrap}
+.tablewrap{border:1px solid var(--line-soft);background:var(--ink-2)}
+details>summary{cursor:pointer;padding:3px 0;list-style:none}
+details>summary::-webkit-details-marker{display:none}
+details>summary:hover{color:var(--tune)}
+
+/* Every table on this site is a list of records, so below 760px every table is
+   one card per row: a scrolled five-column table on a phone is unreadable, and a
+   table that is merely cut off at the screen edge does not say that it scrolls.
+   Each cell already carries its own column name in data-label. */
+@media (max-width:760px){
+  .tablewrap{overflow:visible;border:0;background:none}
+  table,table>tbody{display:block;min-width:0}
+  table>thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+  table>tbody>tr{display:block;margin:0 0 10px;padding:12px;background:var(--ink-2);
+    border:1px solid var(--line)}
+  table>tbody>tr:last-child{margin-bottom:0}
+  table>tbody>tr.hidden{display:none}
+  table>tbody>tr>td{display:grid;grid-template-columns:6.4em minmax(0,1fr);gap:10px;
+    padding:5px 0;border:0;font-size:14px}
+  table>tbody>tr>td::before{content:attr(data-label);font:600 9px/1.45 var(--mono);
+    text-transform:uppercase;letter-spacing:.4px;color:var(--fg-dim);padding-top:2px}
+  table>tbody>tr>td:first-child{display:block;padding:0 0 8px;margin-bottom:6px;
+    border-bottom:1px solid var(--line-soft);font-size:16px}
+  table>tbody>tr>td:first-child::before{display:none}
+  tr.hit{background:var(--tune-soft)}
+}
+
+/* ---- browse grid and record rows ---------------------------------------- */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(102px,1fr));gap:12px 8px}
+.cell{display:flex;flex-direction:column;align-items:center;gap:4px;text-align:center;text-decoration:none;color:inherit}
+.cell img{width:52px;height:52px;object-fit:contain;background:var(--ink-3);border:1px solid var(--line);padding:3px}
+.cell .nm{font-size:11.5px;line-height:1.2}
+.cell .mt{font:11px var(--mono);color:var(--fg-dim)}
+.rowrec{display:flex;gap:10px;align-items:flex-start;padding:9px 0;border-bottom:1px solid var(--line-soft)}
+.rowrec img,.rowrec .pill{width:34px;height:34px;display:flex;align-items:center;justify-content:center;font-size:9px;flex:0 0 auto}
+.rowrec img{object-fit:contain;background:var(--ink-3);border:1px solid var(--line);padding:2px}
+.rowrec .body{flex:1;min-width:0}
+.rowrec a.t{font-size:14.5px;text-decoration:none;color:var(--fg)}
+.rowrec a.t:hover{color:var(--tune)}
+.mono{font-family:var(--mono)}
+.pill{display:inline-flex;padding:4px 8px;border:1px solid var(--line);font:600 10px var(--mono);
+  text-transform:uppercase;letter-spacing:.4px;color:var(--fg-dim)}
+.pill.ok{color:var(--good);border-color:color-mix(in srgb,var(--good) 40%,transparent)}
+.pill.blk{color:var(--live);border-color:color-mix(in srgb,var(--live) 40%,transparent)}
+.note{border-left:3px solid var(--tune);padding-left:12px;color:var(--fg-dim);font-size:13px}
+a.src{color:var(--cool)}
+code,pre{font-family:var(--mono);font-size:12px}
+pre{background:var(--ink-3);border:1px solid var(--line);padding:12px;overflow:auto}
+.hidden{display:none}
+
+/* ---- the map page -------------------------------------------------------
+   The plate ships two readings, both already in the page. `map` is the frame's
+   own published image, laid into the frame's own pixel space so a pin lands on
+   the feature the source published. `schematic` is what the site draws for
+   itself: a field in that same space, a grid every eighth labelled with the
+   frame's own pixel numbers, and a nearest-place partition of the regions.
+   data-plate switches them, so the two can be compared with no rebuild. */
+.mapframe{display:flex;flex-direction:column;gap:8px}
+.mapframe h2{font-size:14px;margin:0;overflow-wrap:anywhere}
+.mapframe h3{font-size:13px;margin:12px 0 4px}
+.mapstage{position:relative;display:flex;flex-direction:column;gap:8px}
+.platewrap{position:relative;border:1px solid var(--line);background:var(--ink-3);overflow:hidden}
+.plate{display:block;width:100%;height:auto;max-height:62vh;touch-action:none;cursor:grab}
+.plate.dragging{cursor:grabbing}
+.platefield{fill:var(--ink-2)}
+.gridline{stroke:var(--line);stroke-width:1;vector-effect:non-scaling-stroke;opacity:.7}
+/* neither overlay layer may take a pointer: the pins and their hit circles sit above both, and a drag has
+   to reach the plate itself */
+.plate .platemap,.plate .plate-scaffold{pointer-events:none}
+.plate[data-plate="map"] .plate-scaffold{display:none}
+.plate[data-plate="schematic"] .platemap{display:none}
+.plate .regionzone{stroke:none}
+.plate .regionlabel{fill:var(--fg);font-weight:700;letter-spacing:.05em;text-anchor:middle;opacity:.9}
+.plate .ticklabel,.plate .ticklabely{fill:var(--fg-dim);font-weight:600;opacity:.8}
+.plate .ticklabel{text-anchor:middle}
+.plate .ticklabely{text-anchor:start}
+.mapctl button.platemode{min-width:auto;padding:5px 9px;font-size:11px}
+.mapctl button.platemode.on{background:var(--tune-soft);color:var(--tune);border-color:var(--tune-line)}
+.plate .pinhit{fill:transparent;cursor:pointer}
+.plate .pin{fill:var(--tune);stroke:var(--ink-0);stroke-width:2;vector-effect:non-scaling-stroke;cursor:pointer}
+.plate .pin:hover,.plate .pin:focus,.plate .pin.sel{fill:var(--live);stroke:var(--fg);outline:none}
+.mapctl{position:absolute;top:8px;right:8px;display:flex;gap:4px}
+.mapctl button{min-width:44px;min-height:42px;background:var(--ink-1);border:1px solid var(--line);
+  color:var(--fg);font:600 13px var(--mono);padding:5px 10px;cursor:pointer;border-radius:var(--r-glass)}
+.mapctl button:hover{background:var(--ink-4)}
+/* The panel sits under the plate on a phone: floating it over a 62vh plate
+   hides the part of the map it is describing, and a thumb is already covering
+   the bottom of the screen. On a wide screen it floats, as it always did. */
+.mappanel{background:var(--ink-1);border:1px solid var(--line);padding:10px 12px;
+  font-size:13px;line-height:1.42;box-shadow:var(--shadow);min-height:60px}
+.mappanel b{font-size:14px}
+.mappanel .mono{font-size:10.5px;color:var(--fg-dim)}
+
+/* a row a deep link opened: visible where the reader landed, and searchable afterwards */
+tr.hit td,li.hit{background:var(--tune-soft)}
+tr.hit{outline:1px solid var(--tune-line)}
+
+/* ---- wide screens ------------------------------------------------------- */
+@media (min-width:761px){
+  main.site{padding:22px 20px 80px;gap:16px}
+  h1{font-size:30px}
+  h2{font-size:21px}
+  h3{font-size:16px}
+  .card{padding:var(--gap)}
+  .grid{grid-template-columns:repeat(auto-fill,minmax(132px,1fr));gap:14px 10px}
+  .cell img{width:56px;height:56px}
+  .plate{max-height:74vh}
+  .tablewrap{overflow-x:auto;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch}
+  .tablewrap>table{min-width:560px}
+  .tablewrap>table.kindtable{min-width:0}
+  .mappanel{position:absolute;left:8px;bottom:8px;right:8px;max-width:440px;
+    max-height:55%;overflow:auto;min-height:0}
+}
+@media (max-width:430px){
+  /* the smallest phones: drop the word GAME from the picker and give the page rail its width back */
+  .gamepick>summary>span:first-child{display:none}
+}
+@media (min-width:900px){
+  .brand .name{display:inline}
+  nav.sitebar{flex:0 1 auto;overflow:visible;mask-image:none;-webkit-mask-image:none}
+  .gamepick{margin-left:auto}
+}

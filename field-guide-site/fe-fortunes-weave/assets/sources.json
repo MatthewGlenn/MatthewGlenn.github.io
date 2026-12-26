@@ -1,0 +1,496 @@
+{
+ "sources": [
+  {
+   "id": "nintendo-product-page",
+   "site": "Nintendo",
+   "role": "primary",
+   "licence": "proprietary, Nintendo; facts restated with a link, nothing copied",
+   "yields": [
+    "release date",
+    "platform",
+    "the publisher's own description of the game"
+   ],
+   "url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-2-games/Fire-Emblem-Fortune-s-Weave-2915498.html",
+   "expect": "ok",
+   "status": "ok",
+   "http": 200,
+   "contentType": "text/html",
+   "contentLengthHeader": "1109762",
+   "bytes": 1109762,
+   "readCapBytes": null,
+   "ms": 1338,
+   "sha256_16": "f7a800548a261bd3"
+  },
+  {
+   "id": "serenes-forest-weave",
+   "site": "Serenes Forest",
+   "role": "community-verified",
+   "licence": "TBA, check before use: the page footer states content not otherwise credited is copyright 2005-2020 to Aveyn Knight/VincentASM and credits the design to Joshua Moore, and states no reuse licence",
+   "yields": [
+    "dungeon table: enemy level, ore found, treasure chests, notes",
+    "paralogue windows per route, with rewards",
+    "missable events (Dietrich's path so far)",
+    "release date and news, e.g. the Expansion Pass of 2026-10-15"
+   ],
+   "url": "https://serenesforest.net/fortunes-weave/",
+   "expect": "ok",
+   "status": "unreachable",
+   "http": 522,
+   "contentType": "",
+   "bytes": 0,
+   "readCapBytes": null,
+   "error": "HTTP 522",
+   "ms": 20017,
+   "sha256_16": null
+  },
+  {
+   "id": "serenes-forest-weave-dungeons",
+   "site": "Serenes Forest",
+   "role": "community-verified",
+   "licence": "TBA, check before use",
+   "yields": [
+    "one row per dungeon: enemy level, ore, treasure chests, caveats such as 'cannot return'"
+   ],
+   "url": "https://serenesforest.net/fortunes-weave/miscellaneous/dungeons/",
+   "expect": "ok",
+   "status": "unreachable",
+   "http": 522,
+   "contentType": "",
+   "bytes": 0,
+   "readCapBytes": null,
+   "error": "HTTP 522",
+   "ms": 20151,
+   "sha256_16": null
+  },
+  {
+   "id": "serenes-forest-weave-missables",
+   "site": "Serenes Forest",
+   "role": "community-verified",
+   "licence": "TBA, check before use",
+   "yields": [
+    "optional events in Dagsion by chapter, with the trigger and the reward behind them"
+   ],
+   "url": "https://serenesforest.net/fortunes-weave/miscellaneous/missable-events/",
+   "expect": "ok",
+   "status": "unreachable",
+   "http": 522,
+   "contentType": "",
+   "bytes": 0,
+   "readCapBytes": null,
+   "error": "HTTP 522",
+   "ms": 19712,
+   "sha256_16": null
+  },
+  {
+   "id": "serenes-forest-weave-paralogues",
+   "site": "Serenes Forest",
+   "role": "community-verified",
+   "licence": "TBA, check before use",
+   "yields": [
+    "paralogue availability per route, where to accept each one and what it pays"
+   ],
+   "url": "https://serenesforest.net/fortunes-weave/miscellaneous/paralogues/",
+   "expect": "ok",
+   "status": "unreachable",
+   "http": 522,
+   "contentType": "",
+   "bytes": 0,
+   "readCapBytes": null,
+   "error": "HTTP 522",
+   "ms": 19779,
+   "sha256_16": null
+  },
+  {
+   "id": "fortunesweave-ledger",
+   "site": "fortunesweave.co.uk",
+   "role": "ledger",
+   "licence": "no reuse licence stated; the site states it is an unofficial, fan-made companion guide, not affiliated with, endorsed by or sponsored by Nintendo or Intelligent Systems. Its robots.txt allows the generic agent on the pages this pack reads and refuses a named list of AI crawlers outright: GPTBot, ClaudeBot, anthropic-ai, Google-Extended, Bytespider, CCBot, Amazonbot, meta-externalagent, Applebot-Extended, Diffbot and YouBot are each given 'Disallow: /'. This pass fetches it as the generic agent named in this registry's policy, one page at a time; rows are derived facts restated with a link, and no page text is redistributed.",
+   "yields": [
+    "world-map nodes: slug, kind, region, fog-of-war and Renown gates, connections, nearest posthouse",
+    "published map position per node (x, y in the site's 5382x4340 overworld mosaic, with the capture frame it was read from)",
+    "per-node gathering list and the site's own confidence flag (observed / verified / unverified)",
+    "dungeons with Renown cost and ideal level",
+    "paralogues with per-route accept windows and rewards",
+    "sidequests with per-route windows, rewards and deadlines",
+    "missables by route, part and chapter",
+    "DLC and expansion-pass waves, and the free-update version"
+   ],
+   "url": "https://fortunesweave.co.uk/map",
+   "expect": "ok",
+   "status": "ok",
+   "http": 200,
+   "contentType": "text/html; charset=utf-8",
+   "contentLengthHeader": null,
+   "bytes": 642301,
+   "readCapBytes": null,
+   "ms": 536,
+   "sha256_16": "6dc6401226ac91de"
+  },
+  {
+   "id": "reddit-fe-community",
+   "site": "Reddit (r/FE_Fortunes_Weave, r/fireemblem)",
+   "role": "cross-check",
+   "licence": "Reddit's terms; robots.txt disallows all agents, and the site publishes a public-content policy. Thread URLs may be recorded as a pointer, no post text is stored",
+   "yields": [
+    "cross-check only: threads where players describe the map, dungeons and calendar; no row in this pack rests on one"
+   ],
+   "url": "https://www.reddit.com/r/FE_Fortunes_Weave/",
+   "expect": "blocked",
+   "status": "reachable-note-blocked",
+   "http": 200,
+   "contentType": "text/html",
+   "contentLengthHeader": "8426",
+   "bytes": 8426,
+   "readCapBytes": null,
+   "ms": 80,
+   "sha256_16": "681c8d9d2170ccb5",
+   "access": "mcp-surfsense (house path) or a browser; plain fetch is refused"
+  },
+  {
+   "id": "fireemblemwiki-game",
+   "site": "Fire Emblem Wiki",
+   "role": "community-verified",
+   "licence": "TBA, check before use",
+   "yields": [
+    "release facts",
+    "countries, regions and named places of Dagda",
+    "units",
+    "classes",
+    "chapters"
+   ],
+   "url": "https://fireemblemwiki.org/wiki/Fire_Emblem:_Fortune%27s_Weave",
+   "expect": "ok",
+   "status": "ok",
+   "http": 200,
+   "contentType": "text/html; charset=UTF-8",
+   "contentLengthHeader": null,
+   "bytes": 154447,
+   "readCapBytes": null,
+   "ms": 1676,
+   "sha256_16": "934fb6eafa26921c"
+  },
+  {
+   "id": "game8-fe-game",
+   "site": "game8",
+   "role": "community-verified",
+   "licence": "proprietary; reuse refused without permission",
+   "yields": [
+    "recruitment",
+    "chapter walkthroughs",
+    "class data"
+   ],
+   "url": "https://game8.co/games/Fire-Emblem-Fortunes-Weave",
+   "expect": "ok",
+   "status": "ok",
+   "http": 200,
+   "contentType": "text/html; charset=utf-8",
+   "contentLengthHeader": "283507",
+   "bytes": 283507,
+   "readCapBytes": null,
+   "ms": 2284,
+   "sha256_16": "e334ca3fc13a5aa4"
+  },
+  {
+   "id": "game8-fe-recruitment",
+   "site": "game8",
+   "role": "community-verified",
+   "licence": "proprietary",
+   "yields": [
+    "recruitment conditions",
+    "hidden recruits"
+   ],
+   "url": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/618737",
+   "expect": "ok",
+   "status": "ok",
+   "http": 200,
+   "contentType": "text/html; charset=utf-8",
+   "contentLengthHeader": "191006",
+   "bytes": 191006,
+   "readCapBytes": null,
+   "ms": 655,
+   "sha256_16": "09aa471a67335f35"
+  },
+  {
+   "id": "fandom-fe-game",
+   "site": "Fandom",
+   "role": "cross-check",
+   "licence": "CC BY-SA, check the exact version before use",
+   "yields": [
+    "cross-check only"
+   ],
+   "url": "https://fireemblem.fandom.com/wiki/Fortune%27s_Weave",
+   "expect": "blocked",
+   "status": "blocked-asan",
+   "http": 403,
+   "contentType": "text/html; charset=UTF-8",
+   "bytes": 0,
+   "readCapBytes": null,
+   "error": "HTTP 403",
+   "ms": 1118,
+   "sha256_16": null,
+   "access": "browser-required"
+  },
+  {
+   "id": "local-roster-json",
+   "site": "local",
+   "role": "primary",
+   "licence": "own work, authored in this homelab",
+   "yields": [
+    "paths",
+    "characters",
+    "all_paths",
+    "late_joins"
+   ],
+   "url": "file://~/workspace/fe-fortunes-weave-stream/data/roster.json",
+   "expect": "skip",
+   "status": "skipped",
+   "http": null,
+   "bytes": 0,
+   "readCapBytes": null,
+   "error": "not fetched: this entry is a local file, not an endpoint on the network",
+   "ms": 0,
+   "localPath": "/Users/matthewglenn/workspace/fe-fortunes-weave-stream/data/roster.json",
+   "localCheck": "exists, 5945 bytes, sha256_16 a5a4fd3705ef0929",
+   "sha256_16": null,
+   "access": "local-file"
+  },
+  {
+   "id": "fireemblemwiki-characters",
+   "site": "Fire Emblem Wiki",
+   "role": "community-verified",
+   "licence": "TBA, check before use: no reuse licence is stated. robots.txt allows the generic agent with Crawl-delay: 10 and refuses Pinterestbot, BLEXBot, Amazonbot, Bytespider, meta-externalagent, AhrefsBot, MJ12bot, SemrushBot, YandexBot, meta-webindexer, Baiduspider and SBIntuitionsBot outright",
+   "yields": [
+    "one row per playable unit per path: recruit or guest, the chapter, and the recruitment price verbatim",
+    "the prologue table (3 units, their classes and chapters)",
+    "the post-Heroic-Games recruit table (6 units, no cost published)",
+    "the roster's completeness: 63 units in the Part I matrix, 3 in the prologue, 6 after it, 69 distinct"
+   ],
+   "url": "https://fireemblemwiki.org/wiki/List_of_characters_in_Fire_Emblem:_Fortune%27s_Weave",
+   "expect": "ok",
+   "status": "ok",
+   "http": 200,
+   "contentType": "text/html; charset=UTF-8",
+   "contentLengthHeader": null,
+   "bytes": 341577,
+   "readCapBytes": null,
+   "ms": 471,
+   "sha256_16": "e106175a5b174552"
+  },
+  {
+   "id": "fireemblemwiki-classes",
+   "site": "Fire Emblem Wiki",
+   "role": "community-verified",
+   "licence": "TBA, check before use; same robots.txt as the character list",
+   "yields": [
+    "one row per class: the ladder word (Unique, Beginner, Specialty, Advanced, Master, Divine), the route it unlocks on, unit types, innate abilities, the mastery ability, weapon-skill bonuses and movement-type skills",
+    "60 classes over six tiers"
+   ],
+   "url": "https://fireemblemwiki.org/wiki/List_of_classes_in_Fire_Emblem:_Fortune%27s_Weave",
+   "expect": "ok",
+   "status": "ok",
+   "http": 200,
+   "contentType": "text/html; charset=UTF-8",
+   "contentLengthHeader": null,
+   "bytes": 143475,
+   "readCapBytes": null,
+   "ms": 790,
+   "sha256_16": "2a42a47949535b8d"
+  },
+  {
+   "id": "fireemblemwiki-api",
+   "site": "Fire Emblem Wiki",
+   "role": "community-verified",
+   "licence": "TBA, check before use; same robots.txt. Read as raw wikitext, so the infobox's starting-class parameter could be read without a rendered-page fetch per unit",
+   "yields": [
+    "every cited unit's starting class from its own article's infobox",
+    "each unit's recruitment template: the per-path support and renown numbers, used only as a cross-check against the join matrix"
+   ],
+   "url": "https://fireemblemwiki.org/w/api.php?action=query&format=json&prop=revisions&rvslots=main&rvprop=content&titles=Alexandra",
+   "expect": "ok",
+   "status": "ok",
+   "http": 200,
+   "contentType": "application/json; charset=utf-8",
+   "contentLengthHeader": null,
+   "bytes": 12392,
+   "readCapBytes": null,
+   "ms": 1543,
+   "sha256_16": "c5a93ee675e38335"
+  },
+  {
+   "id": "fortunesweave-ledger-recruitment",
+   "site": "fortunesweave.co.uk",
+   "role": "ledger",
+   "licence": "no reuse licence stated; unofficial, fan-made companion guide, not affiliated with or endorsed by Nintendo or Intelligent Systems. Its robots.txt allows the generic agent on this page and refuses a named list of AI crawlers (GPTBot, ClaudeBot, anthropic-ai, Google-Extended, Bytespider, CCBot, Amazonbot, meta-externalagent, Applebot-Extended, Diffbot, YouBot); this pass fetched it as the generic agent named in this policy, one page at a time, and redistributes no page text",
+   "yields": [
+    "one row per character per path: renown level, support level with its partner, extras (gold, items, a quest, 'coin flip (pick Tails)'), earliest chapter, missable deadline",
+    "the roster of 65 characters: 62 with a recruitment row, plus the avatar and two NPCs",
+    "each unit's published class path"
+   ],
+   "url": "https://fortunesweave.co.uk/recruitment",
+   "expect": "ok",
+   "status": "ok",
+   "http": 200,
+   "contentType": "text/html; charset=utf-8",
+   "contentLengthHeader": null,
+   "bytes": 575572,
+   "readCapBytes": null,
+   "ms": 2404,
+   "sha256_16": "679faa5cc8d9aa1b"
+  },
+  {
+   "id": "fortunesweave-ledger-classes",
+   "site": "fortunesweave.co.uk",
+   "role": "ledger",
+   "licence": "no reuse licence stated; unofficial fan-made companion guide, same robots.txt as /recruitment",
+   "yields": [
+    "one row per class: tier, weapons with their proficiency ranks, movement type and range, class abilities, mastery skill",
+    "the certification gate: the proficiency ranks, level, renown and licence item the exam asks for",
+    "per-route unlock requirements for the classes a route or a sub-quest gates"
+   ],
+   "url": "https://fortunesweave.co.uk/classes",
+   "expect": "ok",
+   "status": "ok",
+   "http": 200,
+   "contentType": "text/html; charset=utf-8",
+   "contentLengthHeader": null,
+   "bytes": 539550,
+   "readCapBytes": null,
+   "ms": 1328,
+   "sha256_16": "d380a906e2b55551"
+  },
+  {
+   "id": "thegameswiki-fe-classes",
+   "site": "thegameswiki.com",
+   "role": "cross-check",
+   "licence": "no reuse licence stated",
+   "yields": [
+    "registered and probed, not used: this pass read no row from it"
+   ],
+   "url": "https://thegameswiki.com/fire-emblem-fortunes-weave/wiki/classes",
+   "expect": "blocked",
+   "status": "blocked-asan",
+   "http": 429,
+   "contentType": "text/html; charset=utf-8",
+   "bytes": 0,
+   "readCapBytes": null,
+   "error": "HTTP 429",
+   "ms": 632,
+   "sha256_16": null
+  },
+  {
+   "id": "fextralife-fe-recruits",
+   "site": "Fextralife",
+   "role": "cross-check",
+   "licence": "Valnet's terms; robots.txt states that use of any robot, crawler or other tool to scrape, harvest, extract or retrieve its content is prohibited without written permission, and names text and data mining and AI/ML dataset use as prohibited",
+   "yields": [
+    "registered and probed, not used: this pass read no row from it"
+   ],
+   "url": "https://fortunesweave.wiki.fextralife.com/Recruits",
+   "expect": "blocked",
+   "status": "reachable-note-blocked",
+   "http": 200,
+   "contentType": "text/html; charset=UTF-8",
+   "contentLengthHeader": null,
+   "bytes": 96238,
+   "readCapBytes": null,
+   "ms": 1173,
+   "sha256_16": "9e95d0b53b9acaa9"
+  },
+  {
+   "id": "fextralife-fe-classes",
+   "site": "Fextralife",
+   "role": "cross-check",
+   "licence": "Valnet's terms; same robots.txt as the recruits page",
+   "yields": [
+    "registered and probed, not used: this pass read no row from it"
+   ],
+   "url": "https://fortunesweave.wiki.fextralife.com/Classes",
+   "expect": "blocked",
+   "status": "reachable-note-blocked",
+   "http": 200,
+   "contentType": "text/html; charset=UTF-8",
+   "contentLengthHeader": null,
+   "bytes": 46804,
+   "readCapBytes": null,
+   "ms": 1558,
+   "sha256_16": "89f61062a603e530"
+  },
+  {
+   "id": "annasnotebook",
+   "site": "annasnotebook.net",
+   "role": "cross-check",
+   "licence": "the site publishes a crawling and data policy in robots.txt: reading single pages as an AI assistant answering a user's question is allowed with attribution; building a dataset out of the site, bulk or scripted retrieval, and an AI agent scraping it are forbidden without a site-issued access key",
+   "yields": [
+    "registered and probed, not used: this pass read no row from it"
+   ],
+   "url": "https://annasnotebook.net/en/classes/",
+   "expect": "blocked",
+   "status": "reachable-note-blocked",
+   "http": 200,
+   "contentType": "text/html",
+   "contentLengthHeader": null,
+   "bytes": 345870,
+   "readCapBytes": null,
+   "ms": 1921,
+   "sha256_16": "816acb43cf2d8012"
+  },
+  {
+   "id": "game8-fe-walkthrough",
+   "site": "game8",
+   "role": "community-verified",
+   "licence": "proprietary; reuse refused without permission. Its robots.txt, read 2026-10-22, names groups for Googlebot, SemrushBot, bingbot, dotbot, GPTBot and Google-Extended and refuses GPTBot, Google-Extended and dotbot outright; it carries no 'User-agent: *' group, so a generic agent is not disallowed. Facts are restated with a link and no page text is redistributed",
+   "yields": [
+    "the All Story Paths table: 60 chapter entries - Cai, Dietrich, Theodora and Leda with 12 Part I chapters each, Part 2: War with 6 and Part 3: Salvation with 6 - each with its chapter cell and its Turns figure",
+    "each chapter's own walkthrough page, linked from that table"
+   ],
+   "url": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/618786",
+   "expect": "ok",
+   "status": "ok",
+   "http": 200,
+   "contentType": "text/html; charset=utf-8",
+   "contentLengthHeader": "901071",
+   "bytes": 901071,
+   "readCapBytes": null,
+   "ms": 824,
+   "sha256_16": null,
+   "note": "probed by this card's own run rather than by tools/probe_sources.py: one page, read 2026-10-22 as the generic agent. sha256_16 is null because the body was not kept."
+  },
+  {
+   "id": "ign-fe-classes",
+   "site": "IGN",
+   "role": "cross-check",
+   "licence": "Ziff Davis's terms. Its robots.txt of 2026-10-22 states: 'Use of any robot, crawler, or other tool to scrape, harvest, extract, or retrieve any content on this website using automated means is prohibited without written permission from Ziff Davis', and names as prohibited uses text and data mining, the development or operation of AI or machine learning software or databases 'including by training, fine-tuning, embedding, and retrieval-augmented generation', and creating data sets containing its content",
+   "yields": [
+    "registered and REFUSED: no row in this pack rests on it, and the URL is recorded so the next pass reads the refusal instead of the page",
+    "the leads it publishes - a class list by tier with growth rates, class abilities and unlock channels, five dungeons holding a Key of the Diadem, the five chambers of the Temple of the Diadem with the Divine class each holds, and a per-chapter Free Time turn budget - are all stated by fireemblemwiki, fortunesweave.co.uk and game8, which this pass read instead"
+   ],
+   "url": "https://www.ign.com/wikis/fire-emblem-fortunes-weave/All_Classes_and_How_to_Unlock_Them",
+   "expect": "blocked",
+   "status": "reachable-note-blocked",
+   "http": 200,
+   "contentType": "text/html",
+   "contentLengthHeader": null,
+   "bytes": 0,
+   "readCapBytes": null,
+   "ms": 0,
+   "sha256_16": null,
+   "note": "NOT fetched by this pass: the status is 'reachable-note-blocked' because the page answers 200 to a plain request while the site's own robots.txt forbids automated retrieval, which is the same classification fextralife and annasnotebook carry. bytes is 0 because this pass read no body from it."
+  }
+ ],
+ "summary": {
+  "registered": 23,
+  "usable": 11,
+  "blockedBySite": 2,
+  "reachableButUnreadable": 5,
+  "skippedLocalFile": 1,
+  "unreachable": 4,
+  "failedExpectedOk": [
+   "serenes-forest-weave",
+   "serenes-forest-weave-dungeons",
+   "serenes-forest-weave-missables",
+   "serenes-forest-weave-paralogues"
+  ],
+  "note": "usable = endpoints that answered 200 to this probe and whose whole body was read, i.e. the endpoints a row can be sourced from: nintendo-product-page, fortunesweave-ledger, fireemblemwiki-game, game8-fe-game, game8-fe-recruitment, fireemblemwiki-characters, fireemblemwiki-classes, fireemblemwiki-api, fortunesweave-ledger-recruitment, fortunesweave-ledger-classes. blockedBySite = fandom-fe-game, thegameswiki-fe-classes: registered as expect: blocked, and it answered a plain fetch with 403. reachableButUnreadable = reddit-fe-community, fextralife-fe-recruits, fextralife-fe-classes, annasnotebook: registered as expect: blocked for a reason other than an HTTP refusal (it answered 200 with an automation interstitial rather than readable content, and an earlier plain fetch of it got 403), and no row in this pack rests on it. skippedLocalFile = local-roster-json, a file:// entry this probe does not fetch over the network. The earlier summary called a 403 and a skip 'usable' and reported 12 of 12; this one counts what the probe actually got, and bytes is the whole body, not the 400,000-byte read cap tools/probe_sources.py applies. Re-counted 2026-10-22 by the gap pass, which added two rows: game8's walkthrough table (ok) and IGN (reachable-note-blocked, refused in its own robots.txt and NOT fetched by that pass, so bytes is 0). The two rows come from the pass's own probes rather than from a full tools/probe_sources.py run, because that tool fetches every registered URL and IGN refuses."
+ },
+ "probedAt": "2026-10-21T16:40:53-0400"
+}

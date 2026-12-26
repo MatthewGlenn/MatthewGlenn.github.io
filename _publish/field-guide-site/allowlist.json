@@ -1,0 +1,12 @@
+{
+ "schema": "field-guide-site/allowlist@1",
+ "note": "Absolute home paths that the published tree is known to carry. Every entry is an already-public leak that comes from the data repo, not from the build; the gate refuses anything not listed here. Remove an entry only by fixing the data and rebuilding.",
+ "allow": [
+  {
+   "path": "/Users/matthewglenn/",
+   "files": ["fe-fortunes-weave/assets/sources.json"],
+   "reason": "The FE pack's source record carries a localPath into the private data repo. It is already served by the live site (identical bytes, sha256 a6d45d57…, verified 2026-12-26), so publishing it adds no new exposure. Removing it is a data-repo change and is tracked separately; delete this entry once that lands.",
+   "since": "2026-12-26"
+  }
+ ]
+}

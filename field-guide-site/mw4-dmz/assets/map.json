@@ -1,0 +1,625 @@
+{
+ "game": "mw4-dmz",
+ "title": "Call of Duty: Modern Warfare 4",
+ "label": "Hajin",
+ "statement": "Positions are the source map's own, drawn schematically.",
+ "plateNote": "Every pin is a row of the pack that carries a published position. The numbers are pixel coordinates inside the frame named above the plate; the frame's own image is not bundled and never drawn. What is drawn is a layout scaffold in that frame's own pixel space, so a pin is where the source says a place is: schematic, not photographic, and not an in-game position. The grid is part of that scaffold, not the game's printed grid.",
+ "frames": [
+  {
+   "mapId": "hajin-tacmap-dmzhead-1075x1036",
+   "width": 1075,
+   "height": 1036,
+   "basis": "DMZHEAD's own pin offsets in CSS pixels over its 1075x1036 rendering of the official Hajin Tac-Map image (the data-x / data-y attributes on each pin element, read 2026-10-21). x from the left edge, y from the top edge. No other source read publishes x/y for Hajin, and these cover the 13 major locations only.",
+   "pins": [
+    {
+     "id": "mwd-location-0001",
+     "name": "14th Political Prison",
+     "area": "Hajin",
+     "kind": "major location",
+     "region": "Northwest Hajin (NK)",
+     "x": 240,
+     "y": 365,
+     "items": []
+    },
+    {
+     "id": "mwd-location-0002",
+     "name": "Chang-san Air Base",
+     "area": "Hajin",
+     "kind": "major location",
+     "region": "Western Hajin (NK)",
+     "x": 176,
+     "y": 609,
+     "items": []
+    },
+    {
+     "id": "mwd-location-0003",
+     "name": "Deadtown",
+     "area": "Hajin",
+     "kind": "major location",
+     "region": "Southwest Hajin (NK)",
+     "x": 223,
+     "y": 775,
+     "items": []
+    },
+    {
+     "id": "mwd-location-0004",
+     "name": "Imjin Farmland",
+     "area": "Hajin",
+     "kind": "major location",
+     "region": "South-Southwest Hajin (SK)",
+     "x": 435,
+     "y": 871,
+     "items": []
+    },
+    {
+     "id": "mwd-location-0005",
+     "name": "Cheongun Village",
+     "area": "Hajin",
+     "kind": "major location",
+     "region": "Northern Hajin (SK)",
+     "x": 668,
+     "y": 466,
+     "items": []
+    },
+    {
+     "id": "mwd-location-0006",
+     "name": "Mirae General Hospital",
+     "area": "Hajin",
+     "kind": "major location",
+     "region": "North Central Hajin (SK)",
+     "x": 684,
+     "y": 577,
+     "items": []
+    },
+    {
+     "id": "mwd-location-0007",
+     "name": "Cheonwang Peak Array",
+     "area": "Hajin",
+     "kind": "major location",
+     "region": "Central Hajin (SK)",
+     "x": 598,
+     "y": 740,
+     "items": []
+    },
+    {
+     "id": "mwd-location-0008",
+     "name": "Haneul Nuclear Reactor",
+     "area": "Hajin",
+     "kind": "major location",
+     "region": "Northeast Hajin (SK)",
+     "x": 930,
+     "y": 462,
+     "items": []
+    },
+    {
+     "id": "mwd-location-0009",
+     "name": "NuriGO Mall",
+     "area": "Hajin",
+     "kind": "major location",
+     "region": "Northeast Hajin City (SK)",
+     "x": 837,
+     "y": 651,
+     "items": []
+    },
+    {
+     "id": "mwd-location-0010",
+     "name": "The Grid",
+     "area": "Hajin",
+     "kind": "major location",
+     "region": "Central Hajin City (SK)",
+     "x": 764,
+     "y": 714,
+     "items": []
+    },
+    {
+     "id": "mwd-location-0011",
+     "name": "Songdo Wharf",
+     "area": "Hajin",
+     "kind": "major location",
+     "region": "Eastern Hajin City (SK)",
+     "x": 977,
+     "y": 774,
+     "items": []
+    },
+    {
+     "id": "mwd-location-0012",
+     "name": "Wolves Stadium",
+     "area": "Hajin",
+     "kind": "major location",
+     "region": "South Central Hajin City (SK)",
+     "x": 720,
+     "y": 811,
+     "items": []
+    },
+    {
+     "id": "mwd-location-0013",
+     "name": "Hajin River Heights",
+     "area": "Hajin",
+     "kind": "major location",
+     "region": "Southeast Hajin (SK)",
+     "x": 772,
+     "y": 872,
+     "items": []
+    }
+   ]
+  }
+ ],
+ "refused": [],
+ "unpositioned": [
+  {
+   "id": "mwd-location-0014",
+   "name": "Prison",
+   "area": "14th Political Prison",
+   "kind": "named area",
+   "region": "Northwest Hajin (NK)"
+  },
+  {
+   "id": "mwd-location-0015",
+   "name": "The Fortress Prison Yard",
+   "area": "14th Political Prison",
+   "kind": "named area",
+   "region": "Northwest Hajin (NK)"
+  },
+  {
+   "id": "mwd-location-0016",
+   "name": "The Citadel",
+   "area": "14th Political Prison",
+   "kind": "named area",
+   "region": "Northwest Hajin (NK)"
+  },
+  {
+   "id": "mwd-location-0017",
+   "name": "Air Base Exterior",
+   "area": "Chang-san Air Base",
+   "kind": "named area",
+   "region": "Western Hajin (NK)"
+  },
+  {
+   "id": "mwd-location-0018",
+   "name": "Air Base Bunker",
+   "area": "Chang-san Air Base",
+   "kind": "named area",
+   "region": "Western Hajin (NK)"
+  },
+  {
+   "id": "mwd-location-0019",
+   "name": "Deadtown Exterior",
+   "area": "Deadtown",
+   "kind": "named area",
+   "region": "Southwest Hajin (NK)"
+  },
+  {
+   "id": "mwd-location-0020",
+   "name": "Re-Education Center",
+   "area": "Deadtown",
+   "kind": "named area",
+   "region": "Southwest Hajin (NK)"
+  },
+  {
+   "id": "mwd-location-0021",
+   "name": "Farmland Exterior",
+   "area": "Imjin Farmland",
+   "kind": "named area",
+   "region": "South-Southwest Hajin (SK)"
+  },
+  {
+   "id": "mwd-location-0022",
+   "name": "Jeong Loading Dock",
+   "area": "Imjin Farmland",
+   "kind": "named area",
+   "region": "South-Southwest Hajin (SK)"
+  },
+  {
+   "id": "mwd-location-0023",
+   "name": "Rice Mill",
+   "area": "Imjin Farmland",
+   "kind": "named area",
+   "region": "South-Southwest Hajin (SK)"
+  },
+  {
+   "id": "mwd-location-0024",
+   "name": "Russian Border Crossing",
+   "area": "Cheongun Village",
+   "kind": "named area",
+   "region": "Northern Hajin (SK)"
+  },
+  {
+   "id": "mwd-location-0025",
+   "name": "Cheongun Outskirts",
+   "area": "Cheongun Village",
+   "kind": "named area",
+   "region": "Northern Hajin (SK)"
+  },
+  {
+   "id": "mwd-location-0026",
+   "name": "Heavenly Luck Casino",
+   "area": "Cheongun Village",
+   "kind": "named area",
+   "region": "Northern Hajin (SK)"
+  },
+  {
+   "id": "mwd-location-0027",
+   "name": "Russian Border",
+   "area": "Cheongun Village",
+   "kind": "named area",
+   "region": "Northern Hajin (SK)"
+  },
+  {
+   "id": "mwd-location-0028",
+   "name": "Reactor",
+   "area": "Haneul Nuclear Reactor",
+   "kind": "named area",
+   "region": "Northeast Hajin (SK)"
+  },
+  {
+   "id": "mwd-location-0029",
+   "name": "South Korean Border Zone",
+   "area": "Haneul Nuclear Reactor",
+   "kind": "named area",
+   "region": "Northeast Hajin (SK)"
+  },
+  {
+   "id": "mwd-location-0030",
+   "name": "NuriGO East",
+   "area": "NuriGO Mall",
+   "kind": "named area",
+   "region": "Northeast Hajin City (SK)"
+  },
+  {
+   "id": "mwd-location-0031",
+   "name": "NuriGO West",
+   "area": "NuriGO Mall",
+   "kind": "named area",
+   "region": "Northeast Hajin City (SK)"
+  },
+  {
+   "id": "mwd-location-0032",
+   "name": "Nenshin Tech Complex",
+   "area": "The Grid",
+   "kind": "named area",
+   "region": "Central Hajin City (SK)"
+  },
+  {
+   "id": "mwd-location-0033",
+   "name": "DBN Headquarters",
+   "area": "The Grid",
+   "kind": "named area",
+   "region": "Central Hajin City (SK)"
+  },
+  {
+   "id": "mwd-location-0034",
+   "name": "Hanex Bank",
+   "area": "The Grid",
+   "kind": "named area",
+   "region": "Central Hajin City (SK)"
+  },
+  {
+   "id": "mwd-location-0035",
+   "name": "Minsok Art School",
+   "area": "The Grid",
+   "kind": "named area",
+   "region": "Central Hajin City (SK)"
+  },
+  {
+   "id": "mwd-location-0036",
+   "name": "Construction Zone",
+   "area": "The Grid",
+   "kind": "named area",
+   "region": "Central Hajin City (SK)"
+  },
+  {
+   "id": "mwd-location-0037",
+   "name": "Oamsik Turtle Island",
+   "area": "Songdo Wharf",
+   "kind": "named area",
+   "region": "Eastern Hajin City (SK)"
+  },
+  {
+   "id": "mwd-location-0038",
+   "name": "Shoreline Station",
+   "area": "Songdo Wharf",
+   "kind": "named area",
+   "region": "Eastern Hajin City (SK)"
+  },
+  {
+   "id": "mwd-location-0039",
+   "name": "Theatre",
+   "area": "Wolves Stadium",
+   "kind": "named area",
+   "region": "South Central Hajin City (SK)"
+  },
+  {
+   "id": "mwd-location-0040",
+   "name": "South Island",
+   "area": "Hajin River Heights",
+   "kind": "named area",
+   "region": "Southeast Hajin (SK)"
+  },
+  {
+   "id": "mwd-location-0041",
+   "name": "Jinseo Park Towers",
+   "area": "Hajin River Heights",
+   "kind": "named area",
+   "region": "Southeast Hajin (SK)"
+  },
+  {
+   "id": "mwd-location-0042",
+   "name": "Hajin River",
+   "area": "Hajin",
+   "kind": "minor point of interest",
+   "region": "Hajin"
+  },
+  {
+   "id": "mwd-location-0043",
+   "name": "Tong-il Village",
+   "area": "Hajin",
+   "kind": "minor point of interest",
+   "region": "Hajin"
+  },
+  {
+   "id": "mwd-location-0044",
+   "name": "Revolution Dam",
+   "area": "Hajin",
+   "kind": "minor point of interest",
+   "region": "Hajin"
+  },
+  {
+   "id": "mwd-location-0045",
+   "name": "Pyonghwa Village",
+   "area": "Hajin",
+   "kind": "minor point of interest",
+   "region": "Hajin"
+  },
+  {
+   "id": "mwd-location-0046",
+   "name": "Imjin Suburb",
+   "area": "Hajin",
+   "kind": "minor point of interest",
+   "region": "Hajin"
+  },
+  {
+   "id": "mwd-location-0047",
+   "name": "Mujin Pass",
+   "area": "Hajin",
+   "kind": "minor point of interest",
+   "region": "Hajin"
+  },
+  {
+   "id": "mwd-location-0048",
+   "name": "Daesong Ridge",
+   "area": "Hajin",
+   "kind": "minor point of interest",
+   "region": "Hajin"
+  },
+  {
+   "id": "mwd-location-0049",
+   "name": "Namjin Riverside",
+   "area": "Hajin",
+   "kind": "minor point of interest",
+   "region": "Hajin"
+  },
+  {
+   "id": "mwd-location-0050",
+   "name": "Compound Delta",
+   "area": "Hajin",
+   "kind": "compound",
+   "region": "Hajin"
+  },
+  {
+   "id": "mwd-location-0051",
+   "name": "Compound Echo",
+   "area": "Hajin River Heights",
+   "kind": "compound",
+   "region": "Southeast Hajin (SK)"
+  },
+  {
+   "id": "mwd-location-0052",
+   "name": "Donpyeong Gate",
+   "area": "The Grid",
+   "kind": "landmark",
+   "region": "Central Hajin City (SK)"
+  },
+  {
+   "id": "mwd-location-0053",
+   "name": "Hotel Lucera",
+   "area": "The Grid",
+   "kind": "landmark",
+   "region": "Central Hajin City (SK)"
+  },
+  {
+   "id": "mwd-location-0054",
+   "name": "City Hall",
+   "area": "NuriGO Mall",
+   "kind": "landmark",
+   "region": "Northeast Hajin City (SK)"
+  },
+  {
+   "id": "mwd-location-0055",
+   "name": "La Grande Vie",
+   "area": "Songdo Wharf",
+   "kind": "landmark",
+   "region": "Eastern Hajin City (SK)"
+  },
+  {
+   "id": "mwd-location-0056",
+   "name": "Baseball Stadium B Station",
+   "area": "Wolves Stadium",
+   "kind": "landmark",
+   "region": "South Central Hajin City (SK)"
+  },
+  {
+   "id": "mwd-location-0057",
+   "name": "Ginyeom-il Bridge",
+   "area": "Wolves Stadium",
+   "kind": "landmark",
+   "region": "South Central Hajin City (SK)"
+  },
+  {
+   "id": "mwd-location-0058",
+   "name": "Expressway No. 1",
+   "area": "Hajin",
+   "kind": "road",
+   "region": "Hajin"
+  },
+  {
+   "id": "mwd-location-0059",
+   "name": "Hanrim Village",
+   "area": "Hajin",
+   "kind": "village",
+   "region": "Hajin"
+  },
+  {
+   "id": "mwd-location-0060",
+   "name": "Admin Complex No. 2",
+   "area": "Hajin",
+   "kind": "stronghold",
+   "region": ""
+  },
+  {
+   "id": "mwd-location-0061",
+   "name": "Compound Alpha",
+   "area": "Hajin",
+   "kind": "compound",
+   "region": ""
+  },
+  {
+   "id": "mwd-location-0062",
+   "name": "Compound Bravo",
+   "area": "Hajin",
+   "kind": "compound",
+   "region": ""
+  },
+  {
+   "id": "mwd-location-0063",
+   "name": "Compound Charlie",
+   "area": "Hajin",
+   "kind": "compound",
+   "region": ""
+  },
+  {
+   "id": "mwd-location-0064",
+   "name": "Compound Foxtrot",
+   "area": "Hajin",
+   "kind": "compound",
+   "region": ""
+  },
+  {
+   "id": "mwd-location-0065",
+   "name": "Field Depot",
+   "area": "Chang-san Air Base",
+   "kind": "locked room",
+   "region": ""
+  },
+  {
+   "id": "mwd-location-0066",
+   "name": "Fire Station Storage",
+   "area": "Cheongun Village",
+   "kind": "locked room",
+   "region": ""
+  },
+  {
+   "id": "mwd-location-0067",
+   "name": "Han-Go Korean BBQ",
+   "area": "NuriGO Mall",
+   "kind": "landmark",
+   "region": ""
+  },
+  {
+   "id": "mwd-location-0068",
+   "name": "Jayon Warehouses",
+   "area": "Hajin",
+   "kind": "warehouses",
+   "region": ""
+  },
+  {
+   "id": "mwd-location-0069",
+   "name": "Old Barber Shop",
+   "area": "Songdo Wharf",
+   "kind": "locked room",
+   "region": ""
+  },
+  {
+   "id": "mwd-location-0070",
+   "name": "Police Station Armory",
+   "area": "Pyonghwa Village",
+   "kind": "locked room",
+   "region": ""
+  },
+  {
+   "id": "mwd-location-0071",
+   "name": "Russian Border Crossing (East)",
+   "area": "Hajin",
+   "kind": "border crossing",
+   "region": ""
+  },
+  {
+   "id": "mwd-location-0072",
+   "name": "Russian Border Crossing (West)",
+   "area": "Hajin",
+   "kind": "border crossing",
+   "region": ""
+  },
+  {
+   "id": "mwd-location-0073",
+   "name": "Silo Control Room",
+   "area": "Hajin",
+   "kind": "locked room",
+   "region": ""
+  },
+  {
+   "id": "mwd-location-0074",
+   "name": "Songdo Pier",
+   "area": "Hajin",
+   "kind": "pier",
+   "region": ""
+  },
+  {
+   "id": "mwd-location-0075",
+   "name": "Year of the Fire Horse statue",
+   "area": "The Grid",
+   "kind": "statue",
+   "region": ""
+  },
+  {
+   "id": "mwd-location-0076",
+   "name": "X01 Black Site",
+   "area": "Hajin",
+   "kind": "exclusion zone",
+   "region": ""
+  },
+  {
+   "id": "mwd-location-0077",
+   "name": "Deep Vault",
+   "area": "X01 Black Site",
+   "kind": "area",
+   "region": ""
+  },
+  {
+   "id": "mwd-location-0078",
+   "name": "Supply Depot",
+   "area": "X01 Black Site",
+   "kind": "area",
+   "region": ""
+  },
+  {
+   "id": "mwd-location-0079",
+   "name": "Underwater Lab Room",
+   "area": "X01 Black Site",
+   "kind": "area",
+   "region": ""
+  },
+  {
+   "id": "mwd-location-0080",
+   "name": "FOB pet area",
+   "area": "Forward Operating Base",
+   "kind": "area",
+   "region": ""
+  }
+ ],
+ "counts": {
+  "rows": 80,
+  "drawable": 13,
+  "refused": 0,
+  "unpositioned": 67
+ }
+}

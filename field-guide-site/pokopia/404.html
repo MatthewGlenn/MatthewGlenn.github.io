@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>Not found</title>
+<link rel="stylesheet" href="assets/design.css">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the data</a>
+<header class="sitehead">
+  <div class="headin">
+    <a class="brand" href="index.html" aria-label="Field Guide data, home"><span class="mark" aria-hidden="true">FG</span><span class="name">Field Guide</span></a>
+    <nav class="sitebar" aria-label="Pages in this game"><a href="index.html">Overview</a><a href="browse.html">Browse</a><a href="guides.html">Guides</a><a href="habitats.html">Habitats</a><a href="pokemon.html">Pokemon</a><a href="doors.html">Doors</a><a href="sources.html">Sources</a><a href="contribute.html">Contribute</a></nav>
+    <details class="gamepick">
+  <summary aria-label="Switch game"><span>Game</span> <b>Pokopia</b><span class="caret" aria-hidden="true"></span></summary>
+  <div class="gamemenu"><a href="../fe-fortunes-weave/index.html"><span>Fortune&#x27;s Weave</span></a><a href="../mw4-dmz/index.html"><span>MW4 DMZ</span></a><a href="../pokopia/index.html" class="on" aria-current="page"><span>Pokopia</span><span class="meta">current</span></a></div>
+</details>
+  </div>
+</header>
+<main class="site" id="main">
+<h1>Not found</h1>
+<p class="note">That path is not part of this site. Records are addressed by id, so a link that used to
+work may point at a record that was renamed or removed. Nothing is deleted silently: a retired row keeps
+its id in the pack and says why in its notes.</p>
+<div class="card col">
+  <b>Try</b>
+  <p><a href="index.html">Overview</a> · <a href="browse.html">Browse the data</a> ·
+  <a href="sources.html">Sources</a> · <a href="contribute.html">Contribute a fix</a></p>
+</div>
+</main>
+<script>
+/* Centre the active page tab in its rail, and let the game picker close the way a menu should. */
+(function () {
+  var on = document.querySelector(".sitebar a.on");
+  if (on && on.parentNode && on.parentNode.scrollWidth > on.parentNode.clientWidth) {
+    var rail = on.parentNode, a = on.getBoundingClientRect(), b = rail.getBoundingClientRect();
+    rail.scrollLeft += (a.left - b.left) - (b.width - a.width) / 2;
+  }
+  var pick = document.querySelector(".gamepick");
+  if (!pick) return;
+  document.addEventListener("click", function (e) { if (pick.open && !pick.contains(e.target)) pick.open = false; });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape") pick.open = false; });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>Pokémon Pokopia data</title>
+<link rel="stylesheet" href="assets/design.css">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the data</a>
+<header class="sitehead">
+  <div class="headin">
+    <a class="brand" href="index.html" aria-label="Field Guide data, home"><span class="mark" aria-hidden="true">FG</span><span class="name">Field Guide</span></a>
+    <nav class="sitebar" aria-label="Pages in this game"><a href="index.html" class="on" aria-current="page">Overview</a><a href="browse.html">Browse</a><a href="guides.html">Guides</a><a href="habitats.html">Habitats</a><a href="pokemon.html">Pokemon</a><a href="doors.html">Doors</a><a href="sources.html">Sources</a><a href="contribute.html">Contribute</a></nav>
+    <details class="gamepick">
+  <summary aria-label="Switch game"><span>Game</span> <b>Pokopia</b><span class="caret" aria-hidden="true"></span></summary>
+  <div class="gamemenu"><a href="../fe-fortunes-weave/index.html"><span>Fortune&#x27;s Weave</span></a><a href="../mw4-dmz/index.html"><span>MW4 DMZ</span></a><a href="../pokopia/index.html" class="on" aria-current="page"><span>Pokopia</span><span class="meta">current</span></a></div>
+</details>
+  </div>
+</header>
+<main class="site" id="main">
+<h1>Pokémon Pokopia — data</h1>
+<p class="note">I own none of the assets in this app. Pokémon Pokopia, its Pokémon, items, artwork, sprites and all related names and trademarks belong to Nintendo, Creatures Inc., GAME FREAK Inc. and The Pokémon Company. Item, recipe and Pokémon sprites and habitat images are shown for identification and reference only.</p>
+<p>Unofficial companion. Not affiliated with, endorsed by or sponsored by Nintendo or The Pokémon Company.</p>
+<div class="chips"><span class="pill">Recipes 321</span> <span class="pill">Items 430</span> <span class="pill">Areas 14</span> <span class="pill">Events 81</span> <span class="pill">Gating rows 321</span> <span class="pill">Item locations 430</span> </div>
+<div class="card col">
+  <b>What this is</b>
+  <p>The open data behind <b>Field Guide: Pokopia</b>. Every row carries its own sources. A value no
+  source states is the literal <span class="mono">TBA</span>, never a guess. Conflicts between sources are
+  recorded, not averaged.</p>
+  <p>Game: Pokemon Pokopia · Nintendo Switch 2 · released 2026-03-05 ·
+  data version 2026-12-25</p>
+</div>
+<div class="card col">
+  <b>Publishing and contributing</b>
+  <p>planned: this whole data repo becomes public so anyone can use the data and open a PR to fix an issue after the app is published in the App Store (owner decision GR-D3)</p>
+  <p>Repo: <span class="mono">TBA</span> · data licence:
+  <span class="mono">TBA: the owner picks a licence for our own data wording at publish. The facts still belong to the sources and the sprites to the rights holders, which the About states.</span></p>
+  <p><a href="contribute.html">How to open an issue or a PR</a></p>
+</div><div class="card col">
+  <b>What this site renders</b>
+  <ul>
+    <li><a href="browse.html">Browse — every recipes and item, with search and deep links</a></li>
+    <li><a href="guides.html">Guides — 1 rows, each with its id and its source</a></li>
+    <li><a href="habitats.html">Habitats — 275 rows, each with its id and its source</a></li>
+    <li><a href="pokemon.html">Pokemon — 395 rows, each with its id and its source</a></li>
+    <li><a href="doors.html">Doors — 7 rows, each with its id and its source</a></li>
+  </ul>
+</div>
+
+<div class="card col">
+  <b>Guides and sites that built this pack</b>
+  <p>Every fact in this app is traceable to a source. This is the list, with what each one was used for. Full list with each endpoint's probe status is on the
+  <a href="sources.html">Sources</a> page.</p>
+  <div class="tablewrap"><table><thead><tr><th>Source</th><th>Used for</th><th>Licence</th></tr></thead>
+    <tbody><tr>
+      <td data-label="Source"><a class="src" href="https://www.serebii.net/pokemonpokopia/">Serebii</a><br><span class="mono" style="font-size:10px">community-verified</span></td>
+      <td data-label="Used for">Item pages (locations), crafting and cooking indexes, every item and recipe sprite</td>
+      <td data-label="Licence" class="mono" style="font-size:11px">No licence stated; contents copyright Serebii.net, not redistributable</td>
+    </tr><tr>
+      <td data-label="Source"><a class="src" href="https://game8.co/games/Pokemon-Pokopia">game8</a><br><span class="mono" style="font-size:10px">community-verified</span></td>
+      <td data-label="Used for">Recipe materials and effects, unlock notes, event dates, cross-check</td>
+      <td data-label="Licence" class="mono" style="font-size:11px">Proprietary, all rights reserved, reuse refused without permission</td>
+    </tr><tr>
+      <td data-label="Source"><a class="src" href="https://www.nintendolife.com/guides/pokemon-pokopia-cooking-guide-all-food-recipes-flavours-and-effects">Nintendo Life</a><br><span class="mono" style="font-size:10px">community-verified</span></td>
+      <td data-label="Used for">Cooking recipes, flavours and effects, patch notes</td>
+      <td data-label="Licence" class="mono" style="font-size:11px">Proprietary, all rights reserved</td>
+    </tr><tr>
+      <td data-label="Source"><a class="src" href="https://pokopia.dev/crafting">Pokopia Tracker</a><br><span class="mono" style="font-size:10px">ledger</span></td>
+      <td data-label="Used for">Crafting recipe cross-check, habitat data, Pokémon dex ledger</td>
+      <td data-label="Licence" class="mono" style="font-size:11px">No licence stated; publishes a crawlable data ledger for citation</td>
+    </tr><tr>
+      <td data-label="Source"><a class="src" href="https://pokopiadex.com/recipes">PokopiaDex</a><br><span class="mono" style="font-size:10px">ledger</span></td>
+      <td data-label="Used for">Craftable item counts, building and habitat kit cross-check</td>
+      <td data-label="Licence" class="mono" style="font-size:11px">No licence stated; states no affiliation with Nintendo</td>
+    </tr><tr>
+      <td data-label="Source"><a class="src" href="https://www.pokemon.com/us/news/pokemon-pokopia-is-available-now-on-nintendo-switch-2">Pokémon.com (The Pokémon Company)</a><br><span class="mono" style="font-size:10px">primary</span></td>
+      <td data-label="Used for">Release date, event announcements</td>
+      <td data-label="Licence" class="mono" style="font-size:11px">Proprietary, The Pokémon Company International</td>
+    </tr><tr>
+      <td data-label="Source"><a class="src" href="https://pokopiarecipes.com/en/data/recipes">Poko-Pals Recipes ledger</a><br><span class="mono" style="font-size:10px">ledger</span></td>
+      <td data-label="Used for">Recipe cross-check</td>
+      <td data-label="Licence" class="mono" style="font-size:11px">Page states the ledger is intended for citation and crawling</td>
+    </tr><tr>
+      <td data-label="Source"><a class="src" href="https://bulbapedia.bulbagarden.net/wiki/Pokémon_Pokopia">Bulbapedia</a><br><span class="mono" style="font-size:10px">cross-check</span></td>
+      <td data-label="Used for">Cross-check only; no content copied</td>
+      <td data-label="Licence" class="mono" style="font-size:11px">CC BY-NC-SA 2.5, share-alike, non-commercial</td>
+    </tr><tr>
+      <td data-label="Source"><a class="src" href="https://github.com/Xzonn/PokemonPokopiaDatabase">Xzonn/PokemonPokopiaDatabase</a><br><span class="mono" style="font-size:10px">reference-only</span></td>
+      <td data-label="Used for">Reference only; no row, field or image was copied into this pack</td>
+      <td data-label="Licence" class="mono" style="font-size:11px">GPL-3.0, copyleft</td>
+    </tr><tr>
+      <td data-label="Source"><a class="src" href="https://github.com/PokeAPI/sprites">PokéAPI sprites</a><br><span class="mono" style="font-size:10px">ledger</span></td>
+      <td data-label="Used for">Pokémon sprites, one per dex record</td>
+      <td data-label="Licence" class="mono" style="font-size:11px">Pokémon sprites are Nintendo/Creatures/GAME FREAK property; the mirror is used for identification only</td>
+    </tr></tbody></table></div>
+</div>
+<div class="card col">
+  <b>Source registry</b>
+  <p>31 of 32 registered endpoints
+  were usable at the last probe (2026-12-23). Sprites copied:
+  429 items, 321 recipe outputs.</p>
+</div>
+</main>
+<script>
+/* Centre the active page tab in its rail, and let the game picker close the way a menu should. */
+(function () {
+  var on = document.querySelector(".sitebar a.on");
+  if (on && on.parentNode && on.parentNode.scrollWidth > on.parentNode.clientWidth) {
+    var rail = on.parentNode, a = on.getBoundingClientRect(), b = rail.getBoundingClientRect();
+    rail.scrollLeft += (a.left - b.left) - (b.width - a.width) / 2;
+  }
+  var pick = document.querySelector(".gamepick");
+  if (!pick) return;
+  document.addEventListener("click", function (e) { if (pick.open && !pick.contains(e.target)) pick.open = false; });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape") pick.open = false; });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,3370 @@
+{
+ "schemaVersion": 1,
+ "game": "pokopia",
+ "generatedAt": "2026-12-26T04:32:24Z",
+ "dataVersion": "2026-12-25",
+ "events": [
+  {
+   "id": "pkp-event-0001",
+   "game": "pokopia",
+   "name": "More Spores for Hoppip",
+   "starts": "2026-03-10T05:00",
+   "ends": "2026-03-25T04:59",
+   "rewards": [
+    {
+     "name": "Hoppip",
+     "cost": "TBA",
+     "currency": "TBA",
+     "kind": "pokemon"
+    },
+    {
+     "name": "Skiploom",
+     "cost": "TBA",
+     "currency": "TBA",
+     "kind": "pokemon"
+    },
+    {
+     "name": "Jumpluff",
+     "cost": "TBA",
+     "currency": "TBA",
+     "kind": "pokemon"
+    },
+    {
+     "name": "Yellow carpet (habitat)",
+     "cost": "TBA",
+     "currency": "TBA",
+     "kind": "habitat"
+    },
+    {
+     "name": "Field-trip friends (habitat)",
+     "cost": "TBA",
+     "currency": "TBA",
+     "kind": "habitat"
+    },
+    {
+     "name": "Dandelion lunchtime (habitat)",
+     "cost": "TBA",
+     "currency": "TBA",
+     "kind": "habitat"
+    },
+    {
+     "name": "Dandy flower seeds",
+     "cost": "5",
+     "currency": "Cotton Spores",
+     "kind": "item"
+    },
+    {
+     "name": "Flowery table setting",
+     "cost": "10",
+     "currency": "Cotton Spores",
+     "kind": "item"
+    },
+    {
+     "name": "Flower table",
+     "cost": "10",
+     "currency": "Cotton Spores",
+     "kind": "item"
+    },
+    {
+     "name": "Flower cushion",
+     "cost": "10",
+     "currency": "Cotton Spores",
+     "kind": "item"
+    },
+    {
+     "name": "Picnic blanket",
+     "cost": "15",
+     "currency": "Cotton Spores",
+     "kind": "item"
+    },
+    {
+     "name": "Hoppip water bottle",
+     "cost": "5",
+     "currency": "Cotton Spores",
+     "kind": "item"
+    },
+    {
+     "name": "Lunch box",
+     "cost": "5",
+     "currency": "Cotton Spores",
+     "kind": "item"
+    },
+    {
+     "name": "Juice trio",
+     "cost": "5",
+     "currency": "Cotton Spores",
+     "kind": "item"
+    },
+    {
+     "name": "Flower backpack",
+     "cost": "5",
+     "currency": "Cotton Spores",
+     "kind": "item"
+    },
+    {
+     "name": "Flower garland",
+     "cost": "5",
+     "currency": "Cotton Spores",
+     "kind": "item"
+    }
+   ],
+   "steps": [
+    "Talk to Hoppip at a rebuilt Pokemon Center to start the event.",
+    "Collect Cotton Spores, which are found on the Dream Islands.",
+    "Exchange Cotton Spores at the event trade stand for picnic-themed items.",
+    "Build the event habitats to befriend Hoppip, Skiploom and Jumpluff."
+   ],
+   "repeats": "TBA",
+   "source": [
+    {
+     "url": "https://www.serebii.net/pokemonpokopia/events/moresporesforhoppip.shtml",
+     "name": "Serebii",
+     "retrieved": "2026-10-16",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/585577",
+     "name": "game8",
+     "retrieved": "2026-10-16",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://www.pokemon.com/us/news/pokemon-pokopia-is-available-now-on-nintendo-switch-2",
+     "name": "Pokemon.com (The Pokemon Company)",
+     "retrieved": "2026-10-16",
+     "confidence": "verified"
+    }
+   ],
+   "notes": "Serebii lists March 10 to March 25 2026. game8 states 5 AM to 4:59 AM local time on those dates. Pokemon.com gives the same window. game8 claims Pokopia events recur every year; no Pokopia event had re-run by the 2026-10-16 retrieval date, so recurrence is left TBA.",
+   "kind": "timed-event"
+  },
+  {
+   "id": "pkp-event-0002",
+   "game": "pokopia",
+   "name": "Copycat Challenge",
+   "starts": "2026-04-01T05:00",
+   "ends": "2026-04-02T04:59",
+   "rewards": [
+    {
+     "name": "Inflatable Sudowoodo",
+     "cost": "TBA",
+     "currency": "TBA",
+     "kind": "item"
+    }
+   ],
+   "steps": [
+    "Wait for the Talk of the Town notification, or open the PC to trigger the Special Challenge.",
+    "Talk to a Pokemon with a speech bubble over its head to start a quiz.",
+    "Guess the Pokemon being imitated correctly three times to receive the Inflatable Sudowoodo decoration."
+   ],
+   "repeats": "TBA",
+   "source": [
+    {
+     "url": "https://www.serebii.net/pokemonpokopia/events/copycatchallenge.shtml",
+     "name": "Serebii",
+     "retrieved": "2026-10-16",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/585577",
+     "name": "game8",
+     "retrieved": "2026-10-16",
+     "confidence": "verified"
+    }
+   ],
+   "notes": "Single-day April Fools event on April 1 2026. Serebii gives the date only. game8's List of All Events prints the window as April 1 2026 5:00 AM to April 2 2026 4:59 AM local time and repeats the same window on its Delibird event page's All Regular Events table, so ends is now recorded from game8 (the 2026-10-16 pass had left it TBA because the page it read published the date only). Polygon lists April 1. game8 states the event is held every April 1; recurrence beyond the one 2026 run is unconfirmed, so repeats stays TBA.",
+   "kind": "timed-event"
+  },
+  {
+   "id": "pkp-event-0003",
+   "game": "pokopia",
+   "name": "Bulbasaur's Jump Rope Contest",
+   "starts": "2026-04-19T05:00",
+   "ends": "TBA",
+   "rewards": [
+    {
+     "name": "Leppa Berry",
+     "cost": "2",
+     "currency": "Jump Rope Contest score (jumps)",
+     "kind": "item"
+    },
+    {
+     "name": "Honey",
+     "cost": "6",
+     "currency": "Jump Rope Contest score (jumps)",
+     "kind": "item"
+    },
+    {
+     "name": "Star Piece",
+     "cost": "11",
+     "currency": "Jump Rope Contest score (jumps)",
+     "kind": "item"
+    },
+    {
+     "name": "Large Lost Relic",
+     "cost": "21",
+     "currency": "Jump Rope Contest score (jumps)",
+     "kind": "item"
+    },
+    {
+     "name": "Rainbow Feather",
+     "cost": "31",
+     "currency": "Jump Rope Contest score (jumps)",
+     "kind": "item"
+    },
+    {
+     "name": "Silver Feather",
+     "cost": "41",
+     "currency": "Jump Rope Contest score (jumps)",
+     "kind": "item"
+    },
+    {
+     "name": "Jump Rope Trophy",
+     "cost": "51",
+     "currency": "Jump Rope Contest score (jumps)",
+     "kind": "item"
+    },
+    {
+     "name": "Pokemetal",
+     "cost": "76",
+     "currency": "Jump Rope Contest score (jumps)",
+     "kind": "item"
+    },
+    {
+     "name": "Rare Pokemetal",
+     "cost": "101",
+     "currency": "Jump Rope Contest score (jumps)",
+     "kind": "item"
+    },
+    {
+     "name": "Rare Pokemetal",
+     "cost": "111",
+     "currency": "Jump Rope Contest score (jumps)",
+     "kind": "item"
+    },
+    {
+     "name": "Rare Pokemetal",
+     "cost": "121",
+     "currency": "Jump Rope Contest score (jumps)",
+     "kind": "item"
+    },
+    {
+     "name": "Rare Pokemetal",
+     "cost": "131",
+     "currency": "Jump Rope Contest score (jumps)",
+     "kind": "item"
+    },
+    {
+     "name": "Rare Pokemetal",
+     "cost": "141",
+     "currency": "Jump Rope Contest score (jumps)",
+     "kind": "item"
+    },
+    {
+     "name": "Rare Pokemetal",
+     "cost": "151",
+     "currency": "Jump Rope Contest score (jumps)",
+     "kind": "item"
+    }
+   ],
+   "steps": [
+    "Talk to Bulbasaur to start the contest, alone or with other players who visit your island.",
+    "Jump rope and record your highest score.",
+    "Collect the reward tier that matches your score."
+   ],
+   "repeats": true,
+   "source": [
+    {
+     "url": "https://www.serebii.net/pokemonpokopia/events/bulbasaur%27sjumpropecontest.shtml",
+     "name": "Serebii",
+     "retrieved": "2026-10-16",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/585577",
+     "name": "game8",
+     "retrieved": "2026-10-16",
+     "confidence": "verified"
+    }
+   ],
+   "notes": "Sources disagree on the April window's end day. Serebii lists April 19 to April 26 2026; game8 prints April 19 5:00 AM to April 27 4:59 AM local time and Polygon lists April 19-27, so ends stays TBA. All three sources list a second 2026 run (September 20-28), which this pass records separately as pkp-event-0079 so neither run is lost. repeats is true because the contest ran twice in 2026; annual recurrence beyond that is not stated. Reward quantities are as published: Leppa Berry x3, Honey x3, Star Piece x1, Large Lost Relic x3, Rainbow Feather x3, Silver Feather x3, Jump Rope Trophy x1, Pokemetal x30, Rare Pokemetal x10 per listed score tier.",
+   "kind": "timed-event"
+  },
+  {
+   "id": "pkp-event-0004",
+   "game": "pokopia",
+   "name": "Sableye's Gem Hunt",
+   "starts": "2026-04-29T05:00",
+   "ends": "TBA",
+   "rewards": [
+    {
+     "name": "Sableye",
+     "cost": "TBA",
+     "currency": "TBA",
+     "kind": "pokemon"
+    },
+    {
+     "name": "Treasure-hunting set (habitat)",
+     "cost": "TBA",
+     "currency": "TBA",
+     "kind": "habitat"
+    },
+    {
+     "name": "Digital camera",
+     "cost": "5",
+     "currency": "Red Crystal Fragments",
+     "kind": "item"
+    },
+    {
+     "name": "Map and compass",
+     "cost": "5",
+     "currency": "Red Crystal Fragments",
+     "kind": "item"
+    },
+    {
+     "name": "Oil lantern",
+     "cost": "2",
+     "currency": "Red Crystal Fragments",
+     "kind": "item"
+    },
+    {
+     "name": "Sleeping bag",
+     "cost": "10",
+     "currency": "Red Crystal Fragments",
+     "kind": "item"
+    },
+    {
+     "name": "Jewel wall decoration",
+     "cost": "2",
+     "currency": "Red Crystal Fragments",
+     "kind": "item"
+    },
+    {
+     "name": "Camping chair",
+     "cost": "5",
+     "currency": "Red Crystal Fragments",
+     "kind": "item"
+    },
+    {
+     "name": "Camping cooking pot",
+     "cost": "10",
+     "currency": "Red Crystal Fragments",
+     "kind": "item"
+    },
+    {
+     "name": "Treasure",
+     "cost": "5",
+     "currency": "Red Crystal Fragments",
+     "kind": "item"
+    },
+    {
+     "name": "Adventure kit",
+     "cost": "10",
+     "currency": "Red Crystal Fragments",
+     "kind": "item"
+    },
+    {
+     "name": "Tent kit",
+     "cost": "10",
+     "currency": "Red Crystal Fragments",
+     "kind": "item"
+    }
+   ],
+   "steps": [
+    "Talk to Sableye to start the event.",
+    "Mine Red Crystal Fragments, which are found on the Dream Islands.",
+    "Exchange Red Crystal Fragments at the event trade stand for the treasure-hunting item set.",
+    "Build the Treasure-hunting set habitat to befriend Sableye."
+   ],
+   "repeats": "TBA",
+   "source": [
+    {
+     "url": "https://www.serebii.net/pokemonpokopia/events/sableye%27sgemhunt.shtml",
+     "name": "Serebii",
+     "retrieved": "2026-10-16",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/585577",
+     "name": "game8",
+     "retrieved": "2026-10-16",
+     "confidence": "verified"
+    }
+   ],
+   "notes": "Both Serebii and game8 agree the event starts April 29 2026. They disagree on the end: Serebii says May 14 2026, game8 says May 13 at 4:59 AM local time and Polygon lists 'April 29 until May 13', so ends stays TBA rather than averaging the claims. Jewel wall decoration is received as a stack of 10. Recurrence is disputed so repeats is TBA.",
+   "kind": "timed-event"
+  },
+  {
+   "id": "pkp-event-0005",
+   "game": "pokopia",
+   "name": "Wish Upon a Jirachi",
+   "starts": "2026-06-23T05:00",
+   "ends": "2026-07-08T04:59",
+   "rewards": [
+    {
+     "name": "Jirachi",
+     "cost": "TBA",
+     "currency": "TBA",
+     "kind": "pokemon"
+    },
+    {
+     "name": "Surrounded by stars (habitat)",
+     "cost": "TBA",
+     "currency": "TBA",
+     "kind": "habitat"
+    },
+    {
+     "name": "Shooting Star (photo frame)",
+     "cost": "TBA",
+     "currency": "TBA",
+     "kind": "item"
+    },
+    {
+     "name": "Star closet",
+     "cost": "1",
+     "currency": "Shining Wish Note",
+     "kind": "item"
+    },
+    {
+     "name": "Starry-sky bed",
+     "cost": "1",
+     "currency": "Shining Wish Note",
+     "kind": "item"
+    },
+    {
+     "name": "Cloud table",
+     "cost": "1",
+     "currency": "Shining Wish Note",
+     "kind": "item"
+    },
+    {
+     "name": "Star-shaped dresser",
+     "cost": "1",
+     "currency": "Shining Wish Note",
+     "kind": "item"
+    },
+    {
+     "name": "Jirachi lamp",
+     "cost": "1",
+     "currency": "Shining Wish Note",
+     "kind": "item"
+    },
+    {
+     "name": "Moon clock",
+     "cost": "1",
+     "currency": "Shining Wish Note",
+     "kind": "item"
+    },
+    {
+     "name": "Star mat",
+     "cost": "1",
+     "currency": "Shining Wish Note",
+     "kind": "item"
+    },
+    {
+     "name": "Star wall decoration",
+     "cost": "1",
+     "currency": "Shining Wish Note",
+     "kind": "item"
+    },
+    {
+     "name": "Telescope",
+     "cost": "1",
+     "currency": "Shining Wish Note",
+     "kind": "item"
+    },
+    {
+     "name": "Cloud cannon",
+     "cost": "1",
+     "currency": "Shining Wish Note",
+     "kind": "item"
+    }
+   ],
+   "steps": [
+    "Talk to Jirachi to start the event and receive the Wish Note recipe.",
+    "Craft Wish Notes using the recipe Jirachi gives you.",
+    "Give Wish Notes to Pokemon in need and complete their requests to turn them into Shining Wish Notes.",
+    "Bring Shining Wish Notes to Jirachi to exchange for the star-themed item set.",
+    "Exchange 8 items with Jirachi to unlock the Shooting Star photo frame.",
+    "Build the Surrounded by stars habitat to befriend Jirachi."
+   ],
+   "repeats": "TBA",
+   "source": [
+    {
+     "url": "https://www.serebii.net/pokemonpokopia/events/wishuponajirachi.shtml",
+     "name": "Serebii",
+     "retrieved": "2026-10-16",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/585577",
+     "name": "game8",
+     "retrieved": "2026-10-16",
+     "confidence": "verified"
+    }
+   ],
+   "notes": "Both sources agree on June 23 to July 8 2026 and the 5 AM to 4:59 AM local-time window. Star wall decoration is received as a stack of 10. Recurrence is disputed so repeats is TBA.",
+   "kind": "timed-event"
+  },
+  {
+   "id": "pkp-event-0006",
+   "game": "pokopia",
+   "name": "Zorua's Hide-and-Sneak Contest",
+   "starts": "2026-07-19T05:00",
+   "ends": "2026-07-27T04:59",
+   "rewards": [
+    {
+     "name": "Lumber",
+     "cost": "2m28s",
+     "currency": "Hide-and-Sneak finish time",
+     "kind": "item"
+    },
+    {
+     "name": "Leppa Berry",
+     "cost": "2m11s",
+     "currency": "Hide-and-Sneak finish time",
+     "kind": "item"
+    },
+    {
+     "name": "Honey",
+     "cost": "1m56s",
+     "currency": "Hide-and-Sneak finish time",
+     "kind": "item"
+    },
+    {
+     "name": "Large Lost Relic",
+     "cost": "1m39s",
+     "currency": "Hide-and-Sneak finish time",
+     "kind": "item"
+    },
+    {
+     "name": "Hide-and-Sneak Trophy",
+     "cost": "1m30s",
+     "currency": "Hide-and-Sneak finish time",
+     "kind": "item"
+    },
+    {
+     "name": "Rainbow Feather",
+     "cost": "1m20s",
+     "currency": "Hide-and-Sneak finish time",
+     "kind": "item"
+    },
+    {
+     "name": "Silver Feather",
+     "cost": "1m11s",
+     "currency": "Hide-and-Sneak finish time",
+     "kind": "item"
+    },
+    {
+     "name": "Star Piece",
+     "cost": "1m00s",
+     "currency": "Hide-and-Sneak finish time",
+     "kind": "item"
+    },
+    {
+     "name": "Pokemetal",
+     "cost": "50s",
+     "currency": "Hide-and-Sneak finish time",
+     "kind": "item"
+    },
+    {
+     "name": "Rare Pokemetal",
+     "cost": "41s",
+     "currency": "Hide-and-Sneak finish time",
+     "kind": "item"
+    },
+    {
+     "name": "Rare Pokemetal",
+     "cost": "36s",
+     "currency": "Hide-and-Sneak finish time",
+     "kind": "item"
+    },
+    {
+     "name": "Rare Pokemetal",
+     "cost": "30s",
+     "currency": "Hide-and-Sneak finish time",
+     "kind": "item"
+    },
+    {
+     "name": "Rare Pokemetal",
+     "cost": "26s",
+     "currency": "Hide-and-Sneak finish time",
+     "kind": "item"
+    },
+    {
+     "name": "Rare Pokemetal",
+     "cost": "20s",
+     "currency": "Hide-and-Sneak finish time",
+     "kind": "item"
+    }
+   ],
+   "steps": [
+    "Talk to Zorua to start the contest, alone or with other players who visit your island.",
+    "Play hide-and-sneak and reach the goal as fast as you can.",
+    "Collect the reward tier that matches your finish time."
+   ],
+   "repeats": "TBA",
+   "source": [
+    {
+     "url": "https://www.serebii.net/pokemonpokopia/events/zorua%27shide-and-sneakcontest.shtml",
+     "name": "Serebii",
+     "retrieved": "2026-10-16",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/585577",
+     "name": "game8",
+     "retrieved": "2026-10-16",
+     "confidence": "verified"
+    }
+   ],
+   "notes": "Both sources agree on July 19 to July 27 2026 and the 5 AM to 4:59 AM local-time window. The cost column holds the finish-time threshold for each reward tier. Recurrence is disputed so repeats is TBA.",
+   "kind": "timed-event"
+  },
+  {
+   "id": "pkp-event-0007",
+   "game": "pokopia",
+   "name": "Fetching Scales for Feebas",
+   "starts": "2026-08-13T05:00",
+   "ends": "2026-08-28T04:59",
+   "rewards": [
+    {
+     "name": "Feebas",
+     "cost": "TBA",
+     "currency": "TBA",
+     "kind": "pokemon"
+    },
+    {
+     "name": "Milotic",
+     "cost": "TBA",
+     "currency": "TBA",
+     "kind": "pokemon"
+    },
+    {
+     "name": "Exciting Beach (habitat)",
+     "cost": "TBA",
+     "currency": "TBA",
+     "kind": "habitat"
+    },
+    {
+     "name": "Marine Leisure (habitat)",
+     "cost": "TBA",
+     "currency": "TBA",
+     "kind": "habitat"
+    },
+    {
+     "name": "Prism Scale",
+     "cost": "TBA",
+     "currency": "TBA",
+     "kind": "item"
+    },
+    {
+     "name": "Beach Volleyball Set",
+     "cost": "15",
+     "currency": "Prism Scales",
+     "kind": "item"
+    },
+    {
+     "name": "Sand Bed",
+     "cost": "10",
+     "currency": "Prism Scales",
+     "kind": "item"
+    },
+    {
+     "name": "Swim Ring",
+     "cost": "5",
+     "currency": "Prism Scales",
+     "kind": "item"
+    },
+    {
+     "name": "Big Swim Ring",
+     "cost": "10",
+     "currency": "Prism Scales",
+     "kind": "item"
+    },
+    {
+     "name": "Floating Lantern",
+     "cost": "10",
+     "currency": "Prism Scales",
+     "kind": "item"
+    },
+    {
+     "name": "Cooler",
+     "cost": "10",
+     "currency": "Prism Scales",
+     "kind": "item"
+    }
+   ],
+   "steps": [
+    "Talk to Feebas at the Pokemon Center. No code or story prerequisite is needed; the event starts automatically when live.",
+    "Find Prism Scales around the island.",
+    "Exchange Prism Scales at the event trade stand.",
+    "Build the new habitats. Buying the Beach Volleyball Set and the Sand Bed first unlocks them.",
+    "Milotic appears once the habitats are built."
+   ],
+   "repeats": "TBA",
+   "source": [
+    {
+     "url": "https://www.serebii.net/pokemonpokopia/events/fetchingscalesforfeebas.shtml",
+     "name": "Serebii",
+     "retrieved": "2026-10-16",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/585577",
+     "name": "game8",
+     "retrieved": "2026-10-16",
+     "confidence": "verified"
+    }
+   ],
+   "notes": "Full item set costs 60 Prism Scales. Serebii and game8 agree on the August 13 to August 28 2026 window and on all exchange rates. Prism Scale (outdoors) is a placeable decoration variant obtained by a special method and is not registered in the collection. Recurrence is disputed so repeats is TBA.",
+   "kind": "timed-event"
+  },
+  {
+   "id": "pkp-event-0008",
+   "game": "pokopia",
+   "name": "Pumpkaboo's Sweet Surprises",
+   "starts": "2026-10-17T05:00",
+   "ends": "2026-11-01T04:59",
+   "rewards": [
+    {
+     "name": "Pumpkaboo",
+     "cost": "TBA",
+     "currency": "TBA",
+     "kind": "pokemon"
+    },
+    {
+     "name": "Gourgeist",
+     "cost": "TBA",
+     "currency": "TBA",
+     "kind": "pokemon"
+    },
+    {
+     "name": "Give me something good to eat (habitat)",
+     "cost": "TBA",
+     "currency": "TBA",
+     "kind": "habitat"
+    },
+    {
+     "name": "Creepy pumpkins (habitat)",
+     "cost": "TBA",
+     "currency": "TBA",
+     "kind": "habitat"
+    },
+    {
+     "name": "Trick or Treat (photo frame)",
+     "cost": "TBA",
+     "currency": "TBA",
+     "kind": "item"
+    },
+    {
+     "name": "Eerie Statue",
+     "cost": "3",
+     "currency": "Pumpkin Candy",
+     "kind": "item"
+    },
+    {
+     "name": "Cofagrigus locker",
+     "cost": "3",
+     "currency": "Pumpkin Candy",
+     "kind": "item"
+    },
+    {
+     "name": "Candy bucket",
+     "cost": "2",
+     "currency": "Pumpkin Candy",
+     "kind": "item"
+    },
+    {
+     "name": "Trevenant streetlight",
+     "cost": "2",
+     "currency": "Pumpkin Candy",
+     "kind": "item"
+    },
+    {
+     "name": "Pumpkin lantern",
+     "cost": "2",
+     "currency": "Pumpkin Candy",
+     "kind": "item"
+    },
+    {
+     "name": "Pumpkin lantern tower",
+     "cost": "2",
+     "currency": "Pumpkin Candy",
+     "kind": "item"
+    },
+    {
+     "name": "Ghost smoke projector",
+     "cost": "3",
+     "currency": "Pumpkin Candy",
+     "kind": "item"
+    },
+    {
+     "name": "Huge table",
+     "cost": "1",
+     "currency": "Pumpkin Candy",
+     "kind": "item"
+    },
+    {
+     "name": "Fun balloons",
+     "cost": "2",
+     "currency": "Pumpkin Candy",
+     "kind": "item"
+    }
+   ],
+   "steps": [
+    "Rebuild at least one Pokemon Center and learn Camouflage from Zorua at Bleak Beach.",
+    "Talk to Pumpkaboo near a rebuilt Pokemon Center to start the event.",
+    "Camouflage as objects and surprise other Pokemon to earn Pumpkin Candy.",
+    "Exchange Pumpkin Candy at the Pokemon Center for the event furniture set.",
+    "Build the event habitats to befriend Pumpkaboo and Gourgeist."
+   ],
+   "repeats": "TBA",
+   "source": [
+    {
+     "url": "https://www.serebii.net/pokemonpokopia/events/pumpkaboo%27ssweetsurprises.shtml",
+     "name": "Serebii",
+     "retrieved": "2026-10-16",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://www.pokemon.com/us/news/gather-pumpkin-candy-for-pumpkaboo-in-pokemon-pokopia",
+     "name": "Pokemon.com (The Pokemon Company)",
+     "retrieved": "2026-10-16",
+     "confidence": "verified"
+    }
+   ],
+   "notes": "Serebii and Pokemon.com agree on October 17 2026 at 5 AM local time to November 1 2026 at 4:59 AM local time. Pumpkaboo and Gourgeist remain in town after the event ends. Exchange all items with Pumpkaboo to unlock the Trick or Treat frame. This event had not started as of the 2026-10-16 retrieval date. Recurrence is disputed so repeats is TBA.",
+   "kind": "timed-event"
+  },
+  {
+   "id": "pkp-event-0079",
+   "game": "pokopia",
+   "name": "Bulbasaur's Jump Rope Contest (2nd run)",
+   "starts": "2026-09-20T05:00",
+   "ends": "2026-09-28T04:59",
+   "rewards": [
+    {
+     "name": "Leppa Berry",
+     "cost": "2",
+     "currency": "Jump Rope Contest score (jumps)",
+     "kind": "item"
+    },
+    {
+     "name": "Honey",
+     "cost": "6",
+     "currency": "Jump Rope Contest score (jumps)",
+     "kind": "item"
+    },
+    {
+     "name": "Star Piece",
+     "cost": "11",
+     "currency": "Jump Rope Contest score (jumps)",
+     "kind": "item"
+    },
+    {
+     "name": "Large Lost Relic",
+     "cost": "21",
+     "currency": "Jump Rope Contest score (jumps)",
+     "kind": "item"
+    },
+    {
+     "name": "Rainbow Feather",
+     "cost": "31",
+     "currency": "Jump Rope Contest score (jumps)",
+     "kind": "item"
+    },
+    {
+     "name": "Silver Feather",
+     "cost": "41",
+     "currency": "Jump Rope Contest score (jumps)",
+     "kind": "item"
+    },
+    {
+     "name": "Jump Rope Trophy",
+     "cost": "51",
+     "currency": "Jump Rope Contest score (jumps)",
+     "kind": "item"
+    },
+    {
+     "name": "Pokemetal",
+     "cost": "76",
+     "currency": "Jump Rope Contest score (jumps)",
+     "kind": "item"
+    },
+    {
+     "name": "Rare Pokemetal",
+     "cost": "101",
+     "currency": "Jump Rope Contest score (jumps)",
+     "kind": "item"
+    },
+    {
+     "name": "Rare Pokemetal",
+     "cost": "111",
+     "currency": "Jump Rope Contest score (jumps)",
+     "kind": "item"
+    },
+    {
+     "name": "Rare Pokemetal",
+     "cost": "121",
+     "currency": "Jump Rope Contest score (jumps)",
+     "kind": "item"
+    },
+    {
+     "name": "Rare Pokemetal",
+     "cost": "131",
+     "currency": "Jump Rope Contest score (jumps)",
+     "kind": "item"
+    },
+    {
+     "name": "Rare Pokemetal",
+     "cost": "141",
+     "currency": "Jump Rope Contest score (jumps)",
+     "kind": "item"
+    },
+    {
+     "name": "Rare Pokemetal",
+     "cost": "151",
+     "currency": "Jump Rope Contest score (jumps)",
+     "kind": "item"
+    }
+   ],
+   "steps": [
+    "Talk to Bulbasaur to start the contest, alone or with other players who visit your island.",
+    "Jump rope and record your highest score.",
+    "Collect the reward tier that matches your score."
+   ],
+   "repeats": true,
+   "source": [
+    {
+     "url": "https://www.serebii.net/pokemonpokopia/events/bulbasaur%27sjumpropecontest.shtml",
+     "name": "Serebii",
+     "retrieved": "2026-12-23",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/586894",
+     "name": "Game8",
+     "retrieved": "2026-12-23",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/585577",
+     "name": "Game8",
+     "retrieved": "2026-12-23",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://www.polygon.com/pokemon-pokopia-event-schedule-holiday-dates/",
+     "name": "Polygon",
+     "retrieved": "2026-12-23",
+     "confidence": "verified"
+    }
+   ],
+   "notes": "Second 2026 run of the same contest. Serebii lists both windows on one page (April 19-26 and September 20-28 2026); game8 calls it 'Bulbasaur's Jump Rope Contest (2nd)' and prints September 20 5:00 AM to September 28 4:59 AM local time; Polygon lists Sept. 20-28. All three agree on the window, so it is recorded in full. Rewards are the score-tier table Serebii publishes once for the contest and the April row carries. repeats is true because the contest ran twice in 2026. The April run is pkp-event-0003.",
+   "kind": "timed-event"
+  },
+  {
+   "id": "pkp-event-0080",
+   "game": "pokopia",
+   "name": "Apples to Applin",
+   "starts": "2026-11-16T05:00",
+   "ends": "2026-12-01T04:59",
+   "rewards": [
+    {
+     "name": "Applin",
+     "cost": "TBA",
+     "currency": "TBA",
+     "kind": "pokemon"
+    },
+    {
+     "name": "Flapple",
+     "cost": "TBA",
+     "currency": "TBA",
+     "kind": "pokemon"
+    },
+    {
+     "name": "Appletun",
+     "cost": "TBA",
+     "currency": "TBA",
+     "kind": "pokemon"
+    },
+    {
+     "name": "Dipplin",
+     "cost": "TBA",
+     "currency": "TBA",
+     "kind": "pokemon"
+    },
+    {
+     "name": "Hydrapple",
+     "cost": "TBA",
+     "currency": "TBA",
+     "kind": "pokemon"
+    },
+    {
+     "name": "Abundant apples (habitat)",
+     "cost": "TBA",
+     "currency": "TBA",
+     "kind": "habitat"
+    },
+    {
+     "name": "Sweet apple pie (habitat)",
+     "cost": "TBA",
+     "currency": "TBA",
+     "kind": "habitat"
+    },
+    {
+     "name": "Apple kitchen (habitat)",
+     "cost": "TBA",
+     "currency": "TBA",
+     "kind": "habitat"
+    },
+    {
+     "name": "Syrupy Apple seeds",
+     "cost": "5",
+     "currency": "Syrupy Apples",
+     "kind": "item"
+    },
+    {
+     "name": "Dipplin mixing bowl",
+     "cost": "15",
+     "currency": "Syrupy Apples",
+     "kind": "item"
+    },
+    {
+     "name": "Appley blender",
+     "cost": "15",
+     "currency": "Syrupy Apples",
+     "kind": "item"
+    },
+    {
+     "name": "Apple pie",
+     "cost": "10",
+     "currency": "Syrupy Apples",
+     "kind": "item"
+    },
+    {
+     "name": "Harvest basket",
+     "cost": "10",
+     "currency": "Syrupy Apples",
+     "kind": "item"
+    },
+    {
+     "name": "Cooking utensils",
+     "cost": "10",
+     "currency": "Syrupy Apples",
+     "kind": "item"
+    },
+    {
+     "name": "Kitchen scale",
+     "cost": "15",
+     "currency": "Syrupy Apples",
+     "kind": "item"
+    }
+   ],
+   "steps": [
+    "Talk to Applin at a rebuilt Pokemon Center to start the event.",
+    "Collect Syrupy Apples, which are found on Dream Islands and are easiest to spot on trees.",
+    "Exchange Syrupy Apples at Applin inside the Pokemon Center for the event's apple-themed items.",
+    "Build the Abundant apples, Sweet apple pie and Apple kitchen habitats to befriend Applin, Flapple, Appletun, Dipplin and Hydrapple."
+   ],
+   "repeats": "TBA",
+   "source": [
+    {
+     "url": "https://www.serebii.net/pokemonpokopia/events/applestoapplin.shtml",
+     "name": "Serebii",
+     "retrieved": "2026-12-23",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/637195",
+     "name": "Game8",
+     "retrieved": "2026-12-23",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/585577",
+     "name": "Game8",
+     "retrieved": "2026-12-23",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://www.polygon.com/pokemon-pokopia-event-schedule-holiday-dates/",
+     "name": "Polygon",
+     "retrieved": "2026-12-23",
+     "confidence": "verified"
+    }
+   ],
+   "notes": "Serebii and game8 agree on November 16 5:00 AM to December 1 4:59 AM local time; Polygon lists Nov. 16 until Dec. 1. Serebii and game8 agree on every exchange cost (Syrupy Apple seeds x5 for 5 Syrupy Apples; Dipplin mixing bowl, Appley blender and Kitchen scale 15 each; Apple pie, Harvest basket and Cooking utensils 10 each). Applin is befriended by talking to it during the event, and Flapple, Appletun, Dipplin and Hydrapple need the event habitats. game8 states the event only appears in towns with a rebuilt Pokemon Center and does not occur in Bubbly Basin or on Cloud Islands. recurrence is unconfirmed so repeats is TBA.",
+   "kind": "timed-event"
+  },
+  {
+   "id": "pkp-event-0081",
+   "game": "pokopia",
+   "name": "Delibird's Gift Swap",
+   "starts": "2026-12-11T05:00",
+   "ends": "2027-01-10T04:59",
+   "rewards": [
+    {
+     "name": "Delibird",
+     "cost": "TBA",
+     "currency": "TBA",
+     "kind": "pokemon"
+    },
+    {
+     "name": "Present delivery (habitat)",
+     "cost": "25",
+     "currency": "White Gift Box",
+     "kind": "habitat"
+    },
+    {
+     "name": "Snowflake party cooking pot",
+     "cost": "10",
+     "currency": "White Gift Box",
+     "kind": "item"
+    },
+    {
+     "name": "Jukebox",
+     "cost": "10",
+     "currency": "White Gift Box",
+     "kind": "item"
+    },
+    {
+     "name": "Sleigh",
+     "cost": "5",
+     "currency": "White Gift Box",
+     "kind": "item"
+    },
+    {
+     "name": "Ornamental Stantler",
+     "cost": "10",
+     "currency": "White Gift Box",
+     "kind": "item"
+    },
+    {
+     "name": "Decorated tree",
+     "cost": "5",
+     "currency": "White Gift Box",
+     "kind": "item"
+    },
+    {
+     "name": "Presents",
+     "cost": "5",
+     "currency": "White Gift Box",
+     "kind": "item"
+    },
+    {
+     "name": "Stocking",
+     "cost": "5",
+     "currency": "White Gift Box",
+     "kind": "item"
+    },
+    {
+     "name": "Special platter",
+     "cost": "5",
+     "currency": "White Gift Box",
+     "kind": "item"
+    },
+    {
+     "name": "Festive wall decoration",
+     "cost": "5",
+     "currency": "White Gift Box",
+     "kind": "item"
+    },
+    {
+     "name": "Delibird clock",
+     "cost": "10",
+     "currency": "White Gift Box",
+     "kind": "item"
+    },
+    {
+     "name": "Festive awning",
+     "cost": "5",
+     "currency": "White Gift Box",
+     "kind": "item"
+    },
+    {
+     "name": "Countdown fireworks launcher",
+     "cost": "TBA",
+     "currency": "TBA",
+     "kind": "item"
+    },
+    {
+     "name": "Party cake",
+     "cost": "20",
+     "currency": "Red Gift Box",
+     "kind": "item"
+    }
+   ],
+   "steps": [
+    "Talk to Delibird near a rebuilt Pokemon Center to start the event and befriend them; Delibird hands you the snowflake party cooking pot.",
+    "Collect White Gift Boxes and Red Gift Boxes on Dream Islands, reached by showing a doll to Drifloon. Both kinds appear during Part 1; only Red Gift Boxes appear during Part 2.",
+    "Trade the gift boxes at the Pokemon Center: White Gift Boxes are exchanged during Part 1 and Red Gift Boxes during Part 2, and the items on offer differ between the two parts.",
+    "Put Red Gift Boxes into the snowflake party cooking pot and host a party with your Pokemon; the first party during the event earns the countdown fireworks launcher and the pot becomes a special dish.",
+    "Place the countdown fireworks launcher in your town: from December 26 its lights illuminate one by one, and it launches fireworks at midnight on January 1, 2027."
+   ],
+   "repeats": "TBA",
+   "source": [
+    {
+     "url": "https://www.pokemon.com/us/news/delibirds-gift-swap-event-delivers-festive-fun-in-pokemon-pokopia",
+     "name": "Pokemon.com (The Pokemon Company)",
+     "retrieved": "2026-12-23",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://www.nintendo.com/us/whatsnew/join-the-delibird-gift-collection-event-in-pokemon-pokopia/",
+     "name": "Nintendo",
+     "retrieved": "2026-12-23",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/650953",
+     "name": "Game8",
+     "retrieved": "2026-12-23",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/585577",
+     "name": "Game8",
+     "retrieved": "2026-12-23",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://www.serebii.net/pokemonpokopia/events/delibird%27sgiftswap.shtml",
+     "name": "Serebii",
+     "retrieved": "2026-12-23",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://www.serebii.net/pokemonpokopia/events/delibird%27sgiftswappart2.shtml",
+     "name": "Serebii",
+     "retrieved": "2026-12-23",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://www.polygon.com/pokemon-pokopia-event-schedule-holiday-dates/",
+     "name": "Polygon",
+     "retrieved": "2026-12-23",
+     "confidence": "verified"
+    }
+   ],
+   "notes": "Official dates (Pokemon.com and Nintendo) win: the two-part event runs December 11 2026 5:00 AM to January 10 2027 4:59 AM local time, Part 1 December 11 2026 5:00 AM to December 26 2026 4:59 AM and Part 2 December 26 2026 5:00 AM to January 10 2027 4:59 AM. The row holds the full window; both part windows are recorded here. Serebii splits the event across two pages ('Delibird's Gift Swap' December 11-26 2026 and 'Delibird's Gift Swap Part 2' December 26 - January 10) and its Part 2 header prints 2026 for the closing date, which the official pages give as January 10 2027. game8 and Polygon agree on the full window. The item costs recorded here are the Part 1 White Gift Box exchanges that Serebii and game8 both print; no source read publishes the Part 2 Red Gift Box trade list, so those items are not listed and nothing is guessed into their place. Festive wall decoration is received as a stack of 10. Present delivery costs 25 White Gift Boxes per game8 (1 Sleigh at 5 plus 2 Ornamental Stantler at 10 each). The snowflake party cooking pot is handed over by Delibird at the start and can also be bought for 10 White Gift Boxes; a party needs 20 Red Gift Boxes and turns the pot into the party cake, and the first party during the event yields the countdown fireworks launcher. The event does not occur on Cloud Islands or in Bubbly Basin and needs Ver. 3.0.0 or later. recurrence is unconfirmed so repeats is TBA.",
+   "kind": "timed-event"
+  },
+  {
+   "id": "pkp-event-0009",
+   "game": "pokopia",
+   "name": "Rebuild the Pokemon Center",
+   "kind": "in-game-quest",
+   "starts": "TBA",
+   "ends": "TBA",
+   "rewards": [],
+   "steps": [
+    "Buy a Pokemon Center rebuilding kit from the shop and rebuild the Pokemon Center."
+   ],
+   "place": "Withered Wasteland",
+   "giver": "Professor Tangrowth",
+   "source": [
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/584812",
+     "name": "Game8 (request page)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/583451",
+     "name": "Game8 (request list)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    }
+   ],
+   "notes": "Requester quote: \"Go talk to more Pokemon and ask them to help out!\"",
+   "category": "request"
+  },
+  {
+   "id": "pkp-event-0010",
+   "game": "pokopia",
+   "name": "Yawn Up a Storm",
+   "kind": "in-game-quest",
+   "starts": "TBA",
+   "ends": "TBA",
+   "rewards": [],
+   "steps": [
+    "Use Slowpoke's yawn to make it rain and rescue Onix!"
+   ],
+   "place": "Withered Wasteland",
+   "giver": "Professor Tangrowth",
+   "source": [
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/584766",
+     "name": "Game8 (request page)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/583451",
+     "name": "Game8 (request list)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    }
+   ],
+   "notes": "Requester quote: \"We need Slowpoke give us a 100-point yawn! Let's start by raising the humidity around here.\"",
+   "category": "request"
+  },
+  {
+   "id": "pkp-event-0011",
+   "game": "pokopia",
+   "name": "Brighten Things Up",
+   "kind": "in-game-quest",
+   "starts": "TBA",
+   "ends": "TBA",
+   "rewards": [],
+   "steps": [
+    "Illuminate the town to wake up Mosslax."
+   ],
+   "place": "Bleak Beach",
+   "giver": "Professor Tangrowth",
+   "source": [
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/585589",
+     "name": "Game8 (request page)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/583451",
+     "name": "Game8 (request list)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    }
+   ],
+   "notes": "Requester quote: \"What do you suppose could make this place brighter? I wonder if there's a Pokemon who knows...\"",
+   "category": "request"
+  },
+  {
+   "id": "pkp-event-0012",
+   "game": "pokopia",
+   "name": "Do the...Team Initiation Challenge",
+   "kind": "in-game-quest",
+   "starts": "TBA",
+   "ends": "TBA",
+   "rewards": [
+    {
+     "name": "Bouldery Badge"
+    },
+    {
+     "name": "Cascade-like Badge"
+    },
+    {
+     "name": "Thunderish Badge"
+    },
+    {
+     "name": "Rainbowish Badge"
+    },
+    {
+     "name": "Soul-like Badge"
+    },
+    {
+     "name": "Marshy Badge"
+    },
+    {
+     "name": "Volcanoey Badge"
+    },
+    {
+     "name": "Earth Badge"
+    },
+    {
+     "name": "Memories Photo Frame"
+    }
+   ],
+   "steps": [
+    "Gather Vegetables."
+   ],
+   "place": "Withered Wasteland",
+   "giver": "Professor Tangrowth",
+   "source": [
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/585929",
+     "name": "Game8 (request page)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/583451",
+     "name": "Game8 (request list)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    }
+   ],
+   "notes": "Requester quote: \"I can't stop thinking about that building covered in sand ...\"",
+   "category": "request"
+  },
+  {
+   "id": "pkp-event-0013",
+   "game": "pokopia",
+   "name": "Time to Party",
+   "kind": "in-game-quest",
+   "starts": "TBA",
+   "ends": "TBA",
+   "rewards": [],
+   "steps": [
+    "Increase the mood by 100 points."
+   ],
+   "place": "Rocky Ridges",
+   "giver": "DJ Rotom",
+   "source": [
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/585947",
+     "name": "Game8 (request page)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/583451",
+     "name": "Game8 (request list)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    }
+   ],
+   "notes": "Requester quote: \"Hey, everybodyyyy!\"",
+   "category": "request"
+  },
+  {
+   "id": "pkp-event-0014",
+   "game": "pokopia",
+   "name": "Rebuild the Huge Building",
+   "kind": "in-game-quest",
+   "starts": "TBA",
+   "ends": "TBA",
+   "rewards": [],
+   "steps": [
+    "Rebuild all three floors of the destroyed Celadon Department Store."
+   ],
+   "place": "Sparkling Skylands",
+   "giver": "Tinkmaster",
+   "source": [
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/585962",
+     "name": "Game8 (request page)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/583451",
+     "name": "Game8 (request list)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    }
+   ],
+   "notes": "Requester quote: \"LET'S DO THIS!\"",
+   "category": "request"
+  },
+  {
+   "id": "pkp-event-0015",
+   "game": "pokopia",
+   "name": "Build the Beautiful Building",
+   "kind": "dlc-quest",
+   "starts": "TBA",
+   "ends": "TBA",
+   "rewards": [],
+   "steps": [
+    "Use the building kit Popplio placed to build the beautiful building!"
+   ],
+   "place": "Bubbly Basin",
+   "giver": "Popplio",
+   "source": [
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/614463",
+     "name": "Game8 (request page)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/583451",
+     "name": "Game8 (request list)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/614683",
+     "name": "Game8 (DLC request list)",
+     "retrieved": "2026-12-25",
+     "confidence": "verified"
+    }
+   ],
+   "notes": "Requester quote: \"Once you've got all the stuff we need, please bring everybody here!\"",
+   "dlc": "Bubbly Basin",
+   "category": "request"
+  },
+  {
+   "id": "pkp-event-0016",
+   "game": "pokopia",
+   "name": "Follow Dragonite",
+   "kind": "in-game-quest",
+   "starts": "TBA",
+   "ends": "TBA",
+   "rewards": [],
+   "steps": [
+    "Use Glide to follow Dragonite to the neighboring island!"
+   ],
+   "place": "Sparkling Skylands",
+   "giver": "Dragonite",
+   "source": [
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/586943",
+     "name": "Game8 (request page)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/583451",
+     "name": "Game8 (request list)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    }
+   ],
+   "notes": "Requester quote: \"Don't worryyy. I'll rescue you if you fall, so it's no big deeeaaal...\"",
+   "category": "request"
+  },
+  {
+   "id": "pkp-event-0017",
+   "game": "pokopia",
+   "name": "Make a Salad",
+   "kind": "in-game-quest",
+   "starts": "TBA",
+   "ends": "TBA",
+   "rewards": [],
+   "steps": [
+    "Use a cutting board to make a salad!"
+   ],
+   "place": "Rocky Ridges",
+   "giver": "Professor Tangrowth",
+   "source": [
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/585927",
+     "name": "Game8 (request page)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/583451",
+     "name": "Game8 (request list)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    }
+   ],
+   "notes": "Requester quote: \"Dartrix might know how to make a cutting board.\"",
+   "category": "request"
+  },
+  {
+   "id": "pkp-event-0018",
+   "game": "pokopia",
+   "name": "Cut Down that Fence",
+   "kind": "in-game-quest",
+   "starts": "TBA",
+   "ends": "TBA",
+   "rewards": [],
+   "steps": [
+    "Power up Cut and destroy the fence blocking the path."
+   ],
+   "place": "Rocky Ridges",
+   "giver": "Machoke",
+   "source": [
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/585926",
+     "name": "Game8 (request page)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/583451",
+     "name": "Game8 (request list)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    }
+   ],
+   "notes": "Requester quote: \"That fence is formidable, even for these fists! Think you got what it takes to cut it down to size?\"",
+   "category": "request"
+  },
+  {
+   "id": "pkp-event-0019",
+   "game": "pokopia",
+   "name": "Make Bread",
+   "kind": "in-game-quest",
+   "starts": "TBA",
+   "ends": "TBA",
+   "rewards": [],
+   "steps": [
+    "Use a bread oven to make bread, then eat it!"
+   ],
+   "place": "Rocky Ridges",
+   "giver": "Professor Tangrowth",
+   "source": [
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/585925",
+     "name": "Game8 (request page)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/583451",
+     "name": "Game8 (request list)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    }
+   ],
+   "notes": "Requester quote: \"Torkoal might know how to make a bread oven.\"",
+   "category": "request"
+  },
+  {
+   "id": "pkp-event-0020",
+   "game": "pokopia",
+   "name": "Bring Back Some Alarm Clocks",
+   "kind": "in-game-quest",
+   "starts": "TBA",
+   "ends": "TBA",
+   "rewards": [],
+   "steps": [
+    "Place five alarm clocks for Dragonite!"
+   ],
+   "place": "Sparkling Skylands",
+   "giver": "Dragonite",
+   "source": [
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/585989",
+     "name": "Game8 (request page)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/583451",
+     "name": "Game8 (request list)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    }
+   ],
+   "notes": "Game8's request list publishes this request's name, objective and location. No reward is printed for it on either page, so rewards is empty rather than guessed.",
+   "category": "request"
+  },
+  {
+   "id": "pkp-event-0021",
+   "game": "pokopia",
+   "name": "Bread Bowl, Please",
+   "kind": "in-game-quest",
+   "starts": "TBA",
+   "ends": "TBA",
+   "rewards": [],
+   "steps": [
+    "Make a bread bowl for Gyarados!"
+   ],
+   "place": "Sparkling Skylands",
+   "giver": "Gyarados",
+   "source": [
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/585992",
+     "name": "Game8 (request page)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/583451",
+     "name": "Game8 (request list)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    }
+   ],
+   "notes": "Game8's request list publishes this request's name, objective and location. No reward is printed for it on either page, so rewards is empty rather than guessed.",
+   "category": "request"
+  },
+  {
+   "id": "pkp-event-0022",
+   "game": "pokopia",
+   "name": "Make a Mini Bookcase",
+   "kind": "in-game-quest",
+   "starts": "TBA",
+   "ends": "TBA",
+   "rewards": [],
+   "steps": [
+    "Make four mini bookcases and place them wherever you like"
+   ],
+   "place": "Sparkling Skylands",
+   "giver": "Snivy",
+   "source": [
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/586017",
+     "name": "Game8 (request page)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/583451",
+     "name": "Game8 (request list)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    }
+   ],
+   "notes": "Game8's request list publishes this request's name, objective and location. No reward is printed for it on either page, so rewards is empty rather than guessed.",
+   "category": "request"
+  },
+  {
+   "id": "pkp-event-0023",
+   "game": "pokopia",
+   "name": "Wanted - Perch",
+   "kind": "in-game-quest",
+   "starts": "TBA",
+   "ends": "TBA",
+   "rewards": [],
+   "steps": [
+    "Place a perch near Dartrix' home."
+   ],
+   "place": "Rocky Ridges",
+   "giver": "Dartrix",
+   "source": [
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/586273",
+     "name": "Game8 (request page)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/583451",
+     "name": "Game8 (request list)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    }
+   ],
+   "notes": "Requester quote: \"It'd be nice to sit on a perch again.\"",
+   "category": "request"
+  },
+  {
+   "id": "pkp-event-0024",
+   "game": "pokopia",
+   "name": "Build a House",
+   "kind": "in-game-quest",
+   "starts": "TBA",
+   "ends": "TBA",
+   "rewards": [],
+   "steps": [
+    "Build a house and put three different pieces of furniture inside."
+   ],
+   "place": "All Areas",
+   "giver": "Professor Tangrowth",
+   "source": [
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/586271",
+     "name": "Game8 (request page)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/583451",
+     "name": "Game8 (request list)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    }
+   ],
+   "notes": "Requester quote: \"Don't forget-you need to place three different kinds of furniture.\"",
+   "category": "request"
+  },
+  {
+   "id": "pkp-event-0025",
+   "game": "pokopia",
+   "name": "Make a Shredded Salad",
+   "kind": "in-game-quest",
+   "starts": "TBA",
+   "ends": "TBA",
+   "rewards": [],
+   "steps": [
+    "Make 1 shredded salad for Dartrix."
+   ],
+   "place": "Rocky Ridges",
+   "giver": "Dartrix",
+   "source": [
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/586272",
+     "name": "Game8 (request page)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/583451",
+     "name": "Game8 (request list)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    }
+   ],
+   "notes": "Requester quote: \"I'd like to try a Shredded Salad. The thinly-sliced kind, if possible.\"",
+   "category": "request"
+  },
+  {
+   "id": "pkp-event-0026",
+   "game": "pokopia",
+   "name": "Investigate the Source of Music",
+   "kind": "in-game-quest",
+   "starts": "TBA",
+   "ends": "TBA",
+   "rewards": [],
+   "steps": [
+    "Go deeper into the mountain to find the source of music!"
+   ],
+   "place": "Rocky Ridges",
+   "giver": "Scorbunny",
+   "source": [
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/586290",
+     "name": "Game8 (request page)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/583451",
+     "name": "Game8 (request list)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    }
+   ],
+   "notes": "Requester quote: \"The music's coming from deeper in there...\"",
+   "category": "request"
+  },
+  {
+   "id": "pkp-event-0027",
+   "game": "pokopia",
+   "name": "Make a Hamburger Steak",
+   "kind": "in-game-quest",
+   "starts": "TBA",
+   "ends": "TBA",
+   "rewards": [],
+   "steps": [
+    "Use a frying pan to make hamburger steak and chow down!"
+   ],
+   "place": "Rocky Ridges",
+   "giver": "Chef Dente",
+   "source": [
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/586289",
+     "name": "Game8 (request page)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/583451",
+     "name": "Game8 (request list)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    }
+   ],
+   "notes": "Requester quote: \"Put the frying pan on the cooking stove, please!\"",
+   "category": "request"
+  },
+  {
+   "id": "pkp-event-0028",
+   "game": "pokopia",
+   "name": "Show Off a Rainbow Feather",
+   "kind": "in-game-quest",
+   "starts": "TBA",
+   "ends": "TBA",
+   "rewards": [],
+   "steps": [
+    "Pick up a Rainbow Feather and show it to Gimmighoul."
+   ],
+   "place": "Rocky Ridges",
+   "giver": "Gimmighoul",
+   "source": [
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/586288",
+     "name": "Game8 (request page)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/583451",
+     "name": "Game8 (request list)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    }
+   ],
+   "notes": "Requester quote: \"I really wanna see one of those sparkly rainbow-colored feathers, yo!\"",
+   "category": "request"
+  },
+  {
+   "id": "pkp-event-0029",
+   "game": "pokopia",
+   "name": "Talk to Graveler",
+   "kind": "in-game-quest",
+   "starts": "TBA",
+   "ends": "TBA",
+   "rewards": [],
+   "steps": [
+    "Make a mossy boulder habitat, then talk to Graveler!"
+   ],
+   "place": "Rocky Ridges",
+   "giver": "Machoke",
+   "source": [
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/586400",
+     "name": "Game8 (request page)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/583451",
+     "name": "Game8 (request list)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    }
+   ],
+   "notes": "Requester quote: \"If ya run into Graveler, tell 'em to come see me!\"",
+   "category": "request"
+  },
+  {
+   "id": "pkp-event-0030",
+   "game": "pokopia",
+   "name": "Make a Waterfall",
+   "kind": "in-game-quest",
+   "starts": "TBA",
+   "ends": "TBA",
+   "rewards": [],
+   "steps": [
+    "Suck up water and pour it from the top of the cliff into the pond below to create a waterfall!"
+   ],
+   "place": "Bleak Beach",
+   "giver": "Piplup",
+   "source": [
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/585825",
+     "name": "Game8 (request page)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/583451",
+     "name": "Game8 (request list)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    }
+   ],
+   "notes": "Requester quote: \"That Pokemon might be able to teach you how to store water in your body!\"",
+   "category": "request"
+  },
+  {
+   "id": "pkp-event-0031",
+   "game": "pokopia",
+   "name": "Make Concrete",
+   "kind": "in-game-quest",
+   "starts": "TBA",
+   "ends": "TBA",
+   "rewards": [],
+   "steps": [
+    "Make six bricks of concrete and show them to Tinkmaster!"
+   ],
+   "place": "Sparkling Skylands",
+   "giver": "Tinkmaster",
+   "source": [
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/586942",
+     "name": "Game8 (request page)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/583451",
+     "name": "Game8 (request list)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    }
+   ],
+   "notes": "Requester quote: \"You'll need limestone to make concrete. Conkeldurr can process that for ya!\"",
+   "category": "request"
+  },
+  {
+   "id": "pkp-event-0032",
+   "game": "pokopia",
+   "name": "Spelunking Time",
+   "kind": "in-game-quest",
+   "starts": "TBA",
+   "ends": "TBA",
+   "rewards": [],
+   "steps": [
+    "Go with Gardevoir into the cave and find out what's in there."
+   ],
+   "place": "Sparkling Skylands",
+   "giver": "Gardevoir",
+   "source": [
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/587493",
+     "name": "Game8 (request page)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/583451",
+     "name": "Game8 (request list)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    }
+   ],
+   "notes": "Requester quote: \"What could be in that cave?\"",
+   "category": "request"
+  },
+  {
+   "id": "pkp-event-0033",
+   "game": "pokopia",
+   "name": "To the Big Building",
+   "kind": "in-game-quest",
+   "starts": "TBA",
+   "ends": "TBA",
+   "rewards": [],
+   "steps": [
+    "Go with Tinkmaster to the huge building on the center island!"
+   ],
+   "place": "Sparkling Skylands",
+   "giver": "Tinkmaster",
+   "source": [
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/587492",
+     "name": "Game8 (request page)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/583451",
+     "name": "Game8 (request list)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    }
+   ],
+   "notes": "Requester quote: \"Let's get over to that giant building! All we gotta do is build a bridge right to it.\"",
+   "category": "request"
+  },
+  {
+   "id": "pkp-event-0034",
+   "game": "pokopia",
+   "name": "What's at the Top of the Ladder",
+   "kind": "in-game-quest",
+   "starts": "TBA",
+   "ends": "TBA",
+   "rewards": [],
+   "steps": [
+    "Climb the ladder and check ou the elevator platform at the top!"
+   ],
+   "place": "Sparkling Skylands",
+   "giver": "Poliwrath",
+   "source": [
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/587498",
+     "name": "Game8 (request page)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/583451",
+     "name": "Game8 (request list)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    }
+   ],
+   "notes": "Game8's request list publishes this request's name, objective and location. No reward is printed for it on either page, so rewards is empty rather than guessed.",
+   "category": "request"
+  },
+  {
+   "id": "pkp-event-0035",
+   "game": "pokopia",
+   "name": "Crush a Leppa Berry",
+   "kind": "in-game-quest",
+   "starts": "TBA",
+   "ends": "TBA",
+   "rewards": [],
+   "steps": [
+    "Show Smearguru a crushed Leppa Berry."
+   ],
+   "place": "Bleak Beach",
+   "giver": "Smearguru",
+   "source": [
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/587497",
+     "name": "Game8 (request page)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/583451",
+     "name": "Game8 (request list)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    }
+   ],
+   "notes": "Requester quote: \"Why don't you go and ask a Pokemon with the Crush specialty to help?\"",
+   "category": "request"
+  },
+  {
+   "id": "pkp-event-0036",
+   "game": "pokopia",
+   "name": "Soak the Soil",
+   "kind": "in-game-quest",
+   "starts": "TBA",
+   "ends": "TBA",
+   "rewards": [],
+   "steps": [
+    "Water the dry ground near Drilbur!"
+   ],
+   "place": "Withered Wasteland",
+   "giver": "Drillbur",
+   "source": [
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/588475",
+     "name": "Game8 (request page)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/583451",
+     "name": "Game8 (request list)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    }
+   ],
+   "notes": "Requester quote: \"The soil around here is totally lacking in the water department, my friend!\"",
+   "category": "request"
+  },
+  {
+   "id": "pkp-event-0037",
+   "game": "pokopia",
+   "name": "Help Make a Home (Magnemite)",
+   "kind": "in-game-quest",
+   "starts": "TBA",
+   "ends": "TBA",
+   "rewards": [],
+   "steps": [
+    "Make a factory habitat, then invite Magnemite to live there!"
+   ],
+   "place": "Withered Wasteland",
+   "giver": "Magnemite",
+   "source": [
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/588805",
+     "name": "Game8 (request page)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/583451",
+     "name": "Game8 (request list)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    }
+   ],
+   "notes": "Requester quote: \"There was a large-sized building here. It was nice.\"",
+   "category": "request"
+  },
+  {
+   "id": "pkp-event-0038",
+   "game": "pokopia",
+   "name": "Help Make a Home (Professor Tangrowth)",
+   "kind": "in-game-quest",
+   "starts": "TBA",
+   "ends": "TBA",
+   "rewards": [],
+   "steps": [
+    "Make a professor's treasure trove habitat, then invite Professor Tangrowth to live there!"
+   ],
+   "place": "Withered Wasteland",
+   "giver": "Professor Tangrowth",
+   "source": [
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/588804",
+     "name": "Game8 (request page)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/583451",
+     "name": "Game8 (request list)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    }
+   ],
+   "notes": "Requester quote: \"The wheelbarrow in the cave is absolutely essential.\"",
+   "category": "request"
+  },
+  {
+   "id": "pkp-event-0039",
+   "game": "pokopia",
+   "name": "Hunt for Shiny Treasure",
+   "kind": "in-game-quest",
+   "starts": "TBA",
+   "ends": "TBA",
+   "rewards": [],
+   "steps": [
+    "Retrieve the shiny treasure from the cave!"
+   ],
+   "place": "Bleak Beach",
+   "source": [
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/583451",
+     "name": "Game8 (request list)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    }
+   ],
+   "notes": "Game8's request list publishes this request's name, objective and location; it links no request page for it, so no requester or step table is published anywhere this pass read. No reward is printed for it on either page, so rewards is empty rather than guessed.",
+   "category": "request"
+  },
+  {
+   "id": "pkp-event-0040",
+   "game": "pokopia",
+   "name": "Seaweed, Please",
+   "kind": "in-game-quest",
+   "starts": "TBA",
+   "ends": "TBA",
+   "rewards": [],
+   "steps": [
+    "Give 5 bunches of seaweed to Manaphy to sate their hunger!"
+   ],
+   "place": "Bleak Beach",
+   "source": [
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/583451",
+     "name": "Game8 (request list)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    }
+   ],
+   "notes": "Game8's request list publishes this request's name, objective and location; it links no request page for it, so no requester or step table is published anywhere this pass read. No reward is printed for it on either page, so rewards is empty rather than guessed.",
+   "category": "request"
+  },
+  {
+   "id": "pkp-event-0041",
+   "game": "pokopia",
+   "name": "Find the Gate",
+   "kind": "in-game-quest",
+   "starts": "TBA",
+   "ends": "TBA",
+   "rewards": [],
+   "steps": [
+    "Take Popplio and find the gate to the town in the sea basin!"
+   ],
+   "place": "Bleak Beach",
+   "source": [
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/583451",
+     "name": "Game8 (request list)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    }
+   ],
+   "notes": "Game8's request list publishes this request's name, objective and location; it links no request page for it, so no requester or step table is published anywhere this pass read. No reward is printed for it on either page, so rewards is empty rather than guessed.",
+   "category": "request"
+  },
+  {
+   "id": "pkp-event-0042",
+   "game": "pokopia",
+   "name": "Show Off a Building Kit",
+   "kind": "dlc-quest",
+   "starts": "TBA",
+   "ends": "TBA",
+   "rewards": [],
+   "steps": [
+    "Find a building kit for a structure that looks like Sharpedo and show it to Corphish!"
+   ],
+   "place": "Bubbly Basin",
+   "giver": "Corphish",
+   "source": [
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/583451",
+     "name": "Game8 (request list)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/614683",
+     "name": "Game8 (DLC request list)",
+     "retrieved": "2026-12-25",
+     "confidence": "verified"
+    }
+   ],
+   "notes": "Game8's request list publishes this request's name, objective and location; it links no request page for it, so no requester or step table is published anywhere this pass read. No reward is printed for it on either page, so rewards is empty rather than guessed.",
+   "dlc": "Bubbly Basin",
+   "category": "request"
+  },
+  {
+   "id": "pkp-event-0043",
+   "game": "pokopia",
+   "name": "Build an Orange Hut",
+   "kind": "in-game-quest",
+   "starts": "TBA",
+   "ends": "TBA",
+   "rewards": [],
+   "steps": [
+    "Use a building kit to build an orange hut."
+   ],
+   "place": "Bleak Beach",
+   "giver": "Makuhita",
+   "source": [
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/585750",
+     "name": "Game8 (request page)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/583451",
+     "name": "Game8 (request list)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    }
+   ],
+   "notes": "Requester quote: \"Run-down lots where human houses used to be would probably make good spots to place building kits, yo!\"",
+   "category": "request"
+  },
+  {
+   "id": "pkp-event-0044",
+   "game": "pokopia",
+   "name": "Place the Ditto Flag",
+   "kind": "in-game-quest",
+   "starts": "TBA",
+   "ends": "TBA",
+   "rewards": [],
+   "steps": [
+    "Place a Ditto flag on a house to make it yours!"
+   ],
+   "place": "Withered Wasteland",
+   "giver": "Professor Tangrowth",
+   "source": [
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/585117",
+     "name": "Game8 (request page)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/583451",
+     "name": "Game8 (request list)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    }
+   ],
+   "notes": "Requester quote: \"Put it right on top of your house so it's easy to see!\"",
+   "category": "request"
+  },
+  {
+   "id": "pkp-event-0045",
+   "game": "pokopia",
+   "name": "To the Other Side of the Wall",
+   "kind": "in-game-quest",
+   "starts": "TBA",
+   "ends": "TBA",
+   "rewards": [],
+   "steps": [
+    "Use Rock Smash to break through the stone wall, then bring Professor Tangrowth to the other side!"
+   ],
+   "place": "Withered Wasteland",
+   "giver": "Professor Tangrowth",
+   "source": [
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/585112",
+     "name": "Game8 (request page)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/583451",
+     "name": "Game8 (request list)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    }
+   ],
+   "notes": "Requester quote: \"What was on the other side of that wall again? I can't recall for the life of me!\"",
+   "category": "request"
+  },
+  {
+   "id": "pkp-event-0046",
+   "game": "pokopia",
+   "name": "Find Slowpoke",
+   "kind": "in-game-quest",
+   "starts": "TBA",
+   "ends": "TBA",
+   "rewards": [],
+   "steps": [
+    "Find Slowpoke and bring them to Professor Tangrowth"
+   ],
+   "place": "Withered Wasteland",
+   "giver": "Professor Tangrowth",
+   "source": [
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/585113",
+     "name": "Game8 (request page)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/583451",
+     "name": "Game8 (request list)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    }
+   ],
+   "notes": "Requester quote: \"If we had a Pokemon called Slowpoke with us, we might be able to make it rain.\"",
+   "category": "request"
+  },
+  {
+   "id": "pkp-event-0047",
+   "game": "pokopia",
+   "name": "Help Me Make a Home (Magikarp)",
+   "kind": "in-game-quest",
+   "starts": "TBA",
+   "ends": "TBA",
+   "rewards": [],
+   "steps": [
+    "Make an ocean fishing spot habitat, then invite Magikarp to live there!"
+   ],
+   "place": "Withered Wasteland",
+   "giver": "Magikarp",
+   "source": [
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/585124",
+     "name": "Game8 (request page)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/583451",
+     "name": "Game8 (request list)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    }
+   ],
+   "notes": "Requester quote: \"Lemme know when you finish makin' it, yo!\"",
+   "category": "request"
+  },
+  {
+   "id": "pkp-event-0048",
+   "game": "pokopia",
+   "name": "Check What's Up There",
+   "kind": "in-game-quest",
+   "starts": "TBA",
+   "ends": "TBA",
+   "rewards": [],
+   "steps": [
+    "Check what's on top of the hill and report your findings to Hitmonchan!"
+   ],
+   "place": "Withered Wasteland",
+   "giver": "Hitmonchan",
+   "source": [
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/585123",
+     "name": "Game8 (request page)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/583451",
+     "name": "Game8 (request list)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    }
+   ],
+   "notes": "Requester quote: \"Seems like something's up there. Wanna go check it out for me?\"",
+   "category": "request"
+  },
+  {
+   "id": "pkp-event-0049",
+   "game": "pokopia",
+   "name": "Investigate the Cave",
+   "kind": "in-game-quest",
+   "starts": "TBA",
+   "ends": "TBA",
+   "rewards": [],
+   "steps": [
+    "Investigate the cave by the beach!"
+   ],
+   "place": "Withered Wasteland",
+   "giver": "Squirtle",
+   "source": [
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/585127",
+     "name": "Game8 (request page)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/583451",
+     "name": "Game8 (request list)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    }
+   ],
+   "notes": "Requester quote: \"There was a cave near that beach we went to together, right?\"",
+   "category": "request"
+  },
+  {
+   "id": "pkp-event-0050",
+   "game": "pokopia",
+   "name": "Honey, Please",
+   "kind": "in-game-quest",
+   "starts": "TBA",
+   "ends": "TBA",
+   "rewards": [],
+   "steps": [
+    "Give 3 jars of honey to Vespiquen"
+   ],
+   "place": "Withered Wasteland",
+   "giver": "Vespiquen",
+   "source": [
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/585128",
+     "name": "Game8 (request page)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/583451",
+     "name": "Game8 (request list)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    }
+   ],
+   "notes": "Requester quote: \"Honey can be gathered from flowers. Would you bring some to me?\"",
+   "category": "request"
+  },
+  {
+   "id": "pkp-event-0051",
+   "game": "pokopia",
+   "name": "Grow Some Beans",
+   "kind": "in-game-quest",
+   "starts": "TBA",
+   "ends": "TBA",
+   "rewards": [],
+   "steps": [
+    "Grow 3 bean pods for Hitmonchan."
+   ],
+   "place": "Withered Wasteland",
+   "giver": "Hitmonchan",
+   "source": [
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/585129",
+     "name": "Game8 (request page)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/583451",
+     "name": "Game8 (request list)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    }
+   ],
+   "notes": "Requester quote: \"Try growing those seeds I gave you. Just plant 'em in the ground and water them occasionally.\"",
+   "category": "request"
+  },
+  {
+   "id": "pkp-event-0052",
+   "game": "pokopia",
+   "name": "Fresh Carrots, Please",
+   "kind": "in-game-quest",
+   "starts": "TBA",
+   "ends": "TBA",
+   "rewards": [],
+   "steps": [
+    "Give 1 fresh carrot to Gulpin."
+   ],
+   "place": "Withered Wasteland",
+   "giver": "Gulpin",
+   "source": [
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/585507",
+     "name": "Game8 (request page)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/583451",
+     "name": "Game8 (request list)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    }
+   ],
+   "notes": "Requester quote: \"Some fresh carrots sound REALLY yummy...\"",
+   "category": "request"
+  },
+  {
+   "id": "pkp-event-0053",
+   "game": "pokopia",
+   "name": "Flowers in the Planter",
+   "kind": "in-game-quest",
+   "starts": "TBA",
+   "ends": "TBA",
+   "rewards": [],
+   "steps": [
+    "Make flowers bloom in a planter you made!"
+   ],
+   "place": "Bleak Beach",
+   "giver": "Meowth",
+   "source": [
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/585505",
+     "name": "Game8 (request page)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/583451",
+     "name": "Game8 (request list)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    }
+   ],
+   "notes": "Requester quote: \"I bet Torchic knows how to make planters!\"",
+   "category": "request"
+  },
+  {
+   "id": "pkp-event-0054",
+   "game": "pokopia",
+   "name": "Swimming Time",
+   "kind": "in-game-quest",
+   "starts": "TBA",
+   "ends": "TBA",
+   "rewards": [],
+   "steps": [
+    "Learn from Lapras how to swim, then go swimming with Piplup."
+   ],
+   "place": "Bleak Beach",
+   "giver": "Piplup",
+   "source": [
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/585575",
+     "name": "Game8 (request page)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/583451",
+     "name": "Game8 (request list)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    }
+   ],
+   "notes": "Requester quote: \"I bet Lapras could teach you how to swim!\"",
+   "category": "request"
+  },
+  {
+   "id": "pkp-event-0055",
+   "game": "pokopia",
+   "name": "Show Off Some Toy blocks",
+   "kind": "in-game-quest",
+   "starts": "TBA",
+   "ends": "TBA",
+   "rewards": [],
+   "steps": [
+    "Make toy blocks and show them to Zorua."
+   ],
+   "place": "Bleak Beach",
+   "giver": "Zorua",
+   "source": [
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/585576",
+     "name": "Game8 (request page)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/583451",
+     "name": "Game8 (request list)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    }
+   ],
+   "notes": "Requester quote: \"I wanna camouflage myself as a pile of toy blocks!\"",
+   "category": "request"
+  },
+  {
+   "id": "pkp-event-0056",
+   "game": "pokopia",
+   "name": "Find a Doll",
+   "kind": "in-game-quest",
+   "starts": "TBA",
+   "ends": "TBA",
+   "rewards": [],
+   "steps": [
+    "Find a doll and show it to Drifloon"
+   ],
+   "place": "Withered Wasteland",
+   "giver": "Drifloon",
+   "source": [
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/585586",
+     "name": "Game8 (request page)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/583451",
+     "name": "Game8 (request list)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    }
+   ],
+   "notes": "Requester quote: \"Ughhh, I just don't feel like doing anything ... If only someone could bring me a doll ...\"",
+   "category": "request"
+  },
+  {
+   "id": "pkp-event-0057",
+   "game": "pokopia",
+   "name": "Move Over, Boulder",
+   "kind": "in-game-quest",
+   "starts": "TBA",
+   "ends": "TBA",
+   "rewards": [],
+   "steps": [
+    "Use Strength to move the huge rock to the designated location."
+   ],
+   "place": "Rocky Ridges",
+   "giver": "Machoke",
+   "source": [
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/585585",
+     "name": "Game8 (request page)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/583451",
+     "name": "Game8 (request list)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    }
+   ],
+   "notes": "Requester quote: \"Show me your true Strength!\"",
+   "category": "request"
+  },
+  {
+   "id": "pkp-event-0058",
+   "game": "pokopia",
+   "name": "What Made Those Mysterious Noises",
+   "kind": "in-game-quest",
+   "starts": "TBA",
+   "ends": "TBA",
+   "rewards": [],
+   "steps": [
+    "Figure out the source of those mysterious noises Trubbish heard."
+   ],
+   "place": "Bleak Beach",
+   "giver": "Trubbish",
+   "source": [
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/585735",
+     "name": "Game8 (request page)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/583451",
+     "name": "Game8 (request list)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    }
+   ],
+   "notes": "Requester quote: \"Let's go to where the noises are comin' from, yo!\"",
+   "category": "request"
+  },
+  {
+   "id": "pkp-event-0059",
+   "game": "pokopia",
+   "name": "Househunting",
+   "kind": "in-game-quest",
+   "starts": "TBA",
+   "ends": "TBA",
+   "rewards": [],
+   "steps": [
+    "Build a leaf den, then invite Charmander to move in."
+   ],
+   "place": "Withered Wasteland",
+   "giver": "Charmander",
+   "source": [
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/585738",
+     "name": "Game8 (request page)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/583451",
+     "name": "Game8 (request list)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    }
+   ],
+   "notes": "Requester quote: \"Lemme know if you make a house with a roof.\"",
+   "category": "request"
+  },
+  {
+   "id": "pkp-event-0060",
+   "game": "pokopia",
+   "name": "Brighter is Better",
+   "kind": "in-game-quest",
+   "starts": "TBA",
+   "ends": "TBA",
+   "rewards": [],
+   "steps": [
+    "Brighten up Meowth's home by placing 2 mushroom lamps."
+   ],
+   "place": "Bleak Beach",
+   "giver": "Meowth",
+   "source": [
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/585749",
+     "name": "Game8 (request page)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/583451",
+     "name": "Game8 (request list)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    }
+   ],
+   "notes": "Requester quote: \"Ugh. I feel so...bleh. Maybe a little light would help.\"",
+   "category": "request"
+  },
+  {
+   "id": "pkp-event-0061",
+   "game": "pokopia",
+   "name": "Clean Up the Mud",
+   "kind": "in-game-quest",
+   "starts": "TBA",
+   "ends": "TBA",
+   "rewards": [],
+   "steps": [
+    "Wash away the muddy mess near Meowth's shack."
+   ],
+   "place": "Bleak Beach",
+   "giver": "Meowth",
+   "source": [
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/585506",
+     "name": "Game8 (request page)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/583451",
+     "name": "Game8 (request list)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    }
+   ],
+   "notes": "Requester quote: \"I think there's someone leaving near the water who can wash off dirt 'n' stuff.\"",
+   "category": "request"
+  },
+  {
+   "id": "pkp-event-0062",
+   "game": "pokopia",
+   "name": "Water Dry Grass",
+   "kind": "in-game-quest",
+   "starts": "TBA",
+   "ends": "TBA",
+   "rewards": [],
+   "steps": [
+    "Use Water Gun to revive 10 patches of dry tall grass!"
+   ],
+   "place": "Withered Wasteland",
+   "giver": "Bulbasaur",
+   "source": [
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/584663",
+     "name": "Game8 (request page)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/583451",
+     "name": "Game8 (request list)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    }
+   ],
+   "notes": "Requester quote: \"Maybe a little water'll perk things up!\"",
+   "category": "request"
+  },
+  {
+   "id": "pkp-event-0063",
+   "game": "pokopia",
+   "name": "Help Me Make a Home",
+   "kind": "in-game-quest",
+   "starts": "TBA",
+   "ends": "TBA",
+   "rewards": [],
+   "steps": [
+    "Make a habitat, then invite the requester to live there."
+   ],
+   "place": "Withered Wasteland",
+   "giver": "Squirtle",
+   "source": [
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/584796",
+     "name": "Game8 (request page)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/583451",
+     "name": "Game8 (request list)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    }
+   ],
+   "notes": "Requester quote: \"I wish I had a home just like the one the other Pokemon has!\"",
+   "category": "request"
+  },
+  {
+   "id": "pkp-event-0064",
+   "game": "pokopia",
+   "name": "Leppa Berries, Please",
+   "kind": "in-game-quest",
+   "starts": "TBA",
+   "ends": "TBA",
+   "rewards": [],
+   "steps": [
+    "Pick up Leppa Berry and give it to Squirtle or Bulbasaur."
+   ],
+   "place": "Withered Wasteland",
+   "giver": "Professor Tangrowth",
+   "source": [
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/584769",
+     "name": "Game8 (request page)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/583451",
+     "name": "Game8 (request list)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    }
+   ],
+   "notes": "Requester quote: \"You can use Headbutt on a tree to make Leppa Berries fall.\"",
+   "category": "request"
+  },
+  {
+   "id": "pkp-event-0065",
+   "game": "pokopia",
+   "name": "Follow Bulbasaur",
+   "kind": "in-game-quest",
+   "starts": "TBA",
+   "ends": "TBA",
+   "rewards": [],
+   "steps": [
+    "Follow Bulbasaur"
+   ],
+   "place": "Withered Wasteland",
+   "giver": "Bulbasaur",
+   "source": [
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/584768",
+     "name": "Game8 (request page)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/583451",
+     "name": "Game8 (request list)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    }
+   ],
+   "notes": "Requester quote: \"Come over here! I found something weird.\"",
+   "category": "request"
+  },
+  {
+   "id": "pkp-event-0066",
+   "game": "pokopia",
+   "name": "Light the Campfire",
+   "kind": "in-game-quest",
+   "starts": "TBA",
+   "ends": "TBA",
+   "rewards": [],
+   "steps": [
+    "Use Follow Me to light the campfire."
+   ],
+   "place": "Withered Wasteland",
+   "giver": "Professor Tangrowth",
+   "source": [
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/584767",
+     "name": "Game8 (request page)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/583451",
+     "name": "Game8 (request list)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    }
+   ],
+   "notes": "Game8's request list publishes this request's name, objective and location. No reward is printed for it on either page, so rewards is empty rather than guessed.",
+   "category": "request"
+  },
+  {
+   "id": "pkp-event-0067",
+   "game": "pokopia",
+   "name": "Raise the Comfort Level",
+   "kind": "in-game-quest",
+   "starts": "TBA",
+   "ends": "TBA",
+   "rewards": [],
+   "steps": [
+    "Raise Bulbasaur's comfort level and unlock new challenges."
+   ],
+   "place": "Withered Wasteland",
+   "giver": "Professor Tangrowth",
+   "source": [
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/584810",
+     "name": "Game8 (request page)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/583451",
+     "name": "Game8 (request list)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    }
+   ],
+   "notes": "Requester quote: \"First, try asking the Pokemon what they want!\"",
+   "category": "request"
+  },
+  {
+   "id": "pkp-event-0068",
+   "game": "pokopia",
+   "name": "A Bed for a Buddy",
+   "kind": "in-game-quest",
+   "starts": "TBA",
+   "ends": "TBA",
+   "rewards": [],
+   "steps": [
+    "Make a straw bed out of leaves for Bulbasaur."
+   ],
+   "place": "Withered Wasteland",
+   "giver": "Bulbasaur",
+   "source": [
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/584798",
+     "name": "Game8 (request page)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/583451",
+     "name": "Game8 (request list)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    }
+   ],
+   "notes": "Requester quote: \"I wish I had a nice, soft place to sleep near my home!\"",
+   "category": "request"
+  },
+  {
+   "id": "pkp-event-0069",
+   "game": "pokopia",
+   "name": "Find a Pokemon Who Can Use Fire",
+   "kind": "in-game-quest",
+   "starts": "TBA",
+   "ends": "TBA",
+   "rewards": [],
+   "steps": [
+    "Make a tall grass habitat and find a Pokemon who can use fire!"
+   ],
+   "place": "Withered Wasteland",
+   "giver": "Professor Tangrowth",
+   "source": [
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/588476",
+     "name": "Game8 (request page)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/583451",
+     "name": "Game8 (request list)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    }
+   ],
+   "notes": "Requester quote: \"Why don't you try making a tall grass habitat, then waiting for a little bit?\"",
+   "category": "request"
+  },
+  {
+   "id": "pkp-event-0070",
+   "game": "pokopia",
+   "name": "Build a Leaf Den",
+   "kind": "in-game-quest",
+   "starts": "TBA",
+   "ends": "TBA",
+   "rewards": [],
+   "steps": [
+    "Buy a leaf den kit from the PC shop and build it!"
+   ],
+   "place": "Withered Wasteland",
+   "giver": "Professor Tangrowth",
+   "source": [
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/584809",
+     "name": "Game8 (request page)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/583451",
+     "name": "Game8 (request list)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    }
+   ],
+   "notes": "Requester quote: \"Do you think you can build a house somehow?\"",
+   "category": "request"
+  },
+  {
+   "id": "pkp-event-0071",
+   "game": "pokopia",
+   "name": "Grow a Crop Field",
+   "kind": "dlc-quest",
+   "starts": "TBA",
+   "ends": "TBA",
+   "rewards": [],
+   "steps": [
+    "Grow the plants in the crop field by covering them in bubbles!"
+   ],
+   "giver": "Corsola",
+   "source": [
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/583451",
+     "name": "Game8 (request list)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/614683",
+     "name": "Game8 (DLC request list)",
+     "retrieved": "2026-12-25",
+     "confidence": "verified"
+    }
+   ],
+   "notes": "Game8's request list publishes this request's name, objective and location; it links no request page for it, so no requester or step table is published anywhere this pass read. No reward is printed for it on either page, so rewards is empty rather than guessed.",
+   "dlc": "Bubbly Basin",
+   "category": "request"
+  },
+  {
+   "id": "pkp-event-0072",
+   "game": "pokopia",
+   "name": "Find the Seashell Seat",
+   "kind": "dlc-quest",
+   "starts": "TBA",
+   "ends": "TBA",
+   "rewards": [],
+   "steps": [
+    "Find a seashell seat in the dark depths and give it to Barboach!"
+   ],
+   "giver": "Barboach",
+   "source": [
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/583451",
+     "name": "Game8 (request list)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/614683",
+     "name": "Game8 (DLC request list)",
+     "retrieved": "2026-12-25",
+     "confidence": "verified"
+    }
+   ],
+   "notes": "Game8's request list publishes this request's name, objective and location; it links no request page for it, so no requester or step table is published anywhere this pass read. No reward is printed for it on either page, so rewards is empty rather than guessed.",
+   "dlc": "Bubbly Basin",
+   "category": "request"
+  },
+  {
+   "id": "pkp-event-0073",
+   "game": "pokopia",
+   "name": "To the Depths of the Cave",
+   "kind": "dlc-quest",
+   "starts": "TBA",
+   "ends": "TBA",
+   "rewards": [],
+   "steps": [
+    "Go deep into the cave with Frillish!"
+   ],
+   "giver": "Frillish (Female Form)",
+   "source": [
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/583451",
+     "name": "Game8 (request list)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/614683",
+     "name": "Game8 (DLC request list)",
+     "retrieved": "2026-12-25",
+     "confidence": "verified"
+    }
+   ],
+   "notes": "Game8's request list publishes this request's name, objective and location; it links no request page for it, so no requester or step table is published anywhere this pass read. No reward is printed for it on either page, so rewards is empty rather than guessed.",
+   "dlc": "Bubbly Basin",
+   "category": "request"
+  },
+  {
+   "id": "pkp-event-0074",
+   "game": "pokopia",
+   "name": "Power Up the Machine",
+   "kind": "dlc-quest",
+   "starts": "TBA",
+   "ends": "TBA",
+   "rewards": [],
+   "steps": [
+    "Power up the machine Totodile found and get it running!"
+   ],
+   "giver": "Totodile",
+   "source": [
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/583451",
+     "name": "Game8 (request list)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/614683",
+     "name": "Game8 (DLC request list)",
+     "retrieved": "2026-12-25",
+     "confidence": "verified"
+    }
+   ],
+   "notes": "Game8's request list publishes this request's name, objective and location; it links no request page for it, so no requester or step table is published anywhere this pass read. No reward is printed for it on either page, so rewards is empty rather than guessed.",
+   "dlc": "Bubbly Basin",
+   "category": "request"
+  },
+  {
+   "id": "pkp-event-0075",
+   "game": "pokopia",
+   "name": "Show Off a Pearl",
+   "kind": "dlc-quest",
+   "starts": "TBA",
+   "ends": "TBA",
+   "rewards": [],
+   "steps": [
+    "Find a pearl and show it to Mareanie!"
+   ],
+   "giver": "Mareanie",
+   "source": [
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/583451",
+     "name": "Game8 (request list)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/614683",
+     "name": "Game8 (DLC request list)",
+     "retrieved": "2026-12-25",
+     "confidence": "verified"
+    }
+   ],
+   "notes": "Game8's request list publishes this request's name, objective and location; it links no request page for it, so no requester or step table is published anywhere this pass read. No reward is printed for it on either page, so rewards is empty rather than guessed.",
+   "dlc": "Bubbly Basin",
+   "category": "request"
+  },
+  {
+   "id": "pkp-event-0076",
+   "game": "pokopia",
+   "name": "Make a Smoothie",
+   "kind": "dlc-quest",
+   "starts": "TBA",
+   "ends": "TBA",
+   "rewards": [],
+   "steps": [
+    "Make a smoothie in a blender and give it to Mudkip!"
+   ],
+   "giver": "Mudkip",
+   "source": [
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/583451",
+     "name": "Game8 (request list)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/614683",
+     "name": "Game8 (DLC request list)",
+     "retrieved": "2026-12-25",
+     "confidence": "verified"
+    }
+   ],
+   "notes": "Game8's request list publishes this request's name, objective and location; it links no request page for it, so no requester or step table is published anywhere this pass read. No reward is printed for it on either page, so rewards is empty rather than guessed.",
+   "dlc": "Bubbly Basin",
+   "category": "request"
+  },
+  {
+   "id": "pkp-event-0077",
+   "game": "pokopia",
+   "name": "Pearl Scrubbing",
+   "kind": "dlc-quest",
+   "starts": "TBA",
+   "ends": "TBA",
+   "rewards": [],
+   "steps": [
+    "Give a grubby pearl to Cloyster and have them scrub it clean!"
+   ],
+   "giver": "Cloyster",
+   "source": [
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/583451",
+     "name": "Game8 (request list)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/614683",
+     "name": "Game8 (DLC request list)",
+     "retrieved": "2026-12-25",
+     "confidence": "verified"
+    }
+   ],
+   "notes": "Game8's request list publishes this request's name, objective and location; it links no request page for it, so no requester or step table is published anywhere this pass read. No reward is printed for it on either page, so rewards is empty rather than guessed.",
+   "dlc": "Bubbly Basin",
+   "category": "request"
+  },
+  {
+   "id": "pkp-event-0078",
+   "game": "pokopia",
+   "name": "Show a Rug to Stunfisk",
+   "kind": "dlc-quest",
+   "starts": "TBA",
+   "ends": "TBA",
+   "rewards": [],
+   "steps": [
+    "Show an ocean pals rug to Stunfisk!"
+   ],
+   "giver": "Stunfisk",
+   "source": [
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/583451",
+     "name": "Game8 (request list)",
+     "retrieved": "2026-10-26",
+     "confidence": "verified"
+    },
+    {
+     "url": "https://game8.co/games/Pokemon-Pokopia/archives/614683",
+     "name": "Game8 (DLC request list)",
+     "retrieved": "2026-12-25",
+     "confidence": "verified"
+    }
+   ],
+   "notes": "Game8's request list publishes this request's name, objective and location; it links no request page for it, so no requester or step table is published anywhere this pass read. No reward is printed for it on either page, so rewards is empty rather than guessed.",
+   "dlc": "Bubbly Basin",
+   "category": "request"
+  }
+ ]
+}

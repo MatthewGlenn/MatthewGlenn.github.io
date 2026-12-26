@@ -1,0 +1,394 @@
+{
+ "sources": [
+  {
+   "id": "cod-blog-hajin",
+   "site": "Call of Duty Blog",
+   "role": "primary",
+   "licence": "proprietary, (c)/(TM)/(R) 2026 Activision Publishing, Inc.; no reuse licence stated",
+   "yields": [
+    "locations",
+    "threat levels",
+    "place kinds",
+    "grid system",
+    "enemy intel",
+    "narrative names"
+   ],
+   "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-dmz-deep-dive-hajin",
+   "expect": "ok",
+   "status": "ok",
+   "http": 200,
+   "contentType": "text/html;charset=utf-8",
+   "bytes": 239354,
+   "ms": 819,
+   "sha256_16": "7dd33d66f2dc7969"
+  },
+  {
+   "id": "cod-blog-fob",
+   "site": "Call of Duty Blog",
+   "role": "primary",
+   "licence": "proprietary, Activision Publishing, Inc.; no reuse licence stated",
+   "yields": [
+    "stations",
+    "unlock levels",
+    "recipes",
+    "materials",
+    "trait trees",
+    "bosses",
+    "operators",
+    "platform",
+    "release"
+   ],
+   "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-dmz-how-to-play-forward-operating-base-guide",
+   "expect": "ok",
+   "status": "ok",
+   "http": 200,
+   "contentType": "text/html;charset=utf-8",
+   "bytes": 273695,
+   "ms": 306,
+   "sha256_16": "64018f7c96750e82"
+  },
+  {
+   "id": "cod-guide-hajin",
+   "site": "Call of Duty Guides",
+   "role": "primary",
+   "licence": "proprietary, Activision Publishing, Inc.; no reuse licence stated",
+   "yields": [
+    "threat levels",
+    "after action report"
+   ],
+   "url": "https://www.callofduty.com/guides/modernwarfare4/dmz-maps/hajin",
+   "expect": "ok",
+   "status": "ok",
+   "http": 200,
+   "contentType": "text/html;charset=utf-8",
+   "bytes": 134469,
+   "ms": 226,
+   "sha256_16": "ca61d51b365338ab"
+  },
+  {
+   "id": "playstation-blog-dmz",
+   "site": "PlayStation Blog",
+   "role": "primary",
+   "licence": "proprietary, Sony Interactive Entertainment; no reuse licence stated",
+   "yields": [
+    "stations",
+    "deployment types",
+    "release"
+   ],
+   "url": "https://blog.playstation.com/2026/10/05/everything-you-need-to-know-about-dmz-mode-in-call-of-duty-modern-warfare-4/",
+   "expect": "ok",
+   "status": "ok",
+   "http": 200,
+   "contentType": "text/html; charset=UTF-8",
+   "bytes": 185746,
+   "ms": 2444,
+   "sha256_16": "e56afe3b1230b8d3"
+  },
+  {
+   "id": "dmzhead-map",
+   "site": "DMZHEAD",
+   "role": "ledger",
+   "licence": "TBA, check before use: 'Fan project, not affiliated with Activision. Game names, images and data belong to their owners. (c) 2026 DMZHEAD'; no reuse licence",
+   "yields": [
+    "positions",
+    "locations",
+    "place grouping"
+   ],
+   "url": "https://dmzhead.com/map",
+   "expect": "ok",
+   "status": "ok",
+   "http": 200,
+   "contentType": "text/html",
+   "bytes": 172045,
+   "ms": 484,
+   "sha256_16": "50595fa777891685"
+  },
+  {
+   "id": "dmzhead-operators",
+   "site": "DMZHEAD",
+   "role": "ledger",
+   "licence": "TBA, check before use: no reuse licence stated",
+   "yields": [
+    "operator slots",
+    "dog tag levels",
+    "mia rules",
+    "prestige requirements"
+   ],
+   "url": "https://dmzhead.com/operators",
+   "expect": "ok",
+   "status": "ok",
+   "http": 200,
+   "contentType": "text/html",
+   "bytes": 104681,
+   "ms": 913,
+   "sha256_16": "f601781f927eaa63"
+  },
+  {
+   "id": "codcentral-deep-dive",
+   "site": "COD Central",
+   "role": "community-verified",
+   "licence": "proprietary, all rights reserved; not affiliated with Activision",
+   "yields": [
+    "grid cells",
+    "nk sk split",
+    "russian sector timing"
+   ],
+   "url": "https://codcentral.net/blog/mw4-dmz-deep-dive/",
+   "expect": "ok",
+   "status": "ok",
+   "http": 200,
+   "contentType": "text/html",
+   "bytes": 189736,
+   "ms": 737,
+   "sha256_16": "99ff95350b12e1dd"
+  },
+  {
+   "id": "codcentral-boss-board",
+   "site": "COD Central",
+   "role": "community-verified",
+   "licence": "proprietary, all rights reserved",
+   "yields": [
+    "bosses",
+    "lieutenant roster",
+    "rewards",
+    "challenge tracks"
+   ],
+   "url": "https://codcentral.net/blog/mw4-dmz-boss-board/",
+   "expect": "ok",
+   "status": "ok",
+   "http": 200,
+   "contentType": "text/html",
+   "bytes": 127382,
+   "ms": 407,
+   "sha256_16": "f4a15658aa1ce541"
+  },
+  {
+   "id": "codcentral-level-rewards",
+   "site": "COD Central",
+   "role": "community-verified",
+   "licence": "proprietary, all rights reserved",
+   "yields": [
+    "level rewards",
+    "operator unlocks",
+    "station unlocks"
+   ],
+   "url": "https://codcentral.net/blog/mw4-dmz-level-rewards/",
+   "expect": "ok",
+   "status": "ok",
+   "http": 200,
+   "contentType": "text/html",
+   "bytes": 215828,
+   "ms": 704,
+   "sha256_16": "cbea0c2e458c1710"
+  },
+  {
+   "id": "windowscentral-fob",
+   "site": "Windows Central",
+   "role": "cross-check",
+   "licence": "proprietary, Future plc, all rights reserved",
+   "yields": [
+    "stations"
+   ],
+   "url": "https://www.windowscentral.com/gaming/call-of-duty/call-of-duty-modern-warfare-4-dmz-fob-complete-guide",
+   "expect": "ok",
+   "status": "ok",
+   "http": 200,
+   "contentType": "text/html; charset=utf-8",
+   "bytes": 400000,
+   "ms": 589,
+   "sha256_16": "ac4a6cc61b7e0a84"
+  },
+  {
+   "id": "gamerant-fob",
+   "site": "GameRant",
+   "role": "community-verified",
+   "licence": "proprietary, Valnet, all rights reserved",
+   "yields": [
+    "stations",
+    "unlock conditions"
+   ],
+   "url": "https://gamerant.com/cod-mw4-dmz-all-fob-stations-unlock-guide",
+   "expect": "ok",
+   "status": "ok",
+   "http": 200,
+   "contentType": "text/html; charset=UTF-8",
+   "bytes": 357342,
+   "ms": 688,
+   "sha256_16": "cf536583c248e619"
+  },
+  {
+   "id": "gamesgg-fob",
+   "site": "games.gg",
+   "role": "cross-check",
+   "licence": "proprietary, no reuse licence stated",
+   "yields": [
+    "stations",
+    "trait trees"
+   ],
+   "url": "https://games.gg/call-of-duty-modern-warfare-4/guides/dmz-fob-stations-bounty-system",
+   "expect": "blocked",
+   "status": "blocked-asan",
+   "http": 403,
+   "contentType": "text/html; charset=UTF-8",
+   "bytes": 0,
+   "error": "HTTP 403",
+   "ms": 156,
+   "sha256_16": null
+  },
+  {
+   "id": "gamesatlas-operators",
+   "site": "GamesAtlas",
+   "role": "community-verified",
+   "licence": "proprietary, no reuse licence stated",
+   "yields": [
+    "operators",
+    "operator unlocks"
+   ],
+   "url": "https://www.gamesatlas.com/cod-modern-warfare-4/operators/",
+   "expect": "ok",
+   "status": "ok",
+   "http": 200,
+   "contentType": "text/html; charset=utf-8",
+   "bytes": 116543,
+   "ms": 1305,
+   "sha256_16": "7c6f8481c6cae36d"
+  },
+  {
+   "id": "mw4meta-operators",
+   "site": "MW4 Meta",
+   "role": "community-verified",
+   "licence": "proprietary, no reuse licence stated",
+   "yields": [
+    "operators",
+    "menu unlock text"
+   ],
+   "url": "https://mw4meta.com/operators",
+   "expect": "ok",
+   "status": "ok",
+   "http": 200,
+   "contentType": "text/html",
+   "bytes": 331500,
+   "ms": 357,
+   "sha256_16": "64aef8e8c0e415a0"
+  },
+  {
+   "id": "boostingfactory-operators",
+   "site": "BoostingFactory",
+   "role": "cross-check",
+   "licence": "proprietary, no reuse licence stated",
+   "yields": [
+    "operators",
+    "roster size"
+   ],
+   "url": "https://www.boostingfactory.com/modern-warfare-4/blog/how-unlock-all-33-mw4-operators",
+   "expect": "blocked",
+   "status": "blocked-asan",
+   "http": 403,
+   "contentType": "text/html; charset=UTF-8",
+   "bytes": 0,
+   "error": "HTTP 403",
+   "ms": 131,
+   "sha256_16": null
+  },
+  {
+   "id": "dmzcodex-bosses",
+   "site": "DMZ Codex",
+   "role": "community-verified",
+   "licence": "TBA, check before use: unofficial fan database, not affiliated with Activision; no reuse licence",
+   "yields": [
+    "bosses",
+    "reported encounters",
+    "rewards"
+   ],
+   "url": "https://dmzcodex.com/guides/dmz-bosses-boss-board-guide/",
+   "expect": "ok",
+   "status": "ok",
+   "http": 200,
+   "contentType": "text/html; charset=utf-8",
+   "bytes": 78741,
+   "ms": 859,
+   "sha256_16": "4efb06e0477269aa"
+  },
+  {
+   "id": "dmzradar-bosses",
+   "site": "DMZ Radar",
+   "role": "community-verified",
+   "licence": "TBA, check before use: no licence or ownership statement found on the page",
+   "yields": [
+    "bosses",
+    "commander list"
+   ],
+   "url": "https://dmzradar.com/bosses.html",
+   "expect": "ok",
+   "status": "ok",
+   "http": 200,
+   "contentType": "text/html",
+   "bytes": 35299,
+   "ms": 585,
+   "sha256_16": "f356e9b20d19ae2b"
+  },
+  {
+   "id": "upblazed-bosses",
+   "site": "upblazed",
+   "role": "reference-only",
+   "licence": "TBA, check before use: no reuse licence stated",
+   "yields": [
+    "datamined list disagreement"
+   ],
+   "url": "https://upblazed.com/guides/mw4-dmz-bosses",
+   "expect": "ok",
+   "status": "ok",
+   "http": 200,
+   "contentType": "text/html; charset=utf-8",
+   "bytes": 173675,
+   "ms": 884,
+   "sha256_16": "91262276b75f2622",
+   "access": "read for the finding that the datamined Lieutenant lists disagree; no row, name or field copied from it into the pack"
+  },
+  {
+   "id": "codmunity-map",
+   "site": "codmunity.gg",
+   "role": "cross-check",
+   "licence": "TBA, check before use: no reuse licence stated",
+   "yields": [
+    "locations",
+    "zones",
+    "name variants"
+   ],
+   "url": "https://codmunity.gg/dmz/map",
+   "expect": "ok",
+   "status": "ok",
+   "http": 200,
+   "contentType": "text/html; charset=utf-8",
+   "bytes": 400000,
+   "ms": 2169,
+   "sha256_16": "724d94fb138e7920"
+  },
+  {
+   "id": "gamehaunt-fob",
+   "site": "gamehaunt",
+   "role": "cross-check",
+   "licence": "TBA, check before use: no reuse licence stated",
+   "yields": [
+    "platforms",
+    "early access dates",
+    "resources"
+   ],
+   "url": "https://gamehaunt.com/modern-warfare-4-dmz-fob-guide-early-access",
+   "expect": "ok",
+   "status": "ok",
+   "http": 200,
+   "contentType": "text/html",
+   "bytes": 108880,
+   "ms": 1940,
+   "sha256_16": "64328851ddd50cd9"
+  }
+ ],
+ "summary": {
+  "registered": 20,
+  "usable": 20,
+  "unreachable": 0,
+  "note": "blocked-asan = the registry says this site refuses automation and it did"
+ },
+ "probedAt": "2026-10-21T16:32:42-0400"
+}

@@ -1,0 +1,65 @@
+name: field-guide-site gate
+
+# Fail-closed gate for the published Field Guide site (field-guide-site/).
+#
+# The site is generated in the private data repo by `tools/build_site.py --all` and copied here
+# verbatim, together with a manifest of every file's sha256. This workflow re-reads that manifest
+# and refuses the tree if anything does not match — a dropped file, a hand-edit, a stale export,
+# a feed that will not parse, a LAN address, or a home path nobody has reviewed.
+#
+# Publishing itself is GitHub Pages' own branch build of this repo (Pages source: main, /), so this
+# workflow is the gate in front of it, not the deployer. An artifact deploy (actions/upload-pages-artifact
+# + actions/deploy-pages) would need this repo's Pages build_type flipped to `workflow`, which needs a
+# token with Pages admin; the account's current fine-grained PAT answers 403 to POST and PUT on
+# /repos/:owner/:repo/pages (recorded on card FGP-44 / t_81f14d22).
+
+on:
+  push:
+    paths:
+      - "field-guide-site/**"
+      - "_publish/field-guide-site/**"
+      - "scripts/field-guide/**"
+      - ".github/workflows/field-guide-site-gate.yml"
+  pull_request:
+    paths:
+      - "field-guide-site/**"
+      - "_publish/field-guide-site/**"
+      - "scripts/field-guide/**"
+      - ".github/workflows/field-guide-site-gate.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: field-guide-site-gate-ref
+  cancel-in-progress: true
+
+jobs:
+  gate:
+    name: verify the published tree
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: python version
+        run: python3 --version
+
+      - name: verify the tree against its manifest
+        run: python3 scripts/field-guide/check_publish.py --report "$RUNNER_TEMP/gate-report.json" | tee "$RUNNER_TEMP/gate.log"
+
+      - name: write the step summary
+        if: always()
+        run: python3 scripts/field-guide/summarise_report.py "$RUNNER_TEMP/gate-report.json" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: upload the report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: field-guide-gate-report
+          path: |
+            ${{ runner.temp }}/gate-report.json
+            ${{ runner.temp }}/gate.log
+          retention-days: 30
+          if-no-files-found: warn

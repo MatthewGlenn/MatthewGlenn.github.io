@@ -1,0 +1,156 @@
+/* ============================================================================
+   Field Guide data site — design layer (the app's design system, site subset)
+
+   This file is the design system the data site is drawn with. It is part of the
+   repository on purpose: `tools/build_site.py` links `assets/design.css` from
+   every page it writes and copies this file into the build only if it exists in
+   the repo, and the Pages workflow builds from a bare checkout with nothing
+   else on disk. So the repo must carry it — a build that links a stylesheet it
+   cannot produce publishes five pages that render unstyled.
+
+   PROVENANCE (checked before this file was committed, 2026-10-16):
+     Source of truth for the tokens: the app's own design system, authored in
+     `~/workspace/mockup-studio/projects/pokopia-field-guide/assets/design.css`
+     (18782 bytes, md5 4dabfeca7aef907bfee0402f6ca24303, sha256
+     bc9c7beb9ffec0ba8eacd31813627920657b87689c4817f6b0227409464f4f58, read
+     2026-10-16 19:56 EDT), which descends from that studio's
+     `projects/situational-game-companion` set (DESIGN.md, "Design lineage").
+     It is the project's OWN work: no third-party stylesheet, framework or
+     normalize is vendored in it, the palette is hex values chosen for this
+     project (theme `v18-naturalist-field-guide`, "night plate" dark variant),
+     and the only external dependencies are the system font stacks below. There
+     is no licence or attribution obligation attached to the mockup file, which
+     is why it can be carried here.
+
+   WHAT IS DROPPED FROM THE UPSTREAM FILE, AND WHY (every rule kept here is one
+   the generated site actually uses — grep the built HTML and assets/site.css):
+     - studio chrome: `.mock-tag` / `.mock-flag` (the two mandatory reference
+       stamps), `:root body{padding-bottom:var(--flag-clear)}` and the
+       `--stamp-*` / `--safe-tv` / `--flag-clear` tokens. Those exist to label a
+       design artifact, not to publish a data site.
+     - `body{overflow:hidden}`: the studio frames a mockup in a fixed-height
+       viewport. The site is a scrolling page.
+     - the 10-ft `body.tv` scale and the app components the site has no markup
+       for (`.btn .chip .badge .field .input .bar .spin .focusable .tabbar
+       .itemart`). Dropping them keeps this file honest about what it styles; a
+       page that grows one of those parts copies the rule from the mockup
+       project in the same edit.
+     - the studio's theme-fight "pinning block" and pinned-page rules
+       (`html table`, `html th`, `html .card`, ...). They exist to outrank the
+       studio viewer's injected theme, and on the site they would outrank the
+       site's own layer instead: `html table{border-collapse:separate;width:auto}`
+       at (0,0,2) beats `assets/site.css`'s `table{width:100%}` at (0,0,1), so
+       they would silently un-style the sources and gating tables.
+
+   The two layers: this file is tokens + the base element rules and the two
+   components the shell uses (`.card`, `.glass`). `assets/site.css` is generated
+   by `tools/build_site.py` and carries everything specific to this site. It
+   reads this file's tokens, so a token change here changes the site: keep
+   `DESIGN.md` in the mockup project and any re-sync of this file in one edit.
+   ========================================================================= */
+
+:root{
+  /* --- surfaces (sepia field-guide: cream paper ground, printed plate) --- */
+  --ink-0:#F1E8D6;   /* page ground: cream paper */
+  --ink-1:#FAF4E6;   /* surface: chrome / sidebar plate */
+  --ink-2:#FAF4E6;   /* surface-2: card surface */
+  --ink-3:#EFE5D0;   /* raised card, inputs */
+  --ink-4:#E6DAC0;   /* hover */
+  --line:#D6C8AC;    /* structure rule */
+  --line-soft:#DDD2BB; /* soft rule */
+
+  /* --- type --- */
+  --fg:#26241C;      /* body ink: near-black sepia */
+  --fg-dim:#6A6350;  /* secondary ink, captions */
+  --fg-mute:#6A6350; /* --fg-dim alias */
+
+  /* --- accents --- */
+  --tune:#6B4B2A;    /* the one accent: plate-print sepia-brown */
+  --tune-ink:#FFFFFF;/* ink on --tune */
+  --tune-soft:rgba(107,75,42,.13);
+  --tune-line:rgba(107,75,42,.42);
+  --live:#8C2F39;    /* annotation red: warnings, blocked endpoints */
+  --cool:#55627D;    /* links */
+  --good:#4E6B34;    /* botanical green: usable endpoints */
+  --warn:#8C2F39;    /* --live alias */
+
+  /* --- geometry --- */
+  --r-sm:0px; --r-md:0px; --r-lg:0px; --r-pill:0px;  /* square corners: a printed plate has none */
+  --gap:16px; --gap-lg:26px;
+  --font:Georgia,"Times New Roman",Times,serif;  /* the body voice (serif) */
+  --mono:ui-monospace,"SFMono-Regular",Menlo,Consolas,"Liberation Mono",monospace;
+  --shadow:0 8px 24px rgba(38,36,28,.16);
+}
+
+*,*::before,*::after{box-sizing:border-box}
+html,body{margin:0;height:100%}
+body{
+  background:var(--ink-0); color:var(--fg); font-family:var(--font);
+  font-size:15px; line-height:1.45; -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%}
+a{color:var(--cool);text-decoration:none}
+h1,h2,h3,h4{margin:0;font-weight:640;letter-spacing:-.015em}
+h1{font-size:30px} h2{font-size:21px} h3{font-size:16px} h4{font-size:13px}
+p{margin:0 0 10px}
+.mono{font-family:var(--mono)}
+.col{display:flex;flex-direction:column;gap:10px}
+
+/* ------------------------------------------------------------------- cards */
+.card{
+  background:var(--ink-2); border:1px solid var(--line);
+  border-radius:var(--r-lg); padding:var(--gap);
+}
+.card.flat{background:var(--ink-1)}
+.card.pad-lg{padding:var(--gap-lg)}
+
+/* ============================================================================
+   Liquid Glass chrome: the floating nav capsule. This is the one place a
+   capsule and a blur are allowed; content plates stay square, because a printed
+   plate has no rounded corners.
+   ========================================================================= */
+:root{
+  --glass-bg:rgba(250,244,230,.66);
+  --glass-line:rgba(107,75,42,.22);
+  --glass-sheen:rgba(255,255,255,.5);
+  --glass-blur:20px;
+  --r-glass:999px;
+}
+.glass{
+  background:var(--glass-bg);
+  -webkit-backdrop-filter:blur(var(--glass-blur)) saturate(150%);
+  backdrop-filter:blur(var(--glass-blur)) saturate(150%);
+  border:1px solid var(--glass-line);
+  box-shadow:0 1px 0 var(--glass-sheen) inset, 0 10px 30px rgba(0,0,0,.10);
+}
+
+/* ------------------------------------------------ night plate (dark mode)
+   Same token names, lit values, so nothing above changes and the OS switch
+   (prefers-color-scheme) is the only mechanism. */
+@media (prefers-color-scheme: dark){
+  html:root{
+    --ink-0:#14120E;   /* page ground: pressed-ink night plate */
+    --ink-1:#1B1811;
+    --ink-2:#211D15;
+    --ink-3:#2A2419;
+    --ink-4:#332B1E;
+    --line:#3C3325;
+    --line-soft:#2E281D;
+    --fg:#EFE6D3;      /* body ink on the night plate */
+    --fg-dim:#B7AA8F;
+    --fg-mute:#8C8069;
+    --tune:#D9AA62;    /* the one accent, lit for dark ground */
+    --tune-ink:#1A1408;
+    --tune-soft:rgba(217,170,98,.16);
+    --tune-line:rgba(217,170,98,.46);
+    --live:#E07A69;
+    --cool:#93AAC9;
+    --good:#95B56C;
+    --warn:#E0A05C;
+    --shadow:0 10px 28px rgba(0,0,0,.55);
+    /* glass stock for the dark plate */
+    --glass-bg:rgba(33,29,21,.66);
+    --glass-line:rgba(217,170,98,.24);
+    --glass-sheen:rgba(255,255,255,.06);
+  }
+}

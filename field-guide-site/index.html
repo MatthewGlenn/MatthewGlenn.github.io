@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>Field Guide data</title>
+<link rel="stylesheet" href="assets/design.css">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the data</a>
+<header class="sitehead">
+  <div class="headin">
+    <a class="brand" href="index.html" aria-label="Field Guide data, home"><span class="mark" aria-hidden="true">FG</span><span class="name">Field Guide</span></a>
+    <nav class="sitebar" aria-label="Pages in this game"></nav>
+    <details class="gamepick">
+  <summary aria-label="Switch game"><span>Game</span> <b>3 games</b><span class="caret" aria-hidden="true"></span></summary>
+  <div class="gamemenu"><a href="fe-fortunes-weave/index.html"><span>Fortune&#x27;s Weave</span></a><a href="mw4-dmz/index.html"><span>MW4 DMZ</span></a><a href="pokopia/index.html"><span>Pokopia</span></a></div>
+</details>
+  </div>
+</header>
+<main class="site" id="main">
+<h1>Field Guide data</h1>
+<p class="note">Every game this repo has a pack for, in one site. The switcher is at the top of every page,
+and it only ever links a game whose record files are on disk and whose pages this build wrote.</p>
+<div class="card col">
+  <b>Fire Emblem: Fortune&#x27;s Weave</b>
+  <p>Nintendo Switch 2 · released 2026-09-17 ·
+  data version 2026-12-23</p>
+  <div class="chips"><span class="pill">World map 307</span> <span class="pill">Calendar 293</span> <span class="pill">Characters 71</span> <span class="pill">Classes 60</span> <span class="pill">Skills 77</span> </div>
+  <p><a href="fe-fortunes-weave/index.html">Open the Fortune&#x27;s Weave data</a></p>
+</div><div class="card col">
+  <b>Call of Duty: Modern Warfare 4</b>
+  <p>PlayStation 5, Xbox Series X|S, Xbox on PC, Battle.net, Steam, Nintendo Switch 2 · released 2026-10-23 ·
+  data version 2026-12-23</p>
+  <div class="chips"><span class="pill">Hajin 80</span> <span class="pill">Missions and Orders 35</span> <span class="pill">Stations 14</span> <span class="pill">Operators 4</span> <span class="pill">Bosses 13</span> <span class="pill">Itemlocations 201</span> <span class="pill">Doors 25</span> <span class="pill">Skills 76</span> </div>
+  <p><a href="mw4-dmz/index.html">Open the MW4 DMZ data</a></p>
+</div><div class="card col">
+  <b>Pokémon Pokopia</b>
+  <p>Nintendo Switch 2 · released 2026-03-05 ·
+  data version 2026-12-25</p>
+  <div class="chips"><span class="pill">Recipes 321</span> <span class="pill">Items 430</span> <span class="pill">Areas 14</span> <span class="pill">Events 81</span> <span class="pill">Gating rows 321</span> <span class="pill">Item locations 430</span> </div>
+  <p><a href="pokopia/index.html">Open the Pokopia data</a></p>
+</div>
+<p class="note">3 game(s) are in this build. 0 configured game(s) have no pack files on
+disk yet and are not part of this site: tools/build_site.py prints which one and why, and no page here links
+a game the build did not write.</p>
+</main>
+<script>
+/* Centre the active page tab in its rail, and let the game picker close the way a menu should. */
+(function () {
+  var on = document.querySelector(".sitebar a.on");
+  if (on && on.parentNode && on.parentNode.scrollWidth > on.parentNode.clientWidth) {
+    var rail = on.parentNode, a = on.getBoundingClientRect(), b = rail.getBoundingClientRect();
+    rail.scrollLeft += (a.left - b.left) - (b.width - a.width) / 2;
+  }
+  var pick = document.querySelector(".gamepick");
+  if (!pick) return;
+  document.addEventListener("click", function (e) { if (pick.open && !pick.contains(e.target)) pick.open = false; });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape") pick.open = false; });
+})();
+</script>
+</body>
+</html>

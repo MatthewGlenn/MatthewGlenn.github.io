@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>Sources</title>
+<link rel="stylesheet" href="assets/design.css">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the data</a>
+<header class="sitehead">
+  <div class="headin">
+    <a class="brand" href="index.html" aria-label="Field Guide data, home"><span class="mark" aria-hidden="true">FG</span><span class="name">Field Guide</span></a>
+    <nav class="sitebar" aria-label="Pages in this game"><a href="index.html">Overview</a><a href="browse.html">Browse</a><a href="guides.html">Guides</a><a href="habitats.html">Habitats</a><a href="pokemon.html">Pokemon</a><a href="doors.html">Doors</a><a href="sources.html" class="on" aria-current="page">Sources</a><a href="contribute.html">Contribute</a></nav>
+    <details class="gamepick">
+  <summary aria-label="Switch game"><span>Game</span> <b>Pokopia</b><span class="caret" aria-hidden="true"></span></summary>
+  <div class="gamemenu"><a href="../fe-fortunes-weave/index.html"><span>Fortune&#x27;s Weave</span></a><a href="../mw4-dmz/index.html"><span>MW4 DMZ</span></a><a href="../pokopia/index.html" class="on" aria-current="page"><span>Pokopia</span><span class="meta">current</span></a></div>
+</details>
+  </div>
+</header>
+<main class="site" id="main">
+<h1>Sources and endpoints</h1>
+<p>Every endpoint a pass read, with the last probe result. <span class="mono">blocked-asan</span> means the
+site refuses automated requests, so it is read by hand.</p>
+<div class="tablewrap"><table><thead><tr><th>Endpoint</th><th>Yields</th><th>Probe</th><th>Licence</th></tr></thead>
+<tbody><tr>
+      <td data-label="Endpoint"><a class="src" href="https://www.pokemon.com/us/news/gather-pumpkin-candy-for-pumpkaboo-in-pokemon-pokopia">pokemoncom-pumpkaboo-event</a><br>
+          <span class="mono" style="font-size:10px">Pokémon.com</span></td>
+      <td data-label="Yields">events, dates, rewards</td>
+      <td data-label="Probe"><span class="pill ok">ok</span>
+          <br><span class="mono" style="font-size:10px">HTTP 200
+          · 297913B</span></td>
+      <td data-label="Licence" class="mono" style="font-size:11px">proprietary, The Pokémon Company International</td>
+    </tr><tr>
+      <td data-label="Endpoint"><a class="src" href="https://www.pokemon.com/us/news/pokemon-pokopia-is-available-now-on-nintendo-switch-2">pokemoncom-release</a><br>
+          <span class="mono" style="font-size:10px">Pokémon.com</span></td>
+      <td data-label="Yields">release facts, event announcements</td>
+      <td data-label="Probe"><span class="pill ok">ok</span>
+          <br><span class="mono" style="font-size:10px">HTTP 200
+          · 281565B</span></td>
+      <td data-label="Licence" class="mono" style="font-size:11px">proprietary, The Pokémon Company International</td>
+    </tr><tr>
+      <td data-label="Endpoint"><a class="src" href="https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Pokopia">bulbapedia-game</a><br>
+          <span class="mono" style="font-size:10px">Bulbapedia</span></td>
+      <td data-label="Yields">cross-check only</td>
+      <td data-label="Probe"><span class="pill blk">reachable-note-blocked</span>
+          <br><span class="mono" style="font-size:10px">HTTP 200
+          · 221200B · browser required</span></td>
+      <td data-label="Licence" class="mono" style="font-size:11px">CC BY-NC-SA 2.5, share-alike, non-commercial</td>
+    </tr><tr>
+      <td data-label="Endpoint"><a class="src" href="https://gamefaqs.gamespot.com/switch2/943192-pokemon-pokopia/faqs">gamefaqs-recipes</a><br>
+          <span class="mono" style="font-size:10px">GameFAQs</span></td>
+      <td data-label="Yields">recipes, unlocks</td>
+      <td data-label="Probe"><span class="pill blk">blocked-asan</span>
+          <br><span class="mono" style="font-size:10px">HTTP 403
+          · 0B · browser required</span></td>
+      <td data-label="Licence" class="mono" style="font-size:11px">proprietary, no automated access</td>
+    </tr><tr>
+      <td data-label="Endpoint"><a class="src" href="https://github.com/Xzonn/PokemonPokopiaDatabase">xzonn-repo</a><br>
+          <span class="mono" style="font-size:10px">GitHub</span></td>
+      <td data-label="Yields">cross-check only, never copied</td>
+      <td data-label="Probe"><span class="pill ok">ok</span>
+          <br><span class="mono" style="font-size:10px">HTTP 200
+          · 237346B</span></td>
+      <td data-label="Licence" class="mono" style="font-size:11px">GPL-3.0, copyleft</td>
+    </tr><tr>
+      <td data-label="Endpoint"><a class="src" href="https://www.nintendolife.com/guides/pokemon-pokopia-cooking-guide-all-food-recipes-flavours-and-effects">nintendolife-cooking-guide</a><br>
+          <span class="mono" style="font-size:10px">Nintendo Life</span></td>
+      <td data-label="Yields">recipes:cooking, flavours, effects</td>
+      <td data-label="Probe"><span class="pill ok">ok</span>
+          <br><span class="mono" style="font-size:10px">HTTP 200
+          · 165604B</span></td>
+      <td data-label="Licence" class="mono" style="font-size:11px">proprietary, all rights reserved</td>
+    </tr><tr>
+      <td data-label="Endpoint"><a class="src" href="https://nintendolife.com/news/2026/09/pokemon-pokopia-updated-to-version-2-0-1-here-are-the-full-patch-notes">nintendolife-patch-notes</a><br>
+          <span class="mono" style="font-size:10px">Nintendo Life</span></td>
+      <td data-label="Yields">game version, patch history</td>
+      <td data-label="Probe"><span class="pill ok">ok</span>
+          <br><span class="mono" style="font-size:10px">HTTP 200
+          · 136767B</span></td>
+      <td data-label="Licence" class="mono" style="font-size:11px">proprietary, all rights reserved</td>
+    </tr><tr>
+      <td data-label="Endpoint"><a class="src" href="https://pokopiarecipes.com/en/data/recipes">pokopals-ledger</a><br>
+          <span class="mono" style="font-size:10px">Poko-Pals Recipes</span></td>
+      <td data-label="Yields">recipes, cross-check</td>
+      <td data-label="Probe"><span class="pill ">unreachable</span>
+          <br><span class="mono" style="font-size:10px">HTTP 404
+          · 0B</span></td>
+      <td data-label="Licence" class="mono" style="font-size:11px">page states the ledger is intended for citation, crawling and verification</td>
+    </tr><tr>
+      <td data-label="Endpoint"><a class="src" href="https://pokopia.dev/items">pokopia-dev-items</a><br>
+          <span class="mono" style="font-size:10px">Pokopia Tracker</span></td>
+      <td data-label="Yields">item sources, materials</td>
+      <td data-label="Probe"><span class="pill ok">ok</span>
+          <br><span class="mono" style="font-size:10px">HTTP 200
+          · 400000B</span></td>
+      <td data-label="Licence" class="mono" style="font-size:11px">no licence stated; citation-oriented ledger</td>
+    </tr><tr>
+      <td data-label="Endpoint"><a class="src" href="https://pokopia.dev/crafting">pokopia-dev-ledger</a><br>
+          <span class="mono" style="font-size:10px">Pokopia Tracker</span></td>
+      <td data-label="Yields">recipes:craft, habitats, cross-check</td>
+      <td data-label="Probe"><span class="pill ok">ok</span>
+          <br><span class="mono" style="font-size:10px">HTTP 200
+          · 400000B</span></td>
+      <td data-label="Licence" class="mono" style="font-size:11px">no licence stated; publishes a crawlable ledger intended for citation</td>
+    </tr><tr>
+      <td data-label="Endpoint"><a class="src" href="https://pokopiawiki.com/de/guides/cooking-guide">pokopiawiki-cooking</a><br>
+          <span class="mono" style="font-size:10px">Pokopia Wiki</span></td>
+      <td data-label="Yields">recipes:cooking, tools, heat sources</td>
+      <td data-label="Probe"><span class="pill ok">ok</span>
+          <br><span class="mono" style="font-size:10px">HTTP 200
+          · 365856B</span></td>
+      <td data-label="Licence" class="mono" style="font-size:11px">no licence stated</td>
+    </tr><tr>
+      <td data-label="Endpoint"><a class="src" href="https://pokopiadex.com/recipes">pokopiadex-recipes</a><br>
+          <span class="mono" style="font-size:10px">PokopiaDex</span></td>
+      <td data-label="Yields">recipes, buildings, habitat kits</td>
+      <td data-label="Probe"><span class="pill ok">ok</span>
+          <br><span class="mono" style="font-size:10px">HTTP 200
+          · 400000B</span></td>
+      <td data-label="Licence" class="mono" style="font-size:11px">no licence stated; states no Nintendo affiliation</td>
+    </tr><tr>
+      <td data-label="Endpoint"><a class="src" href="https://www.serebii.net/pokemonpokopia/building.shtml">serebii-build-kits</a><br>
+          <span class="mono" style="font-size:10px">Serebii</span></td>
+      <td data-label="Yields">recipes:habitat, build rosters</td>
+      <td data-label="Probe"><span class="pill ok">ok</span>
+          <br><span class="mono" style="font-size:10px">HTTP 200
+          · 65363B</span></td>
+      <td data-label="Licence" class="mono" style="font-size:11px">no licence stated</td>
+    </tr><tr>
+      <td data-label="Endpoint"><a class="src" href="https://www.serebii.net/pokemonpokopia/building.shtml">serebii-buildings-index</a><br>
+          <span class="mono" style="font-size:10px">Serebii</span></td>
+      <td data-label="Yields">recipes:habitat, locations</td>
+      <td data-label="Probe"><span class="pill ok">ok</span>
+          <br><span class="mono" style="font-size:10px">HTTP 200
+          · 65363B</span></td>
+      <td data-label="Licence" class="mono" style="font-size:11px">no licence stated</td>
+    </tr><tr>
+      <td data-label="Endpoint"><a class="src" href="https://www.serebii.net/pokemonpokopia/cooking.shtml">serebii-cooking-index</a><br>
+          <span class="mono" style="font-size:10px">Serebii</span></td>
+      <td data-label="Yields">recipes:cooking, effects, ingredients</td>
+      <td data-label="Probe"><span class="pill ok">ok</span>
+          <br><span class="mono" style="font-size:10px">HTTP 200
+          · 70815B</span></td>
+      <td data-label="Licence" class="mono" style="font-size:11px">no licence stated</td>
+    </tr><tr>
+      <td data-label="Endpoint"><a class="src" href="https://www.serebii.net/pokemonpokopia/crafting.shtml">serebii-crafting-index</a><br>
+          <span class="mono" style="font-size:10px">Serebii</span></td>
+      <td data-label="Yields">recipes:craft, recipes:tool, recipes:decoration, materials</td>
+      <td data-label="Probe"><span class="pill ok">ok</span>
+          <br><span class="mono" style="font-size:10px">HTTP 200
+          · 400000B</span></td>
+      <td data-label="Licence" class="mono" style="font-size:11px">no licence stated; contents copyright Serebii.net</td>
+    </tr><tr>
+      <td data-label="Endpoint"><a class="src" href="https://www.serebii.net/pokemonpokopia/dreamislands.shtml">serebii-dream-islands</a><br>
+          <span class="mono" style="font-size:10px">Serebii</span></td>
+      <td data-label="Yields">locations, item sources</td>
+      <td data-label="Probe"><span class="pill ok">ok</span>
+          <br><span class="mono" style="font-size:10px">HTTP 200
+          · 47436B</span></td>
+      <td data-label="Licence" class="mono" style="font-size:11px">no licence stated</td>
+    </tr><tr>
+      <td data-label="Endpoint"><a class="src" href="https://www.serebii.net/pokemonpokopia/events.shtml">serebii-events-index</a><br>
+          <span class="mono" style="font-size:10px">Serebii</span></td>
+      <td data-label="Yields">events, rewards, exchange rates</td>
+      <td data-label="Probe"><span class="pill ok">ok</span>
+          <br><span class="mono" style="font-size:10px">HTTP 200
+          · 44984B</span></td>
+      <td data-label="Licence" class="mono" style="font-size:11px">no licence stated</td>
+    </tr><tr>
+      <td data-label="Endpoint"><a class="src" href="https://www.serebii.net/pokemonpokopia/items.shtml">serebii-items-index</a><br>
+          <span class="mono" style="font-size:10px">Serebii</span></td>
+      <td data-label="Yields">materials, locations, sprites</td>
+      <td data-label="Probe"><span class="pill ok">ok</span>
+          <br><span class="mono" style="font-size:10px">HTTP 200
+          · 400000B</span></td>
+      <td data-label="Licence" class="mono" style="font-size:11px">no licence stated</td>
+    </tr><tr>
+      <td data-label="Endpoint"><a class="src" href="https://www.serebii.net/pokemonpokopia/locations.shtml">serebii-locations-index</a><br>
+          <span class="mono" style="font-size:10px">Serebii</span></td>
+      <td data-label="Yields">locations, areas, per-area material lists</td>
+      <td data-label="Probe"><span class="pill ok">ok</span>
+          <br><span class="mono" style="font-size:10px">HTTP 200
+          · 43592B</span></td>
+      <td data-label="Licence" class="mono" style="font-size:11px">no licence stated</td>
+    </tr><tr>
+      <td data-label="Endpoint"><a class="src" href="https://www.siliconera.com/how-to-make-ingots-and-glass-in-pokemon-pokopia">siliconera-ingots-glass</a><br>
+          <span class="mono" style="font-size:10px">Siliconera</span></td>
+      <td data-label="Yields">item sources, smelting</td>
+      <td data-label="Probe"><span class="pill ok">ok</span>
+          <br><span class="mono" style="font-size:10px">HTTP 200
+          · 400000B</span></td>
+      <td data-label="Licence" class="mono" style="font-size:11px">proprietary</td>
+    </tr><tr>
+      <td data-label="Endpoint"><a class="src" href="https://game8.co/games/Pokemon-Pokopia/archives/586135">game8-cooking-guide</a><br>
+          <span class="mono" style="font-size:10px">game8</span></td>
+      <td data-label="Yields">recipes:cooking, effects, unlocks</td>
+      <td data-label="Probe"><span class="pill ok">ok</span>
+          <br><span class="mono" style="font-size:10px">HTTP 200
+          · 299527B</span></td>
+      <td data-label="Licence" class="mono" style="font-size:11px">proprietary; reuse refused without permission</td>
+    </tr><tr>
+      <td data-label="Endpoint"><a class="src" href="https://game8.co/games/Pokemon-Pokopia/archives/582475">game8-crafting-guide</a><br>
+          <span class="mono" style="font-size:10px">game8</span></td>
+      <td data-label="Yields">recipes, materials, unlock notes</td>
+      <td data-label="Probe"><span class="pill ok">ok</span>
+          <br><span class="mono" style="font-size:10px">HTTP 200
+          · 400000B</span></td>
+      <td data-label="Licence" class="mono" style="font-size:11px">proprietary; reuse refused without permission</td>
+    </tr><tr>
+      <td data-label="Endpoint"><a class="src" href="https://game8.co/games/Pokemon-Pokopia/archives/584784">game8-dream-islands</a><br>
+          <span class="mono" style="font-size:10px">game8</span></td>
+      <td data-label="Yields">locations, item sources</td>
+      <td data-label="Probe"><span class="pill ok">ok</span>
+          <br><span class="mono" style="font-size:10px">HTTP 200
+          · 261712B</span></td>
+      <td data-label="Licence" class="mono" style="font-size:11px">proprietary</td>
+    </tr><tr>
+      <td data-label="Endpoint"><a class="src" href="https://game8.co/games/Pokemon-Pokopia/archives/585577">game8-events</a><br>
+          <span class="mono" style="font-size:10px">game8</span></td>
+      <td data-label="Yields">events, dates, rewards</td>
+      <td data-label="Probe"><span class="pill ok">ok</span>
+          <br><span class="mono" style="font-size:10px">HTTP 200
+          · 261365B</span></td>
+      <td data-label="Licence" class="mono" style="font-size:11px">proprietary</td>
+    </tr><tr>
+      <td data-label="Endpoint"><a class="src" href="https://game8.co/games/Pokemon-Pokopia/archives/586136">game8-food-flavours</a><br>
+          <span class="mono" style="font-size:10px">game8</span></td>
+      <td data-label="Yields">recipes:cooking, flavours, specialties</td>
+      <td data-label="Probe"><span class="pill ok">ok</span>
+          <br><span class="mono" style="font-size:10px">HTTP 200
+          · 310646B</span></td>
+      <td data-label="Licence" class="mono" style="font-size:11px">proprietary</td>
+    </tr><tr>
+      <td data-label="Endpoint"><a class="src" href="https://game8.co/games/Pokemon-Pokopia/archives/585175">game8-how-to-get-fluff</a><br>
+          <span class="mono" style="font-size:10px">game8</span></td>
+      <td data-label="Yields">item sources</td>
+      <td data-label="Probe"><span class="pill ok">ok</span>
+          <br><span class="mono" style="font-size:10px">HTTP 200
+          · 269260B</span></td>
+      <td data-label="Licence" class="mono" style="font-size:11px">proprietary</td>
+    </tr><tr>
+      <td data-label="Endpoint"><a class="src" href="https://game8.co/games/Pokemon-Pokopia/archives/583145">game8-materials-list</a><br>
+          <span class="mono" style="font-size:10px">game8</span></td>
+      <td data-label="Yields">materials, item sources</td>
+      <td data-label="Probe"><span class="pill ok">ok</span>
+          <br><span class="mono" style="font-size:10px">HTTP 200
+          · 266314B</span></td>
+      <td data-label="Licence" class="mono" style="font-size:11px">proprietary; reuse refused</td>
+    </tr><tr>
+      <td data-label="Endpoint"><a class="src" href="https://game8.co/games/Pokemon-Pokopia/archives/591373">game8-recipe-unlocks</a><br>
+          <span class="mono" style="font-size:10px">game8</span></td>
+      <td data-label="Yields">recipes:habitat, build kits, per-kit how-to</td>
+      <td data-label="Probe"><span class="pill ok">ok</span>
+          <br><span class="mono" style="font-size:10px">HTTP 200
+          · 242879B</span></td>
+      <td data-label="Licence" class="mono" style="font-size:11px">proprietary</td>
+    </tr><tr>
+      <td data-label="Endpoint"><a class="src" href="https://pokopia.gamertw.com/item">pokopia-gamertw-catalogue</a><br>
+          <span class="mono" style="font-size:10px">Pokopia Wiki &amp; Guide (pokopia.gamertw.com)</span></td>
+      <td data-label="Yields">items:catalogue, items:obtain, habitats, pokemon, recipes, guides, list indexes</td>
+      <td data-label="Probe"><span class="pill ok">ok</span>
+          <br><span class="mono" style="font-size:10px">HTTP 200
+          · 400000B</span></td>
+      <td data-label="Licence" class="mono" style="font-size:11px">no stated reuse licence; derived facts only, with a link, and no table or image copied</td>
+    </tr><tr>
+      <td data-label="Endpoint"><a class="src" href="https://www.serebii.net/pokemonpokopia/habitatdex/stylishflowerbed.shtml">serebii-habitatdex</a><br>
+          <span class="mono" style="font-size:10px">Serebii</span></td>
+      <td data-label="Yields">habitats, habitat photos</td>
+      <td data-label="Probe"><span class="pill ok">ok</span>
+          <br><span class="mono" style="font-size:10px">HTTP 200
+          · 72214B</span></td>
+      <td data-label="Licence" class="mono" style="font-size:11px">no licence stated; contents copyright Serebii.net</td>
+    </tr><tr>
+      <td data-label="Endpoint"><a class="src" href="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/1.png">pokeapi-sprites-pokemon</a><br>
+          <span class="mono" style="font-size:10px">GitHub (PokeAPI/sprites mirror)</span></td>
+      <td data-label="Yields">pokemon sprites</td>
+      <td data-label="Probe"><span class="pill ok">ok</span>
+          <br><span class="mono" style="font-size:10px">HTTP 200
+          · 543B</span></td>
+      <td data-label="Licence" class="mono" style="font-size:11px">Pokémon sprites are Nintendo/Creatures/GAME FREAK property; the mirror is used for identification only</td>
+    </tr></tbody></table></div>
+<div class="card col">
+  <b>Licences and ownership</b>
+  <p>No source listed here grants redistribution. Packs store our own derived facts with a link to where
+  they came from. Sprites belong to the rights holders, not to this project.</p>
+  <div class="tablewrap"><table><thead><tr><th>Source</th><th>Used for</th><th>Licence</th></tr></thead>
+    <tbody><tr>
+      <td data-label="Source"><a class="src" href="https://www.serebii.net/pokemonpokopia/">Serebii</a><br><span class="mono" style="font-size:10px">community-verified</span></td>
+      <td data-label="Used for">Item pages (locations), crafting and cooking indexes, every item and recipe sprite</td>
+      <td data-label="Licence" class="mono" style="font-size:11px">No licence stated; contents copyright Serebii.net, not redistributable</td>
+    </tr><tr>
+      <td data-label="Source"><a class="src" href="https://game8.co/games/Pokemon-Pokopia">game8</a><br><span class="mono" style="font-size:10px">community-verified</span></td>
+      <td data-label="Used for">Recipe materials and effects, unlock notes, event dates, cross-check</td>
+      <td data-label="Licence" class="mono" style="font-size:11px">Proprietary, all rights reserved, reuse refused without permission</td>
+    </tr><tr>
+      <td data-label="Source"><a class="src" href="https://www.nintendolife.com/guides/pokemon-pokopia-cooking-guide-all-food-recipes-flavours-and-effects">Nintendo Life</a><br><span class="mono" style="font-size:10px">community-verified</span></td>
+      <td data-label="Used for">Cooking recipes, flavours and effects, patch notes</td>
+      <td data-label="Licence" class="mono" style="font-size:11px">Proprietary, all rights reserved</td>
+    </tr><tr>
+      <td data-label="Source"><a class="src" href="https://pokopia.dev/crafting">Pokopia Tracker</a><br><span class="mono" style="font-size:10px">ledger</span></td>
+      <td data-label="Used for">Crafting recipe cross-check, habitat data, Pokémon dex ledger</td>
+      <td data-label="Licence" class="mono" style="font-size:11px">No licence stated; publishes a crawlable data ledger for citation</td>
+    </tr><tr>
+      <td data-label="Source"><a class="src" href="https://pokopiadex.com/recipes">PokopiaDex</a><br><span class="mono" style="font-size:10px">ledger</span></td>
+      <td data-label="Used for">Craftable item counts, building and habitat kit cross-check</td>
+      <td data-label="Licence" class="mono" style="font-size:11px">No licence stated; states no affiliation with Nintendo</td>
+    </tr><tr>
+      <td data-label="Source"><a class="src" href="https://www.pokemon.com/us/news/pokemon-pokopia-is-available-now-on-nintendo-switch-2">Pokémon.com (The Pokémon Company)</a><br><span class="mono" style="font-size:10px">primary</span></td>
+      <td data-label="Used for">Release date, event announcements</td>
+      <td data-label="Licence" class="mono" style="font-size:11px">Proprietary, The Pokémon Company International</td>
+    </tr><tr>
+      <td data-label="Source"><a class="src" href="https://pokopiarecipes.com/en/data/recipes">Poko-Pals Recipes ledger</a><br><span class="mono" style="font-size:10px">ledger</span></td>
+      <td data-label="Used for">Recipe cross-check</td>
+      <td data-label="Licence" class="mono" style="font-size:11px">Page states the ledger is intended for citation and crawling</td>
+    </tr><tr>
+      <td data-label="Source"><a class="src" href="https://bulbapedia.bulbagarden.net/wiki/Pokémon_Pokopia">Bulbapedia</a><br><span class="mono" style="font-size:10px">cross-check</span></td>
+      <td data-label="Used for">Cross-check only; no content copied</td>
+      <td data-label="Licence" class="mono" style="font-size:11px">CC BY-NC-SA 2.5, share-alike, non-commercial</td>
+    </tr><tr>
+      <td data-label="Source"><a class="src" href="https://github.com/Xzonn/PokemonPokopiaDatabase">Xzonn/PokemonPokopiaDatabase</a><br><span class="mono" style="font-size:10px">reference-only</span></td>
+      <td data-label="Used for">Reference only; no row, field or image was copied into this pack</td>
+      <td data-label="Licence" class="mono" style="font-size:11px">GPL-3.0, copyleft</td>
+    </tr><tr>
+      <td data-label="Source"><a class="src" href="https://github.com/PokeAPI/sprites">PokéAPI sprites</a><br><span class="mono" style="font-size:10px">ledger</span></td>
+      <td data-label="Used for">Pokémon sprites, one per dex record</td>
+      <td data-label="Licence" class="mono" style="font-size:11px">Pokémon sprites are Nintendo/Creatures/GAME FREAK property; the mirror is used for identification only</td>
+    </tr></tbody></table></div>
+</div>
+</main>
+<script>
+/* Centre the active page tab in its rail, and let the game picker close the way a menu should. */
+(function () {
+  var on = document.querySelector(".sitebar a.on");
+  if (on && on.parentNode && on.parentNode.scrollWidth > on.parentNode.clientWidth) {
+    var rail = on.parentNode, a = on.getBoundingClientRect(), b = rail.getBoundingClientRect();
+    rail.scrollLeft += (a.left - b.left) - (b.width - a.width) / 2;
+  }
+  var pick = document.querySelector(".gamepick");
+  if (!pick) return;
+  document.addEventListener("click", function (e) { if (pick.open && !pick.contains(e.target)) pick.open = false; });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape") pick.open = false; });
+})();
+</script>
+</body>
+</html>

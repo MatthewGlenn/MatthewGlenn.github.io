@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>Sources</title>
+<link rel="stylesheet" href="assets/design.css">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the data</a>
+<header class="sitehead">
+  <div class="headin">
+    <a class="brand" href="index.html" aria-label="Field Guide data, home"><span class="mark" aria-hidden="true">FG</span><span class="name">Field Guide</span></a>
+    <nav class="sitebar" aria-label="Pages in this game"><a href="index.html">Overview</a><a href="browse.html">Browse</a><a href="locations.html">World map</a><a href="events.html">Calendar</a><a href="characters.html">Recruits</a><a href="classes.html">Classes</a><a href="skills.html">Skills</a><a href="map.html">Map</a><a href="sources.html" class="on" aria-current="page">Sources</a><a href="contribute.html">Contribute</a></nav>
+    <details class="gamepick">
+  <summary aria-label="Switch game"><span>Game</span> <b>Fortune&#x27;s Weave</b><span class="caret" aria-hidden="true"></span></summary>
+  <div class="gamemenu"><a href="../fe-fortunes-weave/index.html" class="on" aria-current="page"><span>Fortune&#x27;s Weave</span><span class="meta">current</span></a><a href="../mw4-dmz/index.html"><span>MW4 DMZ</span></a><a href="../pokopia/index.html"><span>Pokopia</span></a></div>
+</details>
+  </div>
+</header>
+<main class="site" id="main">
+<h1>Sources and endpoints</h1>
+<p>Every endpoint a pass read, with the last probe result. <span class="mono">blocked-asan</span> means the
+site refuses automated requests, so it is read by hand.</p>
+<div class="tablewrap"><table><thead><tr><th>Endpoint</th><th>Yields</th><th>Probe</th><th>Licence</th></tr></thead>
+<tbody><tr>
+      <td data-label="Endpoint"><a class="src" href="https://www.nintendo.com/en-gb/Games/Nintendo-Switch-2-games/Fire-Emblem-Fortune-s-Weave-2915498.html">nintendo-product-page</a><br>
+          <span class="mono" style="font-size:10px">Nintendo</span></td>
+      <td data-label="Yields">release date, platform, the publisher&#x27;s own description of the game</td>
+      <td data-label="Probe"><span class="pill ok">ok</span>
+          <br><span class="mono" style="font-size:10px">HTTP 200
+          · 1109762B</span></td>
+      <td data-label="Licence" class="mono" style="font-size:11px">proprietary, Nintendo; facts restated with a link, nothing copied</td>
+    </tr><tr>
+      <td data-label="Endpoint"><a class="src" href="https://serenesforest.net/fortunes-weave/">serenes-forest-weave</a><br>
+          <span class="mono" style="font-size:10px">Serenes Forest</span></td>
+      <td data-label="Yields">dungeon table: enemy level, ore found, treasure chests, notes, paralogue windows per route, with rewards, missable events (Dietrich&#x27;s path so far), release date and news, e.g. the Expansion Pass of 2026-10-15</td>
+      <td data-label="Probe"><span class="pill ">unreachable</span>
+          <br><span class="mono" style="font-size:10px">HTTP 522
+          · 0B</span></td>
+      <td data-label="Licence" class="mono" style="font-size:11px">TBA, check before use: the page footer states content not otherwise credited is copyright 2005-2020 to Aveyn Knight/VincentASM and credits the design to Joshua Moore, and states no reuse licence</td>
+    </tr><tr>
+      <td data-label="Endpoint"><a class="src" href="https://serenesforest.net/fortunes-weave/miscellaneous/dungeons/">serenes-forest-weave-dungeons</a><br>
+          <span class="mono" style="font-size:10px">Serenes Forest</span></td>
+      <td data-label="Yields">one row per dungeon: enemy level, ore, treasure chests, caveats such as &#x27;cannot return&#x27;</td>
+      <td data-label="Probe"><span class="pill ">unreachable</span>
+          <br><span class="mono" style="font-size:10px">HTTP 522
+          · 0B</span></td>
+      <td data-label="Licence" class="mono" style="font-size:11px">TBA, check before use</td>
+    </tr><tr>
+      <td data-label="Endpoint"><a class="src" href="https://serenesforest.net/fortunes-weave/miscellaneous/missable-events/">serenes-forest-weave-missables</a><br>
+          <span class="mono" style="font-size:10px">Serenes Forest</span></td>
+      <td data-label="Yields">optional events in Dagsion by chapter, with the trigger and the reward behind them</td>
+      <td data-label="Probe"><span class="pill ">unreachable</span>
+          <br><span class="mono" style="font-size:10px">HTTP 522
+          · 0B</span></td>
+      <td data-label="Licence" class="mono" style="font-size:11px">TBA, check before use</td>
+    </tr><tr>
+      <td data-label="Endpoint"><a class="src" href="https://serenesforest.net/fortunes-weave/miscellaneous/paralogues/">serenes-forest-weave-paralogues</a><br>
+          <span class="mono" style="font-size:10px">Serenes Forest</span></td>
+      <td data-label="Yields">paralogue availability per route, where to accept each one and what it pays</td>
+      <td data-label="Probe"><span class="pill ">unreachable</span>
+          <br><span class="mono" style="font-size:10px">HTTP 522
+          · 0B</span></td>
+      <td data-label="Licence" class="mono" style="font-size:11px">TBA, check before use</td>
+    </tr><tr>
+      <td data-label="Endpoint"><a class="src" href="https://fortunesweave.co.uk/map">fortunesweave-ledger</a><br>
+          <span class="mono" style="font-size:10px">fortunesweave.co.uk</span></td>
+      <td data-label="Yields">world-map nodes: slug, kind, region, fog-of-war and Renown gates, connections, nearest posthouse, published map position per node (x, y in the site&#x27;s 5382x4340 overworld mosaic, with the capture frame it was read from), per-node gathering list and the site&#x27;s own confidence flag (observed / verified / unverified), dungeons with Renown cost and ideal level, paralogues with per-route accept windows and rewards, sidequests with per-route windows, rewards and deadlines, missables by route, part and chapter, DLC and expansion-pass waves, and the free-update version</td>
+      <td data-label="Probe"><span class="pill ok">ok</span>
+          <br><span class="mono" style="font-size:10px">HTTP 200
+          · 642301B</span></td>
+      <td data-label="Licence" class="mono" style="font-size:11px">no reuse licence stated; the site states it is an unofficial, fan-made companion guide, not affiliated with, endorsed by or sponsored by Nintendo or Intelligent Systems. Its robots.txt allows the generic agent on the pages this pack reads and refuses a named list of AI crawlers outright: GPTBot, ClaudeBot, anthropic-ai, Google-Extended, Bytespider, CCBot, Amazonbot, meta-externalagent, Applebot-Extended, Diffbot and YouBot are each given &#x27;Disallow: /&#x27;. This pass fetches it as the generic agent named in this registry&#x27;s policy, one page at a time; rows are derived facts restated with a link, and no page text is redistributed.</td>
+    </tr><tr>
+      <td data-label="Endpoint"><a class="src" href="https://www.reddit.com/r/FE_Fortunes_Weave/">reddit-fe-community</a><br>
+          <span class="mono" style="font-size:10px">Reddit (r/FE_Fortunes_Weave, r/fireemblem)</span></td>
+      <td data-label="Yields">cross-check only: threads where players describe the map, dungeons and calendar; no row in this pack rests on one</td>
+      <td data-label="Probe"><span class="pill blk">reachable-note-blocked</span>
+          <br><span class="mono" style="font-size:10px">HTTP 200
+          · 8426B</span></td>
+      <td data-label="Licence" class="mono" style="font-size:11px">Reddit&#x27;s terms; robots.txt disallows all agents, and the site publishes a public-content policy. Thread URLs may be recorded as a pointer, no post text is stored</td>
+    </tr><tr>
+      <td data-label="Endpoint"><a class="src" href="https://fireemblemwiki.org/wiki/Fire_Emblem:_Fortune%27s_Weave">fireemblemwiki-game</a><br>
+          <span class="mono" style="font-size:10px">Fire Emblem Wiki</span></td>
+      <td data-label="Yields">release facts, countries, regions and named places of Dagda, units, classes, chapters</td>
+      <td data-label="Probe"><span class="pill ok">ok</span>
+          <br><span class="mono" style="font-size:10px">HTTP 200
+          · 154447B</span></td>
+      <td data-label="Licence" class="mono" style="font-size:11px">TBA, check before use</td>
+    </tr><tr>
+      <td data-label="Endpoint"><a class="src" href="https://game8.co/games/Fire-Emblem-Fortunes-Weave">game8-fe-game</a><br>
+          <span class="mono" style="font-size:10px">game8</span></td>
+      <td data-label="Yields">recruitment, chapter walkthroughs, class data</td>
+      <td data-label="Probe"><span class="pill ok">ok</span>
+          <br><span class="mono" style="font-size:10px">HTTP 200
+          · 283507B</span></td>
+      <td data-label="Licence" class="mono" style="font-size:11px">proprietary; reuse refused without permission</td>
+    </tr><tr>
+      <td data-label="Endpoint"><a class="src" href="https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/618737">game8-fe-recruitment</a><br>
+          <span class="mono" style="font-size:10px">game8</span></td>
+      <td data-label="Yields">recruitment conditions, hidden recruits</td>
+      <td data-label="Probe"><span class="pill ok">ok</span>
+          <br><span class="mono" style="font-size:10px">HTTP 200
+          · 191006B</span></td>
+      <td data-label="Licence" class="mono" style="font-size:11px">proprietary</td>
+    </tr><tr>
+      <td data-label="Endpoint"><a class="src" href="https://fireemblem.fandom.com/wiki/Fortune%27s_Weave">fandom-fe-game</a><br>
+          <span class="mono" style="font-size:10px">Fandom</span></td>
+      <td data-label="Yields">cross-check only</td>
+      <td data-label="Probe"><span class="pill blk">blocked-asan</span>
+          <br><span class="mono" style="font-size:10px">HTTP 403
+          · 0B · browser required</span></td>
+      <td data-label="Licence" class="mono" style="font-size:11px">CC BY-SA, check the exact version before use</td>
+    </tr><tr>
+      <td data-label="Endpoint"><span class="mono" style="font-size:11px">local-roster-json</span><br><span class="mono" style="font-size:10px">file://~/workspace/fe-fortunes-weave-stream/data/roster.json</span><span class="pill">not a web address</span><br>
+          <span class="mono" style="font-size:10px">local</span></td>
+      <td data-label="Yields">paths, characters, all_paths, late_joins</td>
+      <td data-label="Probe"><span class="pill ">skipped</span>
+          <br><span class="mono" style="font-size:10px">HTTP None
+          · 0B</span></td>
+      <td data-label="Licence" class="mono" style="font-size:11px">own work, authored in this homelab</td>
+    </tr><tr>
+      <td data-label="Endpoint"><a class="src" href="https://fireemblemwiki.org/wiki/List_of_characters_in_Fire_Emblem:_Fortune%27s_Weave">fireemblemwiki-characters</a><br>
+          <span class="mono" style="font-size:10px">Fire Emblem Wiki</span></td>
+      <td data-label="Yields">one row per playable unit per path: recruit or guest, the chapter, and the recruitment price verbatim, the prologue table (3 units, their classes and chapters), the post-Heroic-Games recruit table (6 units, no cost published), the roster&#x27;s completeness: 63 units in the Part I matrix, 3 in the prologue, 6 after it, 69 distinct</td>
+      <td data-label="Probe"><span class="pill ok">ok</span>
+          <br><span class="mono" style="font-size:10px">HTTP 200
+          · 341577B</span></td>
+      <td data-label="Licence" class="mono" style="font-size:11px">TBA, check before use: no reuse licence is stated. robots.txt allows the generic agent with Crawl-delay: 10 and refuses Pinterestbot, BLEXBot, Amazonbot, Bytespider, meta-externalagent, AhrefsBot, MJ12bot, SemrushBot, YandexBot, meta-webindexer, Baiduspider and SBIntuitionsBot outright</td>
+    </tr><tr>
+      <td data-label="Endpoint"><a class="src" href="https://fireemblemwiki.org/wiki/List_of_classes_in_Fire_Emblem:_Fortune%27s_Weave">fireemblemwiki-classes</a><br>
+          <span class="mono" style="font-size:10px">Fire Emblem Wiki</span></td>
+      <td data-label="Yields">one row per class: the ladder word (Unique, Beginner, Specialty, Advanced, Master, Divine), the route it unlocks on, unit types, innate abilities, the mastery ability, weapon-skill bonuses and movement-type skills, 60 classes over six tiers</td>
+      <td data-label="Probe"><span class="pill ok">ok</span>
+          <br><span class="mono" style="font-size:10px">HTTP 200
+          · 143475B</span></td>
+      <td data-label="Licence" class="mono" style="font-size:11px">TBA, check before use; same robots.txt as the character list</td>
+    </tr><tr>
+      <td data-label="Endpoint"><a class="src" href="https://fireemblemwiki.org/w/api.php?action=query&amp;format=json&amp;prop=revisions&amp;rvslots=main&amp;rvprop=content&amp;titles=Alexandra">fireemblemwiki-api</a><br>
+          <span class="mono" style="font-size:10px">Fire Emblem Wiki</span></td>
+      <td data-label="Yields">every cited unit&#x27;s starting class from its own article&#x27;s infobox, each unit&#x27;s recruitment template: the per-path support and renown numbers, used only as a cross-check against the join matrix</td>
+      <td data-label="Probe"><span class="pill ok">ok</span>
+          <br><span class="mono" style="font-size:10px">HTTP 200
+          · 12392B</span></td>
+      <td data-label="Licence" class="mono" style="font-size:11px">TBA, check before use; same robots.txt. Read as raw wikitext, so the infobox&#x27;s starting-class parameter could be read without a rendered-page fetch per unit</td>
+    </tr><tr>
+      <td data-label="Endpoint"><a class="src" href="https://fortunesweave.co.uk/recruitment">fortunesweave-ledger-recruitment</a><br>
+          <span class="mono" style="font-size:10px">fortunesweave.co.uk</span></td>
+      <td data-label="Yields">one row per character per path: renown level, support level with its partner, extras (gold, items, a quest, &#x27;coin flip (pick Tails)&#x27;), earliest chapter, missable deadline, the roster of 65 characters: 62 with a recruitment row, plus the avatar and two NPCs, each unit&#x27;s published class path</td>
+      <td data-label="Probe"><span class="pill ok">ok</span>
+          <br><span class="mono" style="font-size:10px">HTTP 200
+          · 575572B</span></td>
+      <td data-label="Licence" class="mono" style="font-size:11px">no reuse licence stated; unofficial, fan-made companion guide, not affiliated with or endorsed by Nintendo or Intelligent Systems. Its robots.txt allows the generic agent on this page and refuses a named list of AI crawlers (GPTBot, ClaudeBot, anthropic-ai, Google-Extended, Bytespider, CCBot, Amazonbot, meta-externalagent, Applebot-Extended, Diffbot, YouBot); this pass fetched it as the generic agent named in this policy, one page at a time, and redistributes no page text</td>
+    </tr><tr>
+      <td data-label="Endpoint"><a class="src" href="https://fortunesweave.co.uk/classes">fortunesweave-ledger-classes</a><br>
+          <span class="mono" style="font-size:10px">fortunesweave.co.uk</span></td>
+      <td data-label="Yields">one row per class: tier, weapons with their proficiency ranks, movement type and range, class abilities, mastery skill, the certification gate: the proficiency ranks, level, renown and licence item the exam asks for, per-route unlock requirements for the classes a route or a sub-quest gates</td>
+      <td data-label="Probe"><span class="pill ok">ok</span>
+          <br><span class="mono" style="font-size:10px">HTTP 200
+          · 539550B</span></td>
+      <td data-label="Licence" class="mono" style="font-size:11px">no reuse licence stated; unofficial fan-made companion guide, same robots.txt as /recruitment</td>
+    </tr><tr>
+      <td data-label="Endpoint"><a class="src" href="https://thegameswiki.com/fire-emblem-fortunes-weave/wiki/classes">thegameswiki-fe-classes</a><br>
+          <span class="mono" style="font-size:10px">thegameswiki.com</span></td>
+      <td data-label="Yields">registered and probed, not used: this pass read no row from it</td>
+      <td data-label="Probe"><span class="pill blk">blocked-asan</span>
+          <br><span class="mono" style="font-size:10px">HTTP 429
+          · 0B</span></td>
+      <td data-label="Licence" class="mono" style="font-size:11px">no reuse licence stated</td>
+    </tr><tr>
+      <td data-label="Endpoint"><a class="src" href="https://fortunesweave.wiki.fextralife.com/Recruits">fextralife-fe-recruits</a><br>
+          <span class="mono" style="font-size:10px">Fextralife</span></td>
+      <td data-label="Yields">registered and probed, not used: this pass read no row from it</td>
+      <td data-label="Probe"><span class="pill blk">reachable-note-blocked</span>
+          <br><span class="mono" style="font-size:10px">HTTP 200
+          · 96238B</span></td>
+      <td data-label="Licence" class="mono" style="font-size:11px">Valnet&#x27;s terms; robots.txt states that use of any robot, crawler or other tool to scrape, harvest, extract or retrieve its content is prohibited without written permission, and names text and data mining and AI/ML dataset use as prohibited</td>
+    </tr><tr>
+      <td data-label="Endpoint"><a class="src" href="https://fortunesweave.wiki.fextralife.com/Classes">fextralife-fe-classes</a><br>
+          <span class="mono" style="font-size:10px">Fextralife</span></td>
+      <td data-label="Yields">registered and probed, not used: this pass read no row from it</td>
+      <td data-label="Probe"><span class="pill blk">reachable-note-blocked</span>
+          <br><span class="mono" style="font-size:10px">HTTP 200
+          · 46804B</span></td>
+      <td data-label="Licence" class="mono" style="font-size:11px">Valnet&#x27;s terms; same robots.txt as the recruits page</td>
+    </tr><tr>
+      <td data-label="Endpoint"><a class="src" href="https://annasnotebook.net/en/classes/">annasnotebook</a><br>
+          <span class="mono" style="font-size:10px">annasnotebook.net</span></td>
+      <td data-label="Yields">registered and probed, not used: this pass read no row from it</td>
+      <td data-label="Probe"><span class="pill blk">reachable-note-blocked</span>
+          <br><span class="mono" style="font-size:10px">HTTP 200
+          · 345870B</span></td>
+      <td data-label="Licence" class="mono" style="font-size:11px">the site publishes a crawling and data policy in robots.txt: reading single pages as an AI assistant answering a user&#x27;s question is allowed with attribution; building a dataset out of the site, bulk or scripted retrieval, and an AI agent scraping it are forbidden without a site-issued access key</td>
+    </tr><tr>
+      <td data-label="Endpoint"><a class="src" href="https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/618786">game8-fe-walkthrough</a><br>
+          <span class="mono" style="font-size:10px">game8</span></td>
+      <td data-label="Yields">the All Story Paths table: 60 chapter entries - Cai, Dietrich, Theodora and Leda with 12 Part I chapters each, Part 2: War with 6 and Part 3: Salvation with 6 - each with its chapter cell and its Turns figure, each chapter&#x27;s own walkthrough page, linked from that table</td>
+      <td data-label="Probe"><span class="pill ok">ok</span>
+          <br><span class="mono" style="font-size:10px">HTTP 200
+          · 901071B</span></td>
+      <td data-label="Licence" class="mono" style="font-size:11px">proprietary; reuse refused without permission. Its robots.txt, read 2026-10-22, names groups for Googlebot, SemrushBot, bingbot, dotbot, GPTBot and Google-Extended and refuses GPTBot, Google-Extended and dotbot outright; it carries no &#x27;User-agent: *&#x27; group, so a generic agent is not disallowed. Facts are restated with a link and no page text is redistributed</td>
+    </tr><tr>
+      <td data-label="Endpoint"><a class="src" href="https://www.ign.com/wikis/fire-emblem-fortunes-weave/All_Classes_and_How_to_Unlock_Them">ign-fe-classes</a><br>
+          <span class="mono" style="font-size:10px">IGN</span></td>
+      <td data-label="Yields">registered and REFUSED: no row in this pack rests on it, and the URL is recorded so the next pass reads the refusal instead of the page, the leads it publishes - a class list by tier with growth rates, class abilities and unlock channels, five dungeons holding a Key of the Diadem, the five chambers of the Temple of the Diadem with the Divine class each holds, and a per-chapter Free Time turn budget - are all stated by fireemblemwiki, fortunesweave.co.uk and game8, which this pass read instead</td>
+      <td data-label="Probe"><span class="pill blk">reachable-note-blocked</span>
+          <br><span class="mono" style="font-size:10px">HTTP 200
+          · 0B</span></td>
+      <td data-label="Licence" class="mono" style="font-size:11px">Ziff Davis&#x27;s terms. Its robots.txt of 2026-10-22 states: &#x27;Use of any robot, crawler, or other tool to scrape, harvest, extract, or retrieve any content on this website using automated means is prohibited without written permission from Ziff Davis&#x27;, and names as prohibited uses text and data mining, the development or operation of AI or machine learning software or databases &#x27;including by training, fine-tuning, embedding, and retrieval-augmented generation&#x27;, and creating data sets containing its content</td>
+    </tr></tbody></table></div>
+<div class="card col">
+  <b>Licences and ownership</b>
+  <p>No source listed here grants redistribution. Packs store our own derived facts with a link to where
+  they came from. Sprites belong to the rights holders, not to this project.</p>
+  <div class="tablewrap"><table><thead><tr><th>Source</th><th>Used for</th><th>Licence</th></tr></thead>
+    <tbody><tr>
+      <td data-label="Source"><a class="src" href="https://www.nintendo.com/en-gb/Games/Nintendo-Switch-2-games/Fire-Emblem-Fortune-s-Weave-2915498.html">Nintendo (product page)</a><br><span class="mono" style="font-size:10px">primary</span></td>
+      <td data-label="Used for">Release date (17/09/2026) and platform, from the publisher&#x27;s own product page</td>
+      <td data-label="Licence" class="mono" style="font-size:11px">proprietary, Nintendo</td>
+    </tr><tr>
+      <td data-label="Source"><a class="src" href="https://fireemblemwiki.org/wiki/List_of_characters_in_Fire_Emblem:_Fortune%27s_Weave">fireemblemwiki.org</a><br><span class="mono" style="font-size:10px">community-verified</span></td>
+      <td data-label="Used for">The per-path join matrix (recruit/guest, chapter, and the recruitment price verbatim), the prologue and post-Heroic-Games recruit tables, every unit&#x27;s starting class from its own article, and the 60-class ladder table with tier, route unlock, unit types, innate abilities, mastery and weapon-skill bonuses Its List of items in Fire Emblem: Fortune&#x27;s Weave is the sole source of the 99 item records (33 Equipment, 66 Items, read 2026-10-26), which carry that page&#x27;s own columns.</td>
+      <td data-label="Licence" class="mono" style="font-size:11px">TBA, check before use: the site states no reuse licence for its text. Its robots.txt allows the generic agent with a crawl-delay of 10 seconds and refuses a named list of crawlers (Pinterestbot, BLEXBot, Amozonbot, Bytespider, meta-externalagent, AhrefsBot and others). Facts are restated with a link; no page text is redistributed</td>
+    </tr><tr>
+      <td data-label="Source"><a class="src" href="https://fortunesweave.co.uk/recruitment">fortunesweave.co.uk</a><br><span class="mono" style="font-size:10px">ledger</span></td>
+      <td data-label="Used for">Per-path recruitment rows (renown level, support level, extras such as gold or an item, earliest chapter, missable deadline), the roster of 65 characters, the class dataset with tier, weapons and ranks, movement, abilities, mastery and exam requirements, and each unit&#x27;s published class path</td>
+      <td data-label="Licence" class="mono" style="font-size:11px">no reuse licence stated; the site states it is an unofficial, fan-made companion guide, not affiliated with or endorsed by Nintendo or Intelligent Systems</td>
+    </tr><tr>
+      <td data-label="Source"><a class="src" href="https://serenesforest.net/fortunes-weave/">Serenes Forest</a><br><span class="mono" style="font-size:10px">community-verified</span></td>
+      <td data-label="Used for">Dungeon tables (enemy level, ore, treasure chests), paralogue windows and rewards, the missable events of Dietrich&#x27;s path, and the Expansion Pass announcement of 2026-10-15. Not read by the 2026-10-21 pass: the site answered 522 to the probe that day</td>
+      <td data-label="Licence" class="mono" style="font-size:11px">TBA, check before use: the footer states content not otherwise credited is copyright 2005-2020 to Aveyn Knight/VincentASM and states no reuse licence</td>
+    </tr><tr>
+      <td data-label="Source"><a class="src" href="https://fortunesweave.co.uk/map">fortunesweave.co.uk (map ledger)</a><br><span class="mono" style="font-size:10px">ledger</span></td>
+      <td data-label="Used for">World-map nodes with their published positions, regions, place kinds, gathering lists and gates; dungeons; the 125 sidequest windows; paralogues; missables; DLC and version data</td>
+      <td data-label="Licence" class="mono" style="font-size:11px">no reuse licence stated; unofficial fan-made companion guide</td>
+    </tr><tr>
+      <td data-label="Source"><a class="src" href="https://www.reddit.com/r/FE_Fortunes_Weave/">Reddit (r/FE_Fortunes_Weave, r/fireemblem)</a><br><span class="mono" style="font-size:10px">cross-check</span></td>
+      <td data-label="Used for">Registered and probed, not used: the house scraper returned 0 items and the site refuses automation, so no row in this pack rests on a Reddit post</td>
+      <td data-label="Licence" class="mono" style="font-size:11px">Reddit&#x27;s terms; robots.txt disallows all agents</td>
+    </tr><tr>
+      <td data-label="Source"><a class="src" href="https://en-americas-support.nintendo.com/app/answers/detail/a_id/71829">Nintendo Support (How to Update Fire Emblem: Fortune&#x27;s Weave)</a><br><span class="mono" style="font-size:10px">primary</span></td>
+      <td data-label="Used for">Ver. 1.2.0&#x27;s own patch notes and release date (&#x27;Released December 15, 2026&#x27;), the 3,000 karma-shard gift, the Fire Emblem Shadows accessories gift, Change Look under Inventory, Anna recruitable during Salvation, the Boons of Salvation Change Look boon and the Fixed Issues list (Credna&#x27;s Mallet and the rest). Read 2026-12-23.</td>
+      <td data-label="Licence" class="mono" style="font-size:11px">proprietary, Nintendo</td>
+    </tr><tr>
+      <td data-label="Source"><a class="src" href="https://www.nintendolife.com/news/2026/12/fire-emblem-fortunes-weave-free-update-version-1-2-0-and-expansion-pass-wave-2-dlc-out-next-week">Nintendo Life (Nintendo Today rundown, 7 Dec 2026)</a><br><span class="mono" style="font-size:10px">primary</span></td>
+      <td data-label="Used for">The full Nintendo Today rundown of the free update and Wave 2: Anna&#x27;s gate and facility limits, the four Fire Emblem Shadows accessories and their obtain and carry-over rules, the four outfits&#x27; names and obtain rules, the three gods&#x27; quest chains, the Change Look boon and the 3,000 karma shards from Notable Deeds in Pale Raven&#x27;s perch. Read 2026-12-23.</td>
+      <td data-label="Licence" class="mono" style="font-size:11px">proprietary, Nintendo (the rundown is Nintendo Today&#x27;s own text, reprinted)</td>
+    </tr><tr>
+      <td data-label="Source"><a class="src" href="https://www.nintendo.com/us/store/products/fire-emblem-fortunes-weave-switch-2/">Nintendo (US store product page)</a><br><span class="mono" style="font-size:10px">primary</span></td>
+      <td data-label="Used for">The DLC listing dates: Wave 1 10/14/26, Wave 2 12/15/26, Wave 3 &#x27;Releases 12/31/27&#x27;. The 12/15 date this pack carries, against the 12/16 the Nintendo Today rundown prints. Read 2026-12-23.</td>
+      <td data-label="Licence" class="mono" style="font-size:11px">proprietary, Nintendo</td>
+    </tr></tbody></table></div>
+</div>
+</main>
+<script>
+/* Centre the active page tab in its rail, and let the game picker close the way a menu should. */
+(function () {
+  var on = document.querySelector(".sitebar a.on");
+  if (on && on.parentNode && on.parentNode.scrollWidth > on.parentNode.clientWidth) {
+    var rail = on.parentNode, a = on.getBoundingClientRect(), b = rail.getBoundingClientRect();
+    rail.scrollLeft += (a.left - b.left) - (b.width - a.width) / 2;
+  }
+  var pick = document.querySelector(".gamepick");
+  if (!pick) return;
+  document.addEventListener("click", function (e) { if (pick.open && !pick.contains(e.target)) pick.open = false; });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape") pick.open = false; });
+})();
+</script>
+</body>
+</html>
