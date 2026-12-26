@@ -12,8 +12,27 @@ served from, what must stay private, and what the cutover still needs.** It repl
 | static verifier | `tools/verify_site.py --no-browser` → `STATIC CHECKS: 21 run, 0 failed` (browser half skipped: no Playwright on this Mac) |
 | published copy | `field-guide-site/` in this repo, stamped in `_publish/field-guide-site/manifest.json` |
 | gate | `scripts/field-guide/check_publish.py` → OK on the real tree; **refuses** all four planted defects (see below) |
-| Pages | **not live yet** — the commit is on branch `fgp44-field-guide-site`; publishing needs a fast-forward to `main`, which is owner-gated |
+| CI | workflow **field-guide-site gate** green on the publish branch — run [51897751793](https://github.com/MatthewGlenn/MatthewGlenn.github.io/actions/runs/51897751793) (12 s, 2026-12-26T04:37:40Z) printed `check_publish: OK — 2015 files, 55421249 bytes, 3 feeds verified` |
+| Pages | **not live yet** — the two commits are on branch `fgp44-field-guide-site`; publishing is a fast-forward of `main`, which is an owner-gated push |
 | `fieldguide.char.gay` | still answered by the LAN origin (nginx container `field-guide-data` on mediaserver1 `192.168.7.51:8096` behind Caddy `fieldguide.char.gay`) |
+
+## 0. What the owner has to do (two steps, both one-liners)
+
+1. **Publish** — fast-forward `main` to this branch (Pages then builds and serves
+   `https://matthewglenn.github.io/field-guide-site/`):
+
+   ```
+   git -C ~/path/to/MatthewGlenn.github.io pull --ff-only \
+     && git merge --ff-only fgp44-field-guide-site && git push origin main
+   ```
+
+   or merge the PR GitHub offered when the branch landed:
+   `https://github.com/MatthewGlenn/MatthewGlenn.github.io/pull/new/fgp44-field-guide-site`
+
+2. **Cut over `fieldguide.char.gay`** — only after step 1 answers; the Caddy half needs your approval.
+   Recommend option (a) in §5: repoint the existing vhost at the Pages origin, keep DNS, rollback = one edit.
+
+Nothing is taken down before step 1 answers.
 
 ## 1. Repo (the Pages surface)
 
